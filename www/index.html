@@ -68,7 +68,7 @@
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen transition-colors duration-200 selection:bg-emerald-500/20">
 
   <!-- Main Container -->
-  <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-2 sm:pt-6 pb-28 md:pb-8">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-2 sm:pt-6 pb-32 md:pb-8">
 
     <!-- Compact Sticky Android Top App Bar (Mobile) + Full Header (Desktop) -->
     <header class="sticky top-2 md:static z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 rounded-2xl px-3.5 py-3 sm:p-5 shadow-sm mb-4 sm:mb-5 print-shadow-none pt-safe">
@@ -82,19 +82,16 @@
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 sm:gap-2">
-              <h1 class="text-sm sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white truncate">
+              <h1 class="text-sm sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap">
                 <span class="sm:hidden">IUT Routine</span>
                 <span class="hidden sm:inline">IUT Academic Calendar &amp; Routine</span>
               </h1>
-              <span class="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 shrink-0">
-                IUT • Dhaka
-              </span>
               <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium hidden lg:inline">
                 Approved by 56th GB • No. ACD/01.10/39
               </span>
             </div>
-            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">
-              <span class="sm:hidden">2025–2026 Academic Year</span>
+            <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 truncate mt-0.5">
+              <span class="sm:hidden">Approved by 56th GB • v2.0</span>
               <span class="hidden sm:inline">Islamic University of Technology • 2025–2026 Academic Year (Oct 2026 – Oct 2027)</span>
             </p>
           </div>
@@ -102,13 +99,13 @@
 
         <!-- Right-Aligned Action Buttons -->
         <div class="shrink-0 flex items-center gap-1.5 sm:gap-2 no-print">
-          <button id="btnToday" class="touch-press px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+          <button id="btnToday" class="touch-press px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
             Today
           </button>
 
           <!-- Class Alert Bell Toggle -->
-          <button id="btnAlerts" onclick="toggleClassAlerts()" class="touch-press p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all relative" aria-label="Toggle Class Reminders" title="10-min Class Reminder">
-            <svg id="bellIcon" class="w-4 h-4 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button id="btnAlerts" onclick="toggleClassAlerts()" class="touch-press p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all relative" aria-label="Toggle Class Reminders" title="10-min Class Reminder">
+            <svg id="bellIcon" class="w-4 h-4 text-slate-600 dark:text-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
             </svg>
             <span id="bellActiveDot" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-800"></span>
@@ -164,8 +161,11 @@
     <div class="w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 rounded-t-3xl p-5 pb-safe shadow-2xl animate-sheet">
       <div class="w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto mb-4"></div>
       <div class="flex items-center justify-between mb-3">
-        <h3 class="text-base font-bold text-slate-900 dark:text-white">More Tools &amp; Views</h3>
-        <button onclick="closeMoreSheet()" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close">
+        <div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">More Tools &amp; Views</h3>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">IUT Routine v2.0 • Approved by 56th GB</p>
+        </div>
+        <button onclick="closeMoreSheet()" class="p-1.5 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
         </button>
       </div>
@@ -195,7 +195,7 @@
           <div><p class="text-xs font-bold text-slate-900 dark:text-white">Export .ics</p><p class="text-[10px] text-slate-500">Google Calendar</p></div>
         </button>
       </div>
-      <div class="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+      <div id="moreWebOnlyRow" class="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
         <button onclick="closeMoreSheet(); triggerAndroidInstall();" class="touch-press flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center justify-center gap-2">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
           <span>Install as Android App</span>
@@ -209,11 +209,14 @@
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-24 md:bottom-5 left-4 right-4 md:left-auto md:right-5 z-[60] hidden transform transition-all duration-300 no-print">
-    <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-2xl md:rounded-xl shadow-lg text-sm font-medium flex items-center justify-center md:justify-start gap-2">
-      <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-      </svg>
-      <span id="toastMsg">Action completed</span>
+    <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-2xl md:rounded-xl shadow-lg text-sm font-medium flex items-center justify-between md:justify-start gap-3">
+      <div class="flex items-center gap-2 min-w-0">
+        <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+        <span id="toastMsg" class="truncate">Action completed</span>
+      </div>
+      <button id="toastUndoBtn" class="hidden shrink-0 px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-500 text-white hover:bg-emerald-600 transition">Undo</button>
     </div>
   </div>
 
@@ -380,18 +383,18 @@
     };
 
     const DEFAULT_ROUTINE = [
-      { id: 'c1',  day: 1, code: 'Phy 4153',  name: 'Physics',       startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'DFM / AS',            type: 'theory' },
-      { id: 'c2',  day: 1, code: 'CEE 4103',  name: 'Surveying',     startTime: '10:30', endTime: '12:10', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory' },
-      { id: 'c3',  day: 1, code: 'HUM 4152',  name: 'English',       startTime: '14:30', endTime: '16:10', room: '101 (AB-02)',   faculty: 'TVE 2',               type: 'theory' },
-      { id: 'c4',  day: 2, code: 'CEE 4103',  name: 'Surveying',     startTime: '11:20', endTime: '13:00', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory' },
-      { id: 'c5',  day: 2, code: 'CEE 4102',  name: 'Drawing Lab',   startTime: '14:30', endTime: '17:00', room: '101 (AB-02)',   faculty: 'MH / EHM / Faculty A',type: 'lab' },
-      { id: 'c6',  day: 3, code: 'Chem 4153', name: 'Chemistry',     startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'MoH',                 type: 'theory' },
-      { id: 'c7',  day: 3, code: 'MCE 4194',  name: 'Workshop',      startTime: '10:30', endTime: '13:00', room: 'Workshop',      faculty: 'MPE1',                type: 'lab' },
-      { id: 'c8',  day: 3, code: 'HUM 4157',  name: 'Humanities',    startTime: '14:30', endTime: '16:10', room: '103 (AB-03)',   faculty: 'SAH',                 type: 'theory' },
-      { id: 'c9',  day: 4, code: 'Chem 4154', name: 'Chem Lab',      startTime: '08:00', endTime: '10:30', room: 'Chemistry Lab', faculty: 'PANC / DNR',          type: 'lab' },
-      { id: 'c10', day: 4, code: 'Math 4153', name: 'Math',          startTime: '10:30', endTime: '13:00', room: '101 (AB-02)',   faculty: 'ME',                  type: 'theory' },
-      { id: 'c11', day: 5, code: 'CEE 4101',  name: 'Mechanics',     startTime: '08:50', endTime: '10:30', room: '204 (AB-02)',   faculty: 'ANC',                 type: 'theory' },
-      { id: 'c12', day: 5, code: 'Phy 4154',  name: 'Phy Lab',       startTime: '10:30', endTime: '13:00', room: 'Physics Lab',   faculty: 'RI / AS / DFM',       type: 'lab' },
+      { id: 'c1',  day: 1, code: 'Phy 4153',  name: 'Physics',       startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'DFM / AS',            type: 'theory', isCustom: false },
+      { id: 'c2',  day: 1, code: 'CEE 4103',  name: 'Surveying',     startTime: '10:30', endTime: '12:10', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory', isCustom: false },
+      { id: 'c3',  day: 1, code: 'HUM 4152',  name: 'English',       startTime: '14:30', endTime: '16:10', room: '101 (AB-02)',   faculty: 'TVE 2',               type: 'theory', isCustom: false },
+      { id: 'c4',  day: 2, code: 'CEE 4103',  name: 'Surveying',     startTime: '11:20', endTime: '13:00', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory', isCustom: false },
+      { id: 'c5',  day: 2, code: 'CEE 4102',  name: 'Drawing Lab',   startTime: '14:30', endTime: '17:00', room: '101 (AB-02)',   faculty: 'MH / EHM / Faculty A',type: 'lab',    isCustom: false },
+      { id: 'c6',  day: 3, code: 'Chem 4153', name: 'Chemistry',     startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'MoH',                 type: 'theory', isCustom: false },
+      { id: 'c7',  day: 3, code: 'MCE 4194',  name: 'Workshop',      startTime: '10:30', endTime: '13:00', room: 'Workshop',      faculty: 'MPE1',                type: 'lab',    isCustom: false },
+      { id: 'c8',  day: 3, code: 'HUM 4157',  name: 'Humanities',    startTime: '14:30', endTime: '16:10', room: '103 (AB-03)',   faculty: 'SAH',                 type: 'theory', isCustom: false },
+      { id: 'c9',  day: 4, code: 'Chem 4154', name: 'Chem Lab',      startTime: '08:00', endTime: '10:30', room: 'Chemistry Lab', faculty: 'PANC / DNR',          type: 'lab',    isCustom: false },
+      { id: 'c10', day: 4, code: 'Math 4153', name: 'Math',          startTime: '10:30', endTime: '13:00', room: '101 (AB-02)',   faculty: 'ME',                  type: 'theory', isCustom: false },
+      { id: 'c11', day: 5, code: 'CEE 4101',  name: 'Mechanics',     startTime: '08:50', endTime: '10:30', room: '204 (AB-02)',   faculty: 'ANC',                 type: 'theory', isCustom: false },
+      { id: 'c12', day: 5, code: 'Phy 4154',  name: 'Phy Lab',       startTime: '10:30', endTime: '13:00', room: 'Physics Lab',   faculty: 'RI / AS / DFM',       type: 'lab',    isCustom: false },
     ];
 
     const CHEM_4154_SCHEDULE = {
@@ -454,271 +457,83 @@
       { id: 'hol-milad',             title: 'Eid-e-Milad-un-Nabi (SM) *', shortTitle: 'Eid-e-Milad*', start: '2027-08-15', end: '2027-08-15', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
     ];
 
-    const DEFAULT_TASKS = [
-      { id: 't1', title: 'Chem 4154 Exp 04 Lab Report Submission', course: 'Chem 4154', type: 'Lab Report', dueDate: '2027-01-07', priority: 'High', done: false },
-      { id: 't2', title: 'Math 4153 Calculus Problem Set 3', course: 'Math 4153', type: 'Assignment', dueDate: '2027-01-14', priority: 'Medium', done: false },
-      { id: 't3', title: 'Phy 4153 Quiz 2 Preparation', course: 'Phy 4153', type: 'Quiz', dueDate: '2027-01-18', priority: 'High', done: false },
-      { id: 't4', title: 'CEE 4102 AutoCAD Drawing Sheet 4', course: 'CEE 4102', type: 'Lab Report', dueDate: '2027-01-12', priority: 'Medium', done: false },
-    ];
+    const DEMO_TASK_IDS = new Set(['t1', 't2', 't3', 't4']);
+    const DEMO_RESOURCE_IDS = new Set(['r2', 'r3', 'r4']);
+
+    const DEFAULT_TASKS = [];
 
     const DEFAULT_RESOURCES = [
-      { id: 'r1', title: 'IUT Official Website & Notices', course: 'General', kind: 'Website', url: 'https://www.iutoic-dhaka.edu', note: 'Academic notices, results & official updates' },
-      { id: 'r2', title: 'CEE 4103 Surveying Lecture Drive', course: 'CEE 4103', kind: 'Drive', url: 'https://drive.google.com', note: 'Replace with your class Google Drive link' },
-      { id: 'r3', title: 'Chem 4154 Lab Manual & Viva Notes', course: 'Chem 4154', kind: 'PDF', url: 'https://drive.google.com', note: 'Exp 03, 04, 05 procedures & titration formulas' },
-      { id: 'r4', title: 'Math 4153 Engineering Calculus Playlist', course: 'Math 4153', kind: 'YouTube', url: 'https://youtube.com', note: 'Quick revision before finals' },
+      { id: 'r1', title: 'IUT Official Website & Notices', course: 'General', kind: 'Website', url: 'https://www.iutoic-dhaka.edu', note: 'Academic notices, results & official updates', isCustom: false },
     ];
 
     // =========================================================================
-    // 2. PERSISTENCE & APPLICATION STATE
+    // 2. CORE UTILITIES, STORAGE & STATE MANAGEMENT
     // =========================================================================
-    function deepClone(obj) { return JSON.parse(JSON.stringify(obj)); }
+    const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
 
-    function loadAppData() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          return {
-            routine: Array.isArray(parsed.routine) ? parsed.routine : deepClone(DEFAULT_ROUTINE),
-            tasks: Array.isArray(parsed.tasks) ? parsed.tasks : deepClone(DEFAULT_TASKS),
-            resources: Array.isArray(parsed.resources) ? parsed.resources : deepClone(DEFAULT_RESOURCES),
-            overrides: parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : {},
-          };
-        }
-      } catch (e) {}
-      return {
-        routine: deepClone(DEFAULT_ROUTINE),
-        tasks: deepClone(DEFAULT_TASKS),
-        resources: deepClone(DEFAULT_RESOURCES),
-        overrides: {},
-      };
-    }
-
-    function saveAppData() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
-    }
-
-    function loadNotes() {
-      try {
-        const raw = localStorage.getItem(NOTES_STORAGE_KEY);
-        return raw ? JSON.parse(raw) : {};
-      } catch (e) { return {}; }
-    }
-
-    function saveNotes() {
-      try { localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notesData)); } catch (e) {}
-    }
-
-    function loadPrefs() {
-      try {
-        const raw = localStorage.getItem(PREFS_KEY);
-        return raw ? JSON.parse(raw) : {};
-      } catch (e) { return {}; }
-    }
-
-    function savePrefs() {
-      try {
-        localStorage.setItem(PREFS_KEY, JSON.stringify({
-          showDailyClasses: ui.showDailyClasses,
-          classDisplayMode: ui.classDisplayMode,
-          alertsEnabled: ui.alertsEnabled,
-        }));
-      } catch (e) {}
-    }
-
-    const appData = loadAppData();
-    const notesData = loadNotes();
-    const savedPrefs = loadPrefs();
-
-    function toDateStr(year, month, day) {
-      return `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
-    }
-
-    function getTodayStr() {
-      const now = new Date();
-      return toDateStr(now.getFullYear(), now.getMonth(), now.getDate());
-    }
-
-    function getInitialMonthIndex() {
-      const now = new Date();
-      const idx = MONTHS.findIndex(m => m.year === now.getFullYear() && m.month === now.getMonth());
-      return idx !== -1 ? idx : 2;
-    }
-
-    const ui = {
-      activeTab: 'dashboard',
-      currentMonthIdx: getInitialMonthIndex(),
-      activeFilters: new Set(['classes', 'exam', 'break', 'holiday', 'post', 'ramadan']),
-      showDailyClasses: savedPrefs.showDailyClasses !== undefined ? savedPrefs.showDailyClasses : true,
-      classDisplayMode: savedPrefs.classDisplayMode || 'name', // 'name' | 'code' | 'both'
-      alertsEnabled: Boolean(savedPrefs.alertsEnabled),
-      mobileFiltersOpen: false,
-      selectedDateStr: null,
-      dashPreviewDateStr: getTodayStr(),
-      mobileRoutineDay: (() => {
-        const d = new Date().getDay();
-        return (d >= 1 && d <= 5) ? d : 1;
-      })(),
-      taskStatusFilter: 'All',
-      taskCourseFilter: 'All',
-      resSearch: '',
-      resCourseFilter: 'All',
-    };
-
-    const firedAlerts = new Set();
-    let deferredInstallPrompt = null;
-
-    function haptic(ms = 10) {
-      try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {}
-    }
-
-    // =========================================================================
-    // 3. ANDROID PWA & CLASS REMINDER NOTIFICATIONS
-    // =========================================================================
-    function setupAndroidPWA() {
-      try {
-        const manifest = {
-          name: 'IUT Academic Calendar & Routine (2025–2026)',
-          short_name: 'IUT Routine',
-          description: 'Islamic University of Technology Academic Calendar, Weekly Routine & Tasks',
-          start_url: '.',
-          display: 'standalone',
-          orientation: 'portrait',
-          background_color: '#020617',
-          theme_color: '#059669',
-          icons: [
-            {
-              src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23059669'/%3E%3Cpath d='M60 44v18m72-18v18M48 84h96M54 54h84a12 12 0 0112 12v72a12 12 0 01-12 12H54a12 12 0 01-12-12V66a12 12 0 0112-12z' fill='none' stroke='white' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
-              sizes: '192x192',
-              type: 'image/svg+xml',
-              purpose: 'any maskable',
-            },
-          ],
-        };
-        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
-        const link = document.createElement('link');
-        link.rel = 'manifest';
-        link.href = URL.createObjectURL(blob);
-        document.head.appendChild(link);
-      } catch (e) {}
-
-      window.addEventListener('beforeinstallprompt', (e) => {
-        e.preventDefault();
-        deferredInstallPrompt = e;
-      });
-    }
-
-    function updateBellUI() {
-      const icon = document.getElementById('bellIcon');
-      const dot = document.getElementById('bellActiveDot');
-      if (!icon || !dot) return;
-      if (ui.alertsEnabled) {
-        icon.classList.remove('text-slate-500', 'dark:text-slate-400');
-        icon.classList.add('text-emerald-600', 'dark:text-emerald-400');
-        dot.classList.remove('hidden');
-      } else {
-        icon.classList.add('text-slate-500', 'dark:text-slate-400');
-        icon.classList.remove('text-emerald-600', 'dark:text-emerald-400');
-        dot.classList.add('hidden');
-      }
-    }
-
-    async function toggleClassAlerts() {
-      haptic(8);
-      if (!ui.alertsEnabled) {
-        if ('Notification' in window && Notification.permission === 'default') {
-          try { await Notification.requestPermission(); } catch (e) {}
-        }
-        ui.alertsEnabled = true;
-        savePrefs();
-        updateBellUI();
-        showToast('Class alerts ON (10 min before class)');
-        checkUpcomingClassAlert();
-      } else {
-        ui.alertsEnabled = false;
-        savePrefs();
-        updateBellUI();
-        showToast('Class alerts turned OFF');
-      }
-    }
-
-    function checkUpcomingClassAlert() {
-      if (!ui.alertsEnabled) return;
-      const todayStr = getTodayStr();
-      const classes = getClassesForDate(todayStr).filter(c => {
-        if (c.cancelled) return false;
-        if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[todayStr]?.status === 'off') return false;
-        if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[todayStr]?.status === 'off') return false;
-        return true;
-      });
-      const now = new Date();
-      const nowMin = now.getHours() * 60 + now.getMinutes();
-
-      classes.forEach(cls => {
-        const diff = timeToMin(cls.startTime) - nowMin;
-        const key = `${todayStr}_${cls.id}`;
-        if (diff > 0 && diff <= 10 && !firedAlerts.has(key)) {
-          firedAlerts.add(key);
-          const title = `${formatClassLabel(cls, 'both')} in ${diff} min`;
-          const body = `${formatRange12(cls.startTime, cls.endTime)} • Room ${cls.room}`;
-          showToast(title);
-          haptic(40);
-          if ('Notification' in window && Notification.permission === 'granted') {
-            try { new Notification(title, { body }); } catch (e) {}
-          }
-        }
-      });
-    }
-
-    async function triggerAndroidInstall() {
-      if (deferredInstallPrompt) {
-        deferredInstallPrompt.prompt();
-        const res = await deferredInstallPrompt.userChoice;
-        if (res.outcome === 'accepted') showToast('Installing IUT Routine app...');
-        deferredInstallPrompt = null;
-      } else {
-        openAndroidInstallModal();
-      }
-    }
-
-    function openAndroidInstallModal() {
-      openGenericModal(`
-        <div class="p-5 sm:p-6 overflow-y-auto">
-          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto mb-3"></div>
-          <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
-            </div>
-            <div>
-              <h3 class="text-base font-bold text-slate-900 dark:text-white">Convert to Android Phone App</h3>
-              <p class="text-xs text-slate-500 dark:text-slate-400">Install as Full-Screen App or build an .APK</p>
-            </div>
-          </div>
-          <ol class="mt-4 space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
-            <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
-              <span class="font-bold text-emerald-600 dark:text-emerald-400">Option A (2-Min Home Screen App):</span> Save this HTML as <code>index.html</code>, upload it free to <strong>Netlify Drop</strong> (app.netlify.com/drop) or <strong>GitHub Pages</strong>, open the link in Chrome on Android, then tap <strong>⋮ → Add to Home screen / Install app</strong>.
-            </li>
-            <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
-              <span class="font-bold text-emerald-600 dark:text-emerald-400">Option B (Installable .APK File):</span> Paste your hosted link into <strong>PWABuilder.com</strong> or <strong>WebIntoApp.com</strong> to generate a ready-to-share Android <code>.apk</code> file.
-            </li>
-          </ol>
-          <div class="mt-4 flex justify-end gap-2">
-            <button onclick="closeGenericModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Got it</button>
-          </div>
-        </div>
-      `);
-    }
-
-    // =========================================================================
-    // 4. DATE, TIME & HELPER UTILITIES
-    // =========================================================================
     function esc(str) {
-      return String(str == null ? '' : str)
+      return String(str ?? '')
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#39;');
+    }
+
+    function haptic(ms = 8) {
+      try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {}
+    }
+
+    let toastTimer = null;
+    function showToast(msg, undoCallback = null) {
+      const el = document.getElementById('toast');
+      const txt = document.getElementById('toastMsg');
+      const undoBtn = document.getElementById('toastUndoBtn');
+      if (!el || !txt) return;
+      txt.textContent = msg;
+      if (undoBtn) {
+        if (typeof undoCallback === 'function') {
+          undoBtn.classList.remove('hidden');
+          undoBtn.onclick = () => {
+            el.classList.add('hidden');
+            clearTimeout(toastTimer);
+            undoCallback();
+          };
+        } else {
+          undoBtn.classList.add('hidden');
+          undoBtn.onclick = null;
+        }
+      }
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), undoCallback ? 4500 : 2600);
+    }
+
+    function copyTextFallback(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function isNativeAPK() {
+      try {
+        return Boolean(window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform());
+      } catch (e) { return false; }
+    }
+
+    function toDateStr(year, monthIdx, day) {
+      return `${year}-${String(monthIdx + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
     }
 
     function parseDateStr(str) {
@@ -733,13 +548,14 @@
     }
 
     function diffDays(aStr, bStr) {
-      return Math.round((parseDateStr(bStr) - parseDateStr(aStr)) / 86400000);
+      const a = parseDateStr(aStr);
+      const b = parseDateStr(bStr);
+      return Math.round((b - a) / 86400000);
     }
 
-    function getMondayOfWeek(dateStr) {
-      const d = parseDateStr(dateStr);
-      const offset = (d.getDay() + 6) % 7; // Mon=0..Sun=6
-      return addDaysStr(dateStr, -offset);
+    function getTodayStr() {
+      const n = new Date();
+      return toDateStr(n.getFullYear(), n.getMonth(), n.getDate());
     }
 
     function formatDisplayDate(dateStr) {
@@ -751,50 +567,302 @@
       const s = parseDateStr(startStr);
       const e = parseDateStr(endStr);
       if (s.getFullYear() === e.getFullYear() && s.getMonth() === e.getMonth()) {
-        return `${s.getDate()}–${e.getDate()} ${e.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}`;
+        return `${s.getDate()}–${e.getDate()} ${s.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}`;
       }
-      return `${s.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} – ${e.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+      if (s.getFullYear() === e.getFullYear()) {
+        return `${s.getDate()} ${s.toLocaleDateString('en-GB', { month: 'short' })} – ${e.getDate()} ${e.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}`;
+      }
+      return `${formatDisplayDate(startStr)} – ${formatDisplayDate(endStr)}`;
     }
 
-    function timeToMin(hhmm) {
-      const [h, m] = String(hhmm || '08:00').split(':').map(Number);
-      return (h || 0) * 60 + (m || 0);
+    function timeToMin(t) {
+      if (!t || !t.includes(':')) return 0;
+      const [h, m] = t.split(':').map(Number);
+      return h * 60 + m;
     }
 
-    function formatTime12(hhmm) {
-      const [hRaw, mRaw] = String(hhmm || '08:00').split(':').map(Number);
-      const suffix = hRaw >= 12 ? 'PM' : 'AM';
-      const h = hRaw % 12 || 12;
-      return `${h}:${String(mRaw || 0).padStart(2, '0')} ${suffix}`;
+    function formatTime12(t) {
+      if (!t || !t.includes(':')) return '';
+      const [h, m] = t.split(':').map(Number);
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      const h12 = h % 12 === 0 ? 12 : h % 12;
+      return `${h12}:${String(m).padStart(2, '0')} ${ampm}`;
     }
 
     function formatRange12(start, end) {
       return `${formatTime12(start)} – ${formatTime12(end)}`;
     }
 
-    function getCourseShortName(cls) {
-      return cls.name || COURSE_SHORT_NAMES[cls.code] || cls.code;
+    function getMondayOfWeek(dateStr) {
+      const d = parseDateStr(dateStr);
+      const offset = (d.getDay() + 6) % 7;
+      return addDaysStr(dateStr, -offset);
     }
 
-    function formatClassLabel(cls, mode = 'both') {
-      const short = getCourseShortName(cls);
-      if (mode === 'code') return cls.code;
-      if (mode === 'name') return short;
-      if (!short || short === cls.code) return cls.code;
-      return `${cls.code} • ${short}`;
+    function getInitialMonthIndex() {
+      const now = new Date();
+      const idx = MONTHS.findIndex(m => m.year === now.getFullYear() && m.month === now.getMonth());
+      return idx !== -1 ? idx : 0;
     }
 
+    // Load persisted application data & normalize isCustom flags
+    function loadAppData() {
+      const defaultIds = {
+        routine: new Set(DEFAULT_ROUTINE.map(x => x.id)),
+        tasks: new Set(DEFAULT_TASKS.map(x => x.id)),
+        resources: new Set(DEFAULT_RESOURCES.map(x => x.id)),
+      };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          const routine = Array.isArray(parsed.routine)
+            ? parsed.routine.map(c => ({ ...c, isCustom: c.isCustom !== undefined ? Boolean(c.isCustom) : !defaultIds.routine.has(c.id) }))
+            : deepClone(DEFAULT_ROUTINE);
+          const tasks = Array.isArray(parsed.tasks)
+            ? parsed.tasks
+                .filter(t => !DEMO_TASK_IDS.has(t.id))
+                .map(t => ({ ...t, postponed: Boolean(t.postponed), dueTime: t.dueTime || '', isCustom: true }))
+            : deepClone(DEFAULT_TASKS);
+          const resources = Array.isArray(parsed.resources)
+            ? parsed.resources
+                .filter(r => !DEMO_RESOURCE_IDS.has(r.id))
+                .map(r => ({ ...r, isCustom: r.isCustom !== undefined ? Boolean(r.isCustom) : !defaultIds.resources.has(r.id) }))
+            : deepClone(DEFAULT_RESOURCES);
+          return {
+            routine,
+            tasks,
+            resources,
+            overrides: parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : {},
+          };
+        }
+      } catch (e) {}
+      return {
+        routine: deepClone(DEFAULT_ROUTINE),
+        tasks: deepClone(DEFAULT_TASKS),
+        resources: deepClone(DEFAULT_RESOURCES),
+        overrides: {},
+      };
+    }
+
+    function loadNotes() {
+      try {
+        const raw = localStorage.getItem(NOTES_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) { return {}; }
+    }
+
+    function loadPrefs() {
+      try {
+        const raw = localStorage.getItem(PREFS_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { showDailyClasses: true, classDisplayMode: 'name', alertsEnabled: false };
+    }
+
+    const appData = loadAppData();
+    const notesData = loadNotes();
+    const savedPrefs = loadPrefs();
+
+    const ui = {
+      activeTab: 'dashboard',
+      currentMonthIdx: getInitialMonthIndex(),
+      activeFilters: new Set(Object.keys(CATEGORIES)),
+      showDailyClasses: savedPrefs.showDailyClasses !== false,
+      classDisplayMode: savedPrefs.classDisplayMode || 'name',
+      alertsEnabled: Boolean(savedPrefs.alertsEnabled),
+      dashPreviewDateStr: getTodayStr(),
+      selectedDateStr: null,
+      mobileRoutineDay: (() => { const d = new Date().getDay(); return d >= 1 && d <= 5 ? d : 1; })(),
+      mobileFiltersOpen: false,
+      taskStatusFilter: 'All',
+      taskCourseFilter: 'All',
+      resSearch: '',
+      resCourseFilter: 'All',
+      alertedKeys: new Set(),
+    };
+
+    function saveAppData() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+      if (ui.alertsEnabled) scheduleNativeClassNotifications();
+    }
+
+    function saveNotes() {
+      try { localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notesData)); } catch (e) {}
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(PREFS_KEY, JSON.stringify({
+          showDailyClasses: ui.showDailyClasses,
+          classDisplayMode: ui.classDisplayMode,
+          alertsEnabled: ui.alertsEnabled,
+        }));
+      } catch (e) {}
+    }
+
+    let deferredInstallPrompt = null;
+    function setupAndroidPWA() {
+      try {
+        const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#059669"/><path d="M160 112v48m192-48v48M128 224h256M144 144h224a32 32 0 0132 32v192a32 32 0 01-32 32H144a32 32 0 01-32-32V176a32 32 0 0132-32z" fill="none" stroke="white" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+        const manifest = {
+          name: 'IUT Academic Calendar & Routine (2025–2026)',
+          short_name: 'IUT Routine',
+          start_url: '.',
+          display: 'standalone',
+          background_color: '#0f172a',
+          theme_color: '#059669',
+          icons: [{ src: 'data:image/svg+xml,' + encodeURIComponent(iconSvg), sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }],
+        };
+        const link = document.createElement('link');
+        link.rel = 'manifest';
+        link.href = 'data:application/manifest+json,' + encodeURIComponent(JSON.stringify(manifest));
+        document.head.appendChild(link);
+      } catch (e) {}
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+      });
+    }
+
+    function triggerAndroidInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.finally(() => { deferredInstallPrompt = null; });
+        return;
+      }
+      openGenericModal(`
+        <div class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">Install on Android / Build .APK</h3>
+          <ol class="list-decimal pl-5 space-y-2 text-xs text-slate-600 dark:text-slate-300">
+            <li><strong>Home Screen App:</strong> Open in <strong>Google Chrome</strong>, tap <strong>⋮</strong> (top-right) and choose <strong>Add to Home screen</strong>.</li>
+            <li><strong>Offline .APK via GitHub:</strong> Push your updated <code>www/index.html</code> to GitHub and download the new APK from the <strong>Actions</strong> tab.</li>
+          </ol>
+          <div class="flex justify-end pt-2">
+            <button onclick="closeGenericModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Got it</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function updateBellUI() {
+      const dot = document.getElementById('bellActiveDot');
+      const icon = document.getElementById('bellIcon');
+      if (dot) dot.classList.toggle('hidden', !ui.alertsEnabled);
+      if (icon) {
+        icon.classList.toggle('text-emerald-600', ui.alertsEnabled);
+        icon.classList.toggle('dark:text-emerald-400', ui.alertsEnabled);
+      }
+    }
+
+    async function scheduleNativeClassNotifications() {
+      try {
+        const LN = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+        if (!LN) return false;
+        const perm = await LN.requestPermissions();
+        if (perm && perm.display && perm.display !== 'granted') return false;
+        const pending = await LN.getPending();
+        if (pending && pending.notifications && pending.notifications.length) {
+          await LN.cancel({ notifications: pending.notifications.map(n => ({ id: n.id })) });
+        }
+        const notifications = [];
+        const todayStr = getTodayStr();
+        const nowMs = Date.now();
+        let nid = 1001;
+        for (let offset = 0; offset < 7; offset++) {
+          const dStr = addDaysStr(todayStr, offset);
+          const clsList = getClassesForDate(dStr).filter(c => {
+            if (c.postponed || c.movedOut) return false;
+            if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[dStr]?.status === 'off') return false;
+            if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[dStr]?.status === 'off') return false;
+            return true;
+          });
+          clsList.forEach(c => {
+            const [y, m, d] = dStr.split('-').map(Number);
+            const [hh, mm] = c.startTime.split(':').map(Number);
+            const fireAt = new Date(y, m - 1, d, hh, mm - 10, 0);
+            if (fireAt.getTime() > nowMs + 5000) {
+              notifications.push({
+                id: nid++,
+                title: `Class in 10 mins: ${formatClassLabel(c, 'both')}`,
+                body: `${formatRange12(c.startTime, c.endTime)} • Room ${c.room} (${c.faculty})`,
+                schedule: { at: fireAt, allowWhileIdle: true },
+              });
+            }
+          });
+        }
+        if (notifications.length > 0) {
+          await LN.schedule({ notifications });
+        }
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    async function cancelNativeClassNotifications() {
+      try {
+        const LN = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+        if (!LN) return;
+        const pending = await LN.getPending();
+        if (pending && pending.notifications && pending.notifications.length) {
+          await LN.cancel({ notifications: pending.notifications.map(n => ({ id: n.id })) });
+        }
+      } catch (e) {}
+    }
+
+    function toggleClassAlerts() {
+      haptic(8);
+      ui.alertsEnabled = !ui.alertsEnabled;
+      savePrefs();
+      updateBellUI();
+      if (ui.alertsEnabled) {
+        if ('Notification' in window && Notification.permission === 'default') {
+          try { Notification.requestPermission(); } catch (e) {}
+        }
+        scheduleNativeClassNotifications();
+        checkUpcomingClassAlert();
+        showToast('10-min background class reminders enabled');
+      } else {
+        cancelNativeClassNotifications();
+        showToast('Class reminders muted');
+      }
+    }
+
+    function checkUpcomingClassAlert() {
+      if (!ui.alertsEnabled) return;
+      const todayStr = getTodayStr();
+      const now = new Date();
+      const nowMin = now.getHours() * 60 + now.getMinutes();
+      const classes = getClassesForDate(todayStr).filter(c => {
+        if (c.postponed || c.movedOut) return false;
+        if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[todayStr]?.status === 'off') return false;
+        if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[todayStr]?.status === 'off') return false;
+        return true;
+      });
+      classes.forEach(c => {
+        const diff = timeToMin(c.startTime) - nowMin;
+        const key = `${todayStr}_${c.id}`;
+        if (diff > 0 && diff <= 10 && !ui.alertedKeys.has(key)) {
+          ui.alertedKeys.add(key);
+          haptic(30);
+          const msg = `${formatClassLabel(c, 'both')} starts in ${diff}m (${c.room})`;
+          showToast(msg);
+          if ('Notification' in window && Notification.permission === 'granted') {
+            try { new Notification('Upcoming IUT Class', { body: msg }); } catch (e) {}
+          }
+        }
+      });
+    }
+
+    // =========================================================================
+    // 4. ACADEMIC CALENDAR & ROUTINE COMPUTATION HELPERS
+    // =========================================================================
     function getRamadanDay(dateStr) {
       const diff = diffDays(RAMADAN_START_DATE, dateStr);
-      return (diff >= 0 && diff < RAMADAN_TOTAL_DAYS) ? diff + 1 : null;
-    }
-
-    function getEventsForDate(dateStr, applyFilters = true) {
-      const priorityOrder = { holiday: 1, exam: 2, post: 3, break: 4, classes: 5 };
-      return ACADEMIC_EVENTS
-        .filter(ev => dateStr >= ev.start && dateStr <= ev.end)
-        .filter(ev => !applyFilters || ui.activeFilters.has(ev.category))
-        .sort((a, b) => (priorityOrder[a.category] || 9) - (priorityOrder[b.category] || 9));
+      return diff >= 0 && diff < RAMADAN_TOTAL_DAYS ? diff + 1 : null;
     }
 
     function isHolidayDate(dateStr) {
@@ -804,17 +872,46 @@
     function isWinterClassDay(dateStr) {
       const dow = parseDateStr(dateStr).getDay();
       if (dow === 0 || dow === 6) return false;
-      const inPhase1 = dateStr >= '2026-10-26' && dateStr <= '2026-12-11';
-      const inPhase2 = dateStr >= '2026-12-28' && dateStr <= '2027-02-12';
-      if (!inPhase1 && !inPhase2) return false;
-      return !isHolidayDate(dateStr);
+      if (isHolidayDate(dateStr)) return false;
+      return (dateStr >= '2026-10-26' && dateStr <= '2026-12-11') ||
+             (dateStr >= '2026-12-28' && dateStr <= '2027-02-12');
+    }
+
+    function getEventsForDate(dateStr, applyFilters = true) {
+      return ACADEMIC_EVENTS.filter(ev => {
+        if (dateStr < ev.start || dateStr > ev.end) return false;
+        if (applyFilters && !ui.activeFilters.has(ev.category)) return false;
+        return true;
+      });
+    }
+
+    function getCourseShortName(cls) {
+      return cls.name || COURSE_SHORT_NAMES[cls.code] || cls.code;
+    }
+
+    function formatClassLabel(cls, mode = 'both') {
+      const shortName = getCourseShortName(cls);
+      if (mode === 'code') return cls.code;
+      if (mode === 'name') return shortName;
+      return shortName && shortName.toLowerCase() !== cls.code.toLowerCase()
+        ? `${cls.code} • ${shortName}`
+        : cls.code;
+    }
+
+    function getUniqueCourses() {
+      const map = new Map();
+      appData.routine.forEach(c => {
+        if (!map.has(c.code)) {
+          map.set(c.code, { code: c.code, name: getCourseShortName(c), type: c.type, faculty: c.faculty, room: c.room });
+        }
+      });
+      return Array.from(map.values());
     }
 
     function getNextActiveClassDay(fromDateStr) {
-      let cur = fromDateStr;
-      for (let i = 0; i < 60; i++) {
-        cur = addDaysStr(cur, 1);
-        if (isWinterClassDay(cur)) return cur;
+      for (let i = 1; i <= 120; i++) {
+        const cand = addDaysStr(fromDateStr, i);
+        if (getClassesForDate(cand).some(c => !c.postponed && !c.movedOut)) return cand;
       }
       return null;
     }
@@ -831,108 +928,115 @@
       return count;
     }
 
-    function getAcademicPhaseStatus(dateStr) {
-      const phases = ACADEMIC_EVENTS.filter(e => ['classes', 'exam', 'break', 'post'].includes(e.category) && e.start !== e.end);
-      const active = phases.find(p => dateStr >= p.start && dateStr <= p.end);
+    function getAcademicPhaseStatus(todayStr) {
+      const activePhase = ACADEMIC_EVENTS.find(e =>
+        ['classes', 'exam', 'break', 'post'].includes(e.category) &&
+        e.start !== e.end &&
+        todayStr >= e.start && todayStr <= e.end
+      );
       const nextExam = ACADEMIC_EVENTS
-        .filter(e => e.category === 'exam' && e.start >= dateStr)
-        .sort((a, b) => a.start.localeCompare(b.start))[0];
+        .filter(e => e.category === 'exam' && e.start >= todayStr)
+        .sort((a, b) => a.start.localeCompare(b.start))[0] || null;
       const nextHoliday = ACADEMIC_EVENTS
-        .filter(e => e.category === 'holiday' && e.start >= dateStr)
-        .sort((a, b) => a.start.localeCompare(b.start))[0];
+        .filter(e => e.category === 'holiday' && e.start >= todayStr)
+        .sort((a, b) => a.start.localeCompare(b.start))[0] || null;
 
-      if (!active) {
-        const upcoming = phases.find(p => p.start > dateStr);
+      if (activePhase) {
+        const totalDays = Math.max(1, diffDays(activePhase.start, activePhase.end) + 1);
+        const elapsed = Math.min(totalDays, Math.max(1, diffDays(activePhase.start, todayStr) + 1));
+        const totalWeeks = Math.max(1, Math.ceil(totalDays / 7));
+        const curWeek = Math.min(totalWeeks, Math.max(1, Math.ceil(elapsed / 7)));
         return {
-          title: upcoming ? `Upcoming: ${upcoming.title}` : 'Academic Year 2025–2026',
-          semester: upcoming ? upcoming.semester : 'IUT Academic Calendar',
-          weekInfo: upcoming ? `Starts in ${diffDays(dateStr, upcoming.start)} days` : 'Approved by 56th GB',
-          progress: 0,
-          workingDaysLeft: 0,
+          semester: activePhase.semester,
+          title: activePhase.title,
+          weekInfo: `Week ${curWeek} of ${totalWeeks}`,
+          workingDaysLeft: countWorkingDays(todayStr, activePhase.end),
+          progress: Math.round((elapsed / totalDays) * 100),
           nextExam,
           nextHoliday,
         };
       }
-
-      const totalDays = Math.max(1, diffDays(active.start, active.end) + 1);
-      const elapsed = Math.min(totalDays, Math.max(1, diffDays(active.start, dateStr) + 1));
-      const totalWeeks = Math.max(1, Math.ceil(totalDays / 7));
-      const currentWeek = Math.min(totalWeeks, Math.ceil(elapsed / 7));
-      const progress = Math.round((elapsed / totalDays) * 100);
-      const workingDaysLeft = countWorkingDays(dateStr, active.end);
-
+      const nextPhase = ACADEMIC_EVENTS
+        .filter(e => e.start > todayStr)
+        .sort((a, b) => a.start.localeCompare(b.start))[0];
       return {
-        title: active.title,
-        semester: active.semester,
-        weekInfo: `Week ${currentWeek} of ${totalWeeks}`,
-        progress,
-        workingDaysLeft,
+        semester: 'Academic Year 2025–2026',
+        title: nextPhase ? `Upcoming: ${nextPhase.title}` : 'Academic Year 2025–2026',
+        weekInfo: nextPhase ? `Starts in ${diffDays(todayStr, nextPhase.start)}d` : 'IUT Dhaka',
+        workingDaysLeft: 0,
+        progress: 0,
         nextExam,
         nextHoliday,
       };
     }
 
-    function getClassesForDate(dateStr) {
-      if (!isWinterClassDay(dateStr)) return [];
-      const dow = parseDateStr(dateStr).getDay();
-      const dayOverrides = appData.overrides[dateStr] || {};
-      return appData.routine
-        .filter(c => c.day === dow)
-        .map(c => {
-          const ov = dayOverrides[c.id] || {};
-          return {
-            ...c,
-            startTime: ov.startTime || c.startTime,
-            endTime: ov.endTime || c.endTime,
-            room: ov.room || c.room,
-            cancelled: Boolean(ov.cancelled),
-            rescheduled: Boolean(ov.startTime || ov.endTime || ov.room),
-          };
-        })
-        .sort((a, b) => timeToMin(a.startTime) - timeToMin(b.startTime));
-    }
-
-    function getUniqueCourses() {
-      const map = new Map();
-      appData.routine.forEach(c => {
-        if (!map.has(c.code)) {
-          map.set(c.code, { code: c.code, name: getCourseShortName(c), faculty: c.faculty, room: c.room, type: c.type });
-        }
-      });
-      return Array.from(map.values());
-    }
-
-    let toastTimer = null;
-    function showToast(msg) {
-      const el = document.getElementById('toast');
-      document.getElementById('toastMsg').textContent = msg;
-      el.classList.remove('hidden');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
-    }
-
-    function copyTextFallback(text) {
-      try {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        return true;
-      } catch (e) { return false; }
-    }
-
-    // =========================================================================
-    // 5. NAVIGATION TABS (DESKTOP + ANDROID BOTTOM NAV & FAB)
-    // =========================================================================
     function switchTab(tabId) {
-      haptic(8);
+      haptic(6);
       ui.activeTab = tabId;
       renderApp();
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateResourcesListOnly() {
+      const grid = document.getElementById('resourcesGrid');
+      if (grid) grid.innerHTML = buildResourcesGridHTML();
+    }
+
+    // =========================================================================
+    // 5. DAILY CLASS RESOLVER (WITH RESCHEDULED-DATE SUPPORT) & NAVIGATION
+    // =========================================================================
+    function getClassesForDate(dateStr) {
+      const list = [];
+      if (isWinterClassDay(dateStr)) {
+        const dow = parseDateStr(dateStr).getDay();
+        const dayOverrides = appData.overrides[dateStr] || {};
+        appData.routine
+          .filter(c => c.day === dow)
+          .forEach(c => {
+            const ov = dayOverrides[c.id] || {};
+            const movedOut = Boolean(ov.rescheduledToDate && ov.rescheduledToDate !== dateStr);
+            list.push({
+              ...c,
+              startTime: movedOut ? c.startTime : (ov.startTime || c.startTime),
+              endTime: movedOut ? c.endTime : (ov.endTime || c.endTime),
+              room: movedOut ? c.room : (ov.room || c.room),
+              postponed: Boolean(ov.postponed || ov.cancelled),
+              postponeReason: ov.postponeReason || '',
+              rescheduled: Boolean(ov.startTime || ov.endTime || ov.room || ov.rescheduledToDate),
+              movedOut,
+              rescheduledToDate: ov.rescheduledToDate || '',
+              rescheduledToStart: ov.startTime || c.startTime,
+              rescheduledToEnd: ov.endTime || c.endTime,
+              rescheduledToRoom: ov.room || c.room,
+              incomingFromDate: '',
+            });
+          });
+      }
+
+      // Include classes rescheduled TO this date from another date
+      Object.entries(appData.overrides || {}).forEach(([origDate, map]) => {
+        if (!map || origDate === dateStr) return;
+        Object.entries(map).forEach(([classId, ov]) => {
+          if (ov && ov.rescheduledToDate === dateStr && !ov.postponed && !ov.cancelled) {
+            const base = appData.routine.find(c => c.id === classId);
+            if (base) {
+              list.push({
+                ...base,
+                startTime: ov.startTime || base.startTime,
+                endTime: ov.endTime || base.endTime,
+                room: ov.room || base.room,
+                postponed: false,
+                postponeReason: '',
+                rescheduled: true,
+                movedOut: false,
+                incomingFromDate: origDate,
+              });
+            }
+          }
+        });
+      });
+
+      return list.sort((a, b) => timeToMin(a.startTime) - timeToMin(b.startTime));
     }
 
     function openMoreSheet() {
@@ -1052,7 +1156,7 @@
       let liveBannerHTML = '';
       if (pvStr === todayStr && classes.length > 0) {
         const activeList = classes.filter(c => {
-          if (c.cancelled) return false;
+          if (c.postponed || c.movedOut) return false;
           if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[pvStr]?.status === 'off') return false;
           if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[pvStr]?.status === 'off') return false;
           return true;
@@ -1115,8 +1219,9 @@
           labBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${isOffLab ? 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300' : 'bg-emerald-600 text-white'}">Wk ${info.week}: ${info.title}</span>`;
         }
 
-        const dim = cls.cancelled || isOffLab;
+        const dim = cls.postponed || cls.movedOut || isOffLab;
         const isOngoingNow = pvStr === todayStr && !dim && nowMin >= timeToMin(cls.startTime) && nowMin < timeToMin(cls.endTime);
+        const targetDateForAction = cls.incomingFromDate || pvStr;
 
         return `
           <div class="p-3.5 rounded-xl border transition-all ${
@@ -1125,36 +1230,42 @@
               : isExamLab
                 ? 'bg-rose-50 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800/60'
                 : dim
-                  ? 'bg-slate-50 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-70'
+                  ? 'bg-slate-50 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-75'
                   : isLab
                     ? 'bg-indigo-50/70 dark:bg-indigo-950/30 border-indigo-200 dark:border-indigo-800/50'
                     : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800'
           }">
             <div class="flex flex-wrap items-start justify-between gap-2">
-              <div class="min-w-0">
+              <div class="min-w-0 flex-1">
                 <div class="flex flex-wrap items-center gap-1.5">
                   <span class="text-sm font-bold ${dim ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(formatClassLabel(cls, 'both'))}</span>
                   <span class="text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded ${isLab ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/60 dark:text-indigo-300' : 'bg-blue-100 text-blue-700 dark:bg-blue-900/60 dark:text-blue-300'}">${isLab ? 'Lab' : 'Theory'}</span>
                   ${labBadge}
-                  ${cls.cancelled ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300">Cancelled</span>' : ''}
-                  ${cls.rescheduled && !cls.cancelled ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">Rescheduled</span>' : ''}
+                  ${cls.postponed ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-200">Postponed</span>' : ''}
+                  ${cls.movedOut && !cls.postponed ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-violet-100 text-violet-800 dark:bg-violet-900/60 dark:text-violet-200">Rescheduled → ${formatDisplayDate(cls.rescheduledToDate)}</span>` : ''}
+                  ${cls.incomingFromDate ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200">Rescheduled from ${formatDisplayDate(cls.incomingFromDate)}</span>` : ''}
+                  ${cls.rescheduled && !cls.movedOut && !cls.incomingFromDate && !cls.postponed ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-violet-100 text-violet-800 dark:bg-violet-900/60 dark:text-violet-200">Rescheduled</span>' : ''}
                 </div>
                 <p class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-1">${formatRange12(cls.startTime, cls.endTime)}</p>
                 <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Room: ${esc(cls.room)} • Faculty: ${esc(cls.faculty)}</p>
+                ${cls.postponed && cls.postponeReason ? `<p class="text-[11px] text-amber-700 dark:text-amber-300 mt-1 font-medium">Reason: ${esc(cls.postponeReason)}</p>` : ''}
               </div>
-              <div class="flex items-center gap-1.5 no-print">
-                <button onclick="openRescheduleModal('${pvStr}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800">Edit</button>
-                <button onclick="toggleCancelToday('${pvStr}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold ${cls.cancelled ? 'bg-emerald-600 text-white' : 'bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60'}">${cls.cancelled ? 'Restore' : 'Cancel'}</button>
+              <div class="flex flex-wrap items-center gap-1.5 no-print">
+                ${cls.postponed || cls.movedOut ? `
+                  <button onclick="clearReschedule('${targetDateForAction}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-emerald-600 text-white">Restore</button>
+                ` : `
+                  <button onclick="openPostponeClassModal('${targetDateForAction}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">Postpone</button>
+                `}
+                <button onclick="openRescheduleModal('${targetDateForAction}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800">Reschedule</button>
               </div>
             </div>
           </div>
         `;
       };
 
-      const upcomingTasks = appData.tasks
-        .filter(t => !t.done)
-        .sort((a, b) => a.dueDate.localeCompare(b.dueDate))
-        .slice(0, 4);
+      const upcomingTasks = [...appData.tasks]
+        .sort((a, b) => Number(a.done) - Number(b.done) || a.dueDate.localeCompare(b.dueDate))
+        .slice(0, 6);
 
       const upcomingNotes = Object.entries(notesData)
         .filter(([d]) => d >= todayStr)
@@ -1315,19 +1426,40 @@
                 <div class="space-y-2">
                   ${upcomingTasks.length > 0 ? upcomingTasks.map(t => {
                     const left = diffDays(todayStr, t.dueDate);
-                    const badge = left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`;
-                    const badgeCls = left <= 2 ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
+                    const badge = t.done
+                      ? 'Completed'
+                      : t.postponed
+                        ? 'Postponed'
+                        : left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`;
+                    const badgeCls = t.done
+                      ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300'
+                      : t.postponed
+                        ? 'bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-200'
+                        : left <= 2
+                          ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'
+                          : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
                     return `
-                      <div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
-                        <input type="checkbox" onchange="toggleTaskDone('${t.id}')" class="mt-0.5 rounded accent-emerald-600 w-4 h-4 cursor-pointer" />
-                        <div class="min-w-0 flex-1">
-                          <p class="text-xs font-semibold text-slate-900 dark:text-white truncate">${esc(t.title)}</p>
-                          <p class="text-[11px] text-slate-500 dark:text-slate-400">${esc(t.course)} • ${esc(t.type)} • ${formatDisplayDate(t.dueDate)}</p>
+                      <div class="p-2.5 rounded-xl border transition ${t.done ? 'bg-slate-50/50 dark:bg-slate-800/30 border-slate-100 dark:border-slate-800/70 opacity-80' : 'bg-slate-50 dark:bg-slate-800/50 border-slate-100 dark:border-slate-800'}">
+                        <div class="flex items-start justify-between gap-2">
+                          <div class="min-w-0 flex-1">
+                            <p class="text-xs font-semibold truncate ${t.done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(t.title)}</p>
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400">${esc(t.course)} • ${esc(t.type)} • ${formatDisplayDate(t.dueDate)}</p>
+                          </div>
+                          <span class="px-2 py-0.5 rounded-md text-[10px] font-bold shrink-0 ${badgeCls}">${badge}</span>
                         </div>
-                        <span class="px-2 py-0.5 rounded-md text-[10px] font-bold shrink-0 ${badgeCls}">${badge}</span>
+                        <div class="flex flex-wrap items-center gap-1.5 mt-2 pt-2 border-t border-slate-200/60 dark:border-slate-700/60">
+                          ${t.done ? `
+                            <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">✓ Done</span>
+                            <button onclick="toggleTaskDone('${t.id}')" class="touch-press ml-auto px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200">↩ Undo</button>
+                          ` : `
+                            <button onclick="toggleTaskDone('${t.id}')" class="touch-press px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60">Complete</button>
+                            <button onclick="openPostponeTaskModal('${t.id}')" class="touch-press px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">Postpone</button>
+                            <button onclick="openRescheduleTaskModal('${t.id}')" class="touch-press px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200">Reschedule</button>
+                          `}
+                        </div>
                       </div>
                     `;
-                  }).join('') : '<p class="text-xs text-slate-400 italic py-2">All tasks completed! Tap + Add Task to create one.</p>'}
+                  }).join('') : '<p class="text-xs text-slate-400 italic py-2">No tasks yet. Tap + Add Task to create one.</p>'}
                 </div>
                 <button onclick="switchTab('tasks')" class="mt-3 w-full py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
                   View All Tasks &amp; Exam Milestones
@@ -1357,6 +1489,24 @@
     // =========================================================================
     // 7. TAB 2: MONTHLY CALENDAR (READABLE CLASS NAMES + COLLAPSIBLE MOBILE FILTERS)
     // =========================================================================
+    function getMobileShortEventLabel(ev) {
+      const t = (ev.shortTitle || ev.title || '').toLowerCase();
+      if (t.includes('mid-sem')) return 'Mid-Sem';
+      if (t.includes('final')) return 'Finals';
+      if (t.includes('victory')) return 'Victory';
+      if (t.includes('shaheed')) return 'Shaheed';
+      if (t.includes('independence')) return 'Indep.';
+      if (t.includes('eid-ul-fitr')) return 'Eid Fitr';
+      if (t.includes('eid-ul-adha')) return 'Eid Adha';
+      if (t.includes('winter break')) return 'Break';
+      if (t.includes('year-end')) return 'Break';
+      if (t.includes('winter classes')) return 'Winter';
+      if (t.includes('summer classes')) return 'Summer';
+      if (t.includes('lab test')) return 'Lab Test';
+      if (t.includes('viva')) return 'Viva';
+      return (ev.shortTitle || ev.title).split(' ')[0];
+    }
+
     function buildMonthGridHTML(current) {
       const firstDay = new Date(current.year, current.month, 1);
       const daysInMonth = new Date(current.year, current.month + 1, 0).getDate();
@@ -1393,21 +1543,21 @@
         if (dayClasses.length > 0 && ui.activeFilters.has('classes')) {
           const specialEvs = visibleEvents.filter(e => e.category !== 'classes' && !e.id.startsWith('chem4154'));
           specialEvs.slice(0, 1).forEach(ev => {
-            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-semibold truncate ${CATEGORIES[ev.category].badge}">${esc(ev.shortTitle || ev.title)}</div>`;
+            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-semibold truncate ${CATEGORIES[ev.category].badge}"><span class="sm:hidden">${esc(getMobileShortEventLabel(ev))}</span><span class="hidden sm:inline">${esc(ev.shortTitle || ev.title)}</span></div>`;
           });
 
           dayClasses.forEach(cls => {
             let desktopLabel = formatClassLabel(cls, ui.classDisplayMode);
             let mobileLabel = ui.classDisplayMode === 'code'
-              ? cls.code.replace(/\s+/g, '')
+              ? cls.code.split(' ')[0]
               : getCourseShortName(cls);
             let pillCls = cls.type === 'lab'
               ? 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-200'
               : 'bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200';
             let tooltip = `${cls.code} (${getCourseShortName(cls)}) • ${formatRange12(cls.startTime, cls.endTime)} • ${cls.room}`;
 
-            if (cls.cancelled) {
-              pillCls = 'bg-slate-100 dark:bg-slate-800 text-slate-400 line-through';
+            if (cls.postponed || cls.movedOut) {
+              pillCls = 'bg-amber-100/70 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 line-through';
             } else if (cls.code === 'Chem 4154' && CHEM_4154_SCHEDULE[dateStr]) {
               const info = CHEM_4154_SCHEDULE[dateStr];
               if (info.kind === 'exam') {
@@ -1439,7 +1589,7 @@
           });
         } else {
           visibleEvents.slice(0, 3).forEach(ev => {
-            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[11px] font-medium truncate leading-tight ${CATEGORIES[ev.category].badge}" title="${esc(ev.title)}">${esc(ev.shortTitle || ev.title)}</div>`;
+            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[11px] font-medium truncate leading-tight ${CATEGORIES[ev.category].badge}" title="${esc(ev.title)}"><span class="sm:hidden">${esc(getMobileShortEventLabel(ev))}</span><span class="hidden sm:inline">${esc(ev.shortTitle || ev.title)}</span></div>`;
           });
           if (visibleEvents.length > 3) {
             pillsHTML += `<div class="text-[9px] sm:text-[10px] font-semibold text-slate-500 dark:text-slate-400 pl-0.5">+${visibleEvents.length - 3}</div>`;
@@ -1580,7 +1730,7 @@
                   <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${current.semester}</p>
                 </div>
                 <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg">
-                  <span class="sm:hidden">Swipe ← → • Tap date</span>
+                  <span class="sm:hidden">Swipe ← →</span>
                   <span class="hidden sm:inline">Week: Mon – Fri (Sat &amp; Sun Weekend)</span>
                 </div>
               </div>
@@ -1680,8 +1830,8 @@
                 <p class="text-xs text-slate-500 dark:text-slate-400">Lunch &amp; Prayer Break: 1:00 – 2:30 PM • Tap any class card to edit.</p>
               </div>
               <div class="flex flex-wrap items-center gap-2 no-print">
-                <button onclick="resetRoutineToDefault()" class="touch-press px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition">Reset Default</button>
-                <button onclick="openClassFormModal()" class="touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition">+ Add Class</button>
+                <button onclick="resetRoutineToDefault()" class="touch-press px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition">Reset Default</button>
+                <button onclick="openClassFormModal()" class="hidden md:inline-flex touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition">+ Add Class</button>
               </div>
             </div>
 
@@ -1798,8 +1948,81 @@
     }
 
     // =========================================================================
-    // 10. TAB 5: TASKS & EXAM MILESTONES
+    // 10. TAB 5: TASKS & EXAM MILESTONES (SMOOTH IN-PLACE FILTERING + SMART DELETE)
     // =========================================================================
+    function buildTasksListHTML() {
+      const todayStr = getTodayStr();
+      const filtered = appData.tasks
+        .filter(t => {
+          if (ui.taskStatusFilter === 'Pending') return !t.done && !t.postponed;
+          if (ui.taskStatusFilter === 'Postponed') return !t.done && Boolean(t.postponed);
+          if (ui.taskStatusFilter === 'Completed') return Boolean(t.done);
+          return true;
+        })
+        .filter(t => ui.taskCourseFilter === 'All' || t.course === ui.taskCourseFilter)
+        .sort((a, b) => Number(a.done) - Number(b.done) || a.dueDate.localeCompare(b.dueDate));
+
+      if (filtered.length === 0) {
+        return '<p class="text-xs text-slate-400 italic text-center py-6">No tasks match the current filter.</p>';
+      }
+
+      return filtered.map(t => {
+        const left = diffDays(todayStr, t.dueDate);
+        const priCls = t.priority === 'High'
+          ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'
+          : t.priority === 'Medium'
+            ? 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300'
+            : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
+        const timeStr = t.dueTime ? ` • ${formatTime12(t.dueTime)}` : '';
+        return `
+          <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2.5 ${t.done ? 'bg-slate-50/70 dark:bg-slate-800/30 opacity-75' : 'bg-white dark:bg-slate-900'}">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-sm font-bold ${t.done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(t.title)}</span>
+                  <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${priCls}">${esc(t.priority)}</span>
+                  ${t.postponed && !t.done ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-200">Postponed</span>' : ''}
+                  ${t.done ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300">Completed</span>' : ''}
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${esc(t.course)} • ${esc(t.type)} • Due ${formatDisplayDate(t.dueDate)}${timeStr} ${!t.done ? `(${left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`})` : ''}</p>
+              </div>
+              <button onclick="openTaskFormModal('${t.id}')" class="p-1.5 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 shrink-0">Edit</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+              ${t.done ? `
+                <span class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-emerald-600 text-white">✓ Completed</span>
+                <button onclick="toggleTaskDone('${t.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">↩ Undo</button>
+              ` : `
+                <button onclick="toggleTaskDone('${t.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60">Complete</button>
+                <button onclick="openPostponeTaskModal('${t.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">Postpone</button>
+                <button onclick="openRescheduleTaskModal('${t.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">Reschedule</button>
+              `}
+              ${t.isCustom ? `
+                <button onclick="confirmDeleteTask('${t.id}')" class="touch-press ml-auto px-2.5 py-1.5 rounded-lg text-[11px] font-semibold text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/50">Delete</button>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function updateTasksListOnly() {
+      const listEl = document.getElementById('tasksListContainer');
+      const pillsEl = document.getElementById('tasksFilterBar');
+      const countEl = document.getElementById('tasksSummaryCounts');
+      if (listEl) listEl.innerHTML = buildTasksListHTML();
+      if (countEl) {
+        const pend = appData.tasks.filter(t => !t.done).length;
+        const comp = appData.tasks.filter(t => t.done).length;
+        countEl.textContent = `${pend} pending • ${comp} completed`;
+      }
+      if (pillsEl) {
+        pillsEl.innerHTML = ['All', 'Pending', 'Postponed', 'Completed'].map(s => `
+          <button onclick="haptic(6); ui.taskStatusFilter='${s}'; updateTasksListOnly();" class="px-2.5 py-1 rounded-lg font-semibold transition ${ui.taskStatusFilter === s ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}">${s}</button>
+        `).join('');
+      }
+    }
+
     function renderTasksTab() {
       const todayStr = getTodayStr();
       const examMilestones = ACADEMIC_EVENTS
@@ -1807,11 +2030,6 @@
         .sort((a, b) => a.start.localeCompare(b.start));
 
       const courseList = ['All', ...getUniqueCourses().map(c => c.code), 'General'];
-
-      const filtered = appData.tasks
-        .filter(t => ui.taskStatusFilter === 'All' || (ui.taskStatusFilter === 'Pending' ? !t.done : t.done))
-        .filter(t => ui.taskCourseFilter === 'All' || t.course === ui.taskCourseFilter)
-        .sort((a, b) => Number(a.done) - Number(b.done) || a.dueDate.localeCompare(b.dueDate));
 
       return `
         <div class="space-y-5 animate-fade">
@@ -1839,43 +2057,24 @@
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h2 class="text-base font-bold text-slate-900 dark:text-white">Assignments, Quizzes &amp; To-Do</h2>
-                <p class="text-xs text-slate-500 dark:text-slate-400">${appData.tasks.filter(t => !t.done).length} pending • ${appData.tasks.filter(t => t.done).length} completed</p>
+                <p id="tasksSummaryCounts" class="text-xs text-slate-500 dark:text-slate-400">${appData.tasks.filter(t => !t.done).length} pending • ${appData.tasks.filter(t => t.done).length} completed</p>
               </div>
-              <button onclick="openTaskFormModal()" class="touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">+ Add Task</button>
+              <button onclick="openTaskFormModal()" class="hidden md:inline-flex touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">+ Add Task</button>
             </div>
 
             <div class="flex flex-wrap items-center gap-2">
-              <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-xs">
-                ${['All', 'Pending', 'Completed'].map(s => `
-                  <button onclick="ui.taskStatusFilter='${s}'; renderApp();" class="px-2.5 py-1 rounded-lg font-semibold ${ui.taskStatusFilter === s ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'}">${s}</button>
+              <div id="tasksFilterBar" class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-xs">
+                ${['All', 'Pending', 'Postponed', 'Completed'].map(s => `
+                  <button onclick="haptic(6); ui.taskStatusFilter='${s}'; updateTasksListOnly();" class="px-2.5 py-1 rounded-lg font-semibold transition ${ui.taskStatusFilter === s ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}">${s}</button>
                 `).join('')}
               </div>
-              <select onchange="ui.taskCourseFilter=this.value; renderApp();" class="px-3 py-1.5 rounded-xl text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+              <select onchange="ui.taskCourseFilter=this.value; updateTasksListOnly();" class="px-3 py-1.5 rounded-xl text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-800 dark:text-slate-200">
                 ${courseList.map(c => `<option value="${esc(c)}" ${ui.taskCourseFilter === c ? 'selected' : ''}>${esc(c === 'All' ? 'All Courses' : c)}</option>`).join('')}
               </select>
             </div>
 
-            <div class="space-y-2.5">
-              ${filtered.length > 0 ? filtered.map(t => {
-                const left = diffDays(todayStr, t.dueDate);
-                const priCls = t.priority === 'High' ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300' : t.priority === 'Medium' ? 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
-                return `
-                  <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-start gap-3 ${t.done ? 'bg-slate-50/70 dark:bg-slate-800/30 opacity-65' : 'bg-white dark:bg-slate-900'}">
-                    <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggleTaskDone('${t.id}')" class="mt-1 w-4 h-4 rounded accent-emerald-600 cursor-pointer" />
-                    <div class="min-w-0 flex-1">
-                      <div class="flex flex-wrap items-center gap-1.5">
-                        <span class="text-sm font-bold ${t.done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(t.title)}</span>
-                        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${priCls}">${esc(t.priority)}</span>
-                      </div>
-                      <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${esc(t.course)} • ${esc(t.type)} • Due ${formatDisplayDate(t.dueDate)} ${!t.done ? `(${left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`})` : ''}</p>
-                    </div>
-                    <div class="flex items-center gap-1 shrink-0">
-                      <button onclick="openTaskFormModal('${t.id}')" class="p-1.5 rounded-lg text-xs text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">Edit</button>
-                      <button onclick="deleteTask('${t.id}')" class="p-1.5 rounded-lg text-xs text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40">Del</button>
-                    </div>
-                  </div>
-                `;
-              }).join('') : '<p class="text-xs text-slate-400 italic text-center py-6">No tasks match the current filter.</p>'}
+            <div id="tasksListContainer" class="space-y-2.5">
+              ${buildTasksListHTML()}
             </div>
           </section>
         </div>
@@ -1909,16 +2108,115 @@
             <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">Open Link ↗</a>
             <div class="flex items-center gap-1.5">
               <button onclick="openResFormModal('${r.id}')" class="text-[11px] text-slate-500 hover:underline">Edit</button>
-              <button onclick="deleteResource('${r.id}')" class="text-[11px] text-rose-500 hover:underline">Del</button>
+              ${r.isCustom ? `<button onclick="deleteResource('${r.id}')" class="text-[11px] text-rose-500 hover:underline">Del</button>` : ''}
             </div>
           </div>
         </div>
       `).join('');
     }
+    function openPostponeClassModal(dateStr, classId) {
+      const base = appData.routine.find(c => c.id === classId);
+      if (!base) return;
+      const ov = (appData.overrides[dateStr] && appData.overrides[dateStr][classId]) || {};
+      openGenericModal(`
+        <form onsubmit="submitPostponeClass(event, '${dateStr}', '${classId}')" class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Postpone Class</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">${esc(formatClassLabel(base, 'both'))} • ${formatDisplayDate(dateStr)}</p>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">Reason (Optional)</label>
+            <input id="ppReason" type="text" value="${esc(ov.postponeReason || '')}" placeholder="e.g., Faculty unavailable, Extra lab..." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-600 text-white">Mark Postponed</button>
+          </div>
+        </form>
+      `);
+    }
 
-    function updateResourcesListOnly() {
-      const grid = document.getElementById('resourcesGrid');
-      if (grid) grid.innerHTML = buildResourcesGridHTML();
+    function submitPostponeClass(e, dateStr, classId) {
+      e.preventDefault();
+      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
+      appData.overrides[dateStr][classId] = {
+        ...(appData.overrides[dateStr][classId] || {}),
+        postponed: true,
+        cancelled: true,
+        postponeReason: document.getElementById('ppReason').value.trim(),
+      };
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast('Class marked as Postponed');
+    }
+
+    function openRescheduleModal(dateStr, classId) {
+      const base = appData.routine.find(c => c.id === classId);
+      if (!base) return;
+      const ov = (appData.overrides[dateStr] && appData.overrides[dateStr][classId]) || {};
+      openGenericModal(`
+        <form onsubmit="submitReschedule(event, '${dateStr}', '${classId}')" class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Reschedule Class</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">${esc(formatClassLabel(base, 'both'))} (from ${formatDisplayDate(dateStr)})</p>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">New Date</label>
+            <input id="rsDate" type="date" value="${ov.rescheduledToDate || dateStr}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">Start Time</label>
+              <input id="rsStart" type="time" value="${ov.startTime || base.startTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">End Time</label>
+              <input id="rsEnd" type="time" value="${ov.endTime || base.endTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">Room</label>
+            <input id="rsRoom" type="text" value="${esc(ov.room || base.room)}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <button type="button" onclick="clearReschedule('${dateStr}', '${classId}')" class="text-xs font-semibold text-rose-500">Restore Original</button>
+            <div class="flex gap-2">
+              <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">Cancel</button>
+              <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save Reschedule</button>
+            </div>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitReschedule(e, dateStr, classId) {
+      e.preventDefault();
+      const newDate = document.getElementById('rsDate').value || dateStr;
+      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
+      appData.overrides[dateStr][classId] = {
+        ...(appData.overrides[dateStr][classId] || {}),
+        postponed: false,
+        cancelled: false,
+        rescheduledToDate: newDate,
+        startTime: document.getElementById('rsStart').value,
+        endTime: document.getElementById('rsEnd').value,
+        room: document.getElementById('rsRoom').value.trim(),
+      };
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast(newDate !== dateStr ? `Rescheduled to ${formatDisplayDate(newDate)}` : 'Class rescheduled');
+    }
+
+    function clearReschedule(dateStr, classId) {
+      if (appData.overrides[dateStr]) delete appData.overrides[dateStr][classId];
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast('Restored original class schedule');
     }
 
     function renderResourcesTab() {
@@ -2080,8 +2378,11 @@
         clsSec.classList.remove('hidden');
         clsWrap.innerHTML = dayClasses.map(cls => {
           let note = '';
-          let isOff = cls.cancelled;
+          let isOff = cls.postponed || cls.movedOut;
           let isExam = false;
+          if (cls.postponed) note = `Postponed${cls.postponeReason ? ': ' + cls.postponeReason : ''}`;
+          else if (cls.movedOut) note = `Rescheduled to ${formatDisplayDate(cls.rescheduledToDate)}`;
+          else if (cls.incomingFromDate) note = `Rescheduled from ${formatDisplayDate(cls.incomingFromDate)}`;
           if (cls.code === 'Chem 4154' && CHEM_4154_SCHEDULE[dateStr]) {
             const info = CHEM_4154_SCHEDULE[dateStr];
             isOff = isOff || info.status === 'off';
@@ -2185,76 +2486,6 @@
       renderApp();
     }
 
-    function toggleCancelToday(dateStr, classId) {
-      haptic(8);
-      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
-      const cur = appData.overrides[dateStr][classId] || {};
-      cur.cancelled = !cur.cancelled;
-      appData.overrides[dateStr][classId] = cur;
-      saveAppData();
-      renderApp();
-      showToast(cur.cancelled ? 'Marked cancelled for this day' : 'Class restored for this day');
-    }
-
-    function openRescheduleModal(dateStr, classId) {
-      const base = appData.routine.find(c => c.id === classId);
-      if (!base) return;
-      const ov = (appData.overrides[dateStr] && appData.overrides[dateStr][classId]) || {};
-      openGenericModal(`
-        <form onsubmit="submitReschedule(event, '${dateStr}', '${classId}')" class="p-5 space-y-3.5 overflow-y-auto">
-          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
-          <div>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Edit Class for ${formatDisplayDate(dateStr)}</h3>
-            <p class="text-xs text-slate-500">${esc(formatClassLabel(base, 'both'))} (only affects this date)</p>
-          </div>
-          <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-semibold mb-1">Start Time</label>
-              <input id="rsStart" type="time" value="${ov.startTime || base.startTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
-            </div>
-            <div>
-              <label class="block text-xs font-semibold mb-1">End Time</label>
-              <input id="rsEnd" type="time" value="${ov.endTime || base.endTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
-            </div>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1">Room</label>
-            <input id="rsRoom" type="text" value="${esc(ov.room || base.room)}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
-          </div>
-          <div class="flex items-center justify-between pt-2">
-            <button type="button" onclick="clearReschedule('${dateStr}', '${classId}')" class="text-xs font-semibold text-rose-500">Reset to Default</button>
-            <div class="flex gap-2">
-              <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
-              <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save</button>
-            </div>
-          </div>
-        </form>
-      `);
-    }
-
-    function submitReschedule(e, dateStr, classId) {
-      e.preventDefault();
-      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
-      appData.overrides[dateStr][classId] = {
-        ...(appData.overrides[dateStr][classId] || {}),
-        startTime: document.getElementById('rsStart').value,
-        endTime: document.getElementById('rsEnd').value,
-        room: document.getElementById('rsRoom').value.trim(),
-      };
-      saveAppData();
-      closeGenericModal();
-      renderApp();
-      showToast('Updated schedule for this date');
-    }
-
-    function clearReschedule(dateStr, classId) {
-      if (appData.overrides[dateStr]) delete appData.overrides[dateStr][classId];
-      saveAppData();
-      closeGenericModal();
-      renderApp();
-      showToast('Restored default class time');
-    }
-
     function openClassFormModal(classId = null) {
       const existing = classId ? appData.routine.find(c => c.id === classId) : null;
       const defaultDay = typeof ui.mobileRoutineDay === 'number' ? ui.mobileRoutineDay : 1;
@@ -2308,7 +2539,7 @@
             </div>
           </div>
           <div class="flex items-center justify-between pt-2">
-            ${existing ? `<button type="button" onclick="deleteClassItem('${existing.id}')" class="text-xs font-semibold text-rose-500">Delete Class</button>` : '<span></span>'}
+            ${existing && existing.isCustom ? `<button type="button" onclick="deleteClassItem('${existing.id}')" class="text-xs font-semibold text-rose-500">Delete Class</button>` : '<span></span>'}
             <div class="flex gap-2">
               <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
               <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save</button>
@@ -2320,6 +2551,7 @@
 
     function submitClassForm(e, classId) {
       e.preventDefault();
+      const prev = classId ? appData.routine.find(c => c.id === classId) : null;
       const item = {
         id: classId || ('c_' + Date.now()),
         code: document.getElementById('cfCode').value.trim(),
@@ -2330,6 +2562,7 @@
         endTime: document.getElementById('cfEnd').value,
         room: document.getElementById('cfRoom').value.trim(),
         faculty: document.getElementById('cfFaculty').value.trim() || 'TBA',
+        isCustom: prev ? Boolean(prev.isCustom) : true,
       };
       if (classId) {
         const idx = appData.routine.findIndex(c => c.id === classId);
@@ -2340,7 +2573,7 @@
       saveAppData();
       closeGenericModal();
       renderApp();
-      showToast(classId ? 'Class updated' : 'Class added');
+      showToast(classId ? 'Class updated' : 'Custom class added');
     }
 
     function deleteClassItem(id) {
@@ -2418,8 +2651,11 @@
         course: document.getElementById('tfCourse').value,
         type: document.getElementById('tfType').value,
         dueDate: document.getElementById('tfDue').value,
+        dueTime: prev ? (prev.dueTime || '') : '',
         priority: document.getElementById('tfPrio').value,
         done: prev ? prev.done : false,
+        postponed: prev ? Boolean(prev.postponed) : false,
+        isCustom: prev ? Boolean(prev.isCustom) : true,
       };
       if (taskId) {
         const idx = appData.tasks.findIndex(t => t.id === taskId);
@@ -2430,7 +2666,7 @@
       saveAppData();
       closeGenericModal();
       renderApp();
-      showToast(taskId ? 'Task updated' : 'Task added');
+      showToast(taskId ? 'Task updated' : 'Custom task added');
     }
 
     function toggleTaskDone(id) {
@@ -2438,16 +2674,117 @@
       const t = appData.tasks.find(x => x.id === id);
       if (t) {
         t.done = !t.done;
+        if (t.done) t.postponed = false;
         saveAppData();
-        renderApp();
+        if (ui.activeTab === 'tasks') updateTasksListOnly();
+        else renderApp();
+        if (t.done) {
+          showToast('Task marked as Completed', () => toggleTaskDone(id));
+        } else {
+          showToast('Task restored to Pending');
+        }
       }
+    }
+
+    function openPostponeTaskModal(taskId) {
+      const t = appData.tasks.find(x => x.id === taskId);
+      if (!t) return;
+      openGenericModal(`
+        <div class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Postpone Task</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${esc(t.title)}</p>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <button onclick="applyPostponeTask('${t.id}', 1)" class="touch-press py-2.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800/60">+1 Day</button>
+            <button onclick="applyPostponeTask('${t.id}', 3)" class="touch-press py-2.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800/60">+3 Days</button>
+            <button onclick="applyPostponeTask('${t.id}', 7)" class="touch-press py-2.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800/60">+1 Week</button>
+          </div>
+          <button onclick="applyPostponeTask('${t.id}', 0)" class="touch-press w-full py-2.5 rounded-xl text-xs font-semibold bg-amber-600 text-white">Mark as Postponed (Keep Date)</button>
+          <button onclick="closeGenericModal()" class="w-full py-2 rounded-xl text-xs font-semibold text-slate-500">Cancel</button>
+        </div>
+      `);
+    }
+
+    function applyPostponeTask(taskId, addDays) {
+      const t = appData.tasks.find(x => x.id === taskId);
+      if (!t) return;
+      t.postponed = true;
+      t.done = false;
+      if (addDays > 0) t.dueDate = addDaysStr(t.dueDate, addDays);
+      saveAppData();
+      closeGenericModal();
+      if (ui.activeTab === 'tasks') updateTasksListOnly();
+      else renderApp();
+      showToast(addDays > 0 ? `Postponed by +${addDays} day(s)` : 'Marked as Postponed');
+    }
+
+    function openRescheduleTaskModal(taskId) {
+      const t = appData.tasks.find(x => x.id === taskId);
+      if (!t) return;
+      openGenericModal(`
+        <form onsubmit="submitRescheduleTask(event, '${t.id}')" class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Reschedule Task</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${esc(t.title)}</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">New Due Date</label>
+              <input id="rtDueDate" type="date" value="${t.dueDate}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1 text-slate-700 dark:text-slate-300">Time (Optional)</label>
+              <input id="rtDueTime" type="time" value="${t.dueTime || ''}" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white" />
+            </div>
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save Reschedule</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitRescheduleTask(e, taskId) {
+      e.preventDefault();
+      const t = appData.tasks.find(x => x.id === taskId);
+      if (!t) return;
+      t.dueDate = document.getElementById('rtDueDate').value;
+      t.dueTime = document.getElementById('rtDueTime').value;
+      t.postponed = false;
+      saveAppData();
+      closeGenericModal();
+      if (ui.activeTab === 'tasks') updateTasksListOnly();
+      else renderApp();
+      showToast(`Rescheduled to ${formatDisplayDate(t.dueDate)}`);
+    }
+
+    function confirmDeleteTask(id) {
+      const t = appData.tasks.find(x => x.id === id);
+      if (!t || !t.isCustom) return;
+      openGenericModal(`
+        <div class="p-5 space-y-4">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">Delete Custom Task?</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Remove "${esc(t.title)}" permanently?</p>
+          <div class="flex justify-end gap-2">
+            <button onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">Cancel</button>
+            <button onclick="deleteTask('${t.id}')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-600 text-white">Delete</button>
+          </div>
+        </div>
+      `);
     }
 
     function deleteTask(id) {
       appData.tasks = appData.tasks.filter(t => t.id !== id);
       saveAppData();
-      renderApp();
-      showToast('Task deleted');
+      closeGenericModal();
+      if (ui.activeTab === 'tasks') updateTasksListOnly();
+      else renderApp();
+      showToast('Custom task deleted');
     }
 
     function openResFormModal(resId = null) {
@@ -2493,6 +2830,7 @@
 
     function submitResForm(e, resId) {
       e.preventDefault();
+      const prev = resId ? appData.resources.find(r => r.id === resId) : null;
       const item = {
         id: resId || ('r_' + Date.now()),
         title: document.getElementById('rfTitle').value.trim(),
@@ -2500,6 +2838,7 @@
         kind: document.getElementById('rfKind').value,
         url: document.getElementById('rfUrl').value.trim(),
         note: document.getElementById('rfNote').value.trim(),
+        isCustom: prev ? Boolean(prev.isCustom) : true,
       };
       if (resId) {
         const idx = appData.resources.findIndex(r => r.id === resId);
@@ -2719,7 +3058,12 @@
     document.addEventListener('DOMContentLoaded', () => {
       initTheme();
       setupAndroidPWA();
+      if (isNativeAPK()) {
+        const webRow = document.getElementById('moreWebOnlyRow');
+        if (webRow) webRow.classList.add('hidden');
+      }
       renderApp();
+      if (ui.alertsEnabled) scheduleNativeClassNotifications();
       checkUpcomingClassAlert();
 
       document.getElementById('btnToday').onclick = () => {
@@ -2752,6 +3096,19 @@
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') { closeDayModal(); closeGenericModal(); closeMoreSheet(); }
       });
+
+      // Android Hardware Back Button support (Capacitor + Browser History)
+      if (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) {
+        try {
+          window.Capacitor.Plugins.App.addListener('backButton', () => {
+            if (!document.getElementById('dayModal').classList.contains('hidden')) { closeDayModal(); return; }
+            if (!document.getElementById('genericModal').classList.contains('hidden')) { closeGenericModal(); return; }
+            if (!document.getElementById('moreSheet').classList.contains('hidden')) { closeMoreSheet(); return; }
+            if (ui.activeTab !== 'dashboard') { switchTab('dashboard'); return; }
+            window.Capacitor.Plugins.App.exitApp();
+          });
+        } catch (e) {}
+      }
 
       // Auto-refresh live clock, live class progress, and 10-min alerts every minute
       setInterval(() => {
