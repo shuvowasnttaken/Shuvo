@@ -19,16 +19,31 @@ jobs:
           node-version: '20'
 
       - name: Setup Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
+
+      - name: Bundle Offline Tailwind CSS
+        run: |
+          curl -sL https://cdn.tailwindcss.com -o www/tailwind.js
+          sed -i 's|https://cdn.tailwindcss.com|./tailwind.js|g' www/index.html
 
       - name: Install dependencies & Add Android
         run: |
           npm install
           npx cap add android
           npx cap sync android
+
+      - name: Generate Custom IUT Routine Icon & Splash
+        run: |
+          mkdir -p assets
+          echo '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#059669"/></svg>' > assets/icon-background.svg
+          echo '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect x="232" y="256" width="560" height="540" rx="88" fill="none" stroke="#ffffff" stroke-width="56"/><line x1="232" y1="430" x2="792" y2="430" stroke="#ffffff" stroke-width="52"/><line x1="372" y1="184" x2="372" y2="310" stroke="#ffffff" stroke-width="56" stroke-linecap="round"/><line x1="652" y1="184" x2="652" y2="310" stroke="#ffffff" stroke-width="56" stroke-linecap="round"/><text x="512" y="685" font-family="Arial, sans-serif" font-size="180" font-weight="bold" fill="#ffffff" text-anchor="middle">IUT</text></svg>' > assets/icon-foreground.svg
+          echo '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="220" fill="#059669"/><rect x="232" y="256" width="560" height="540" rx="88" fill="none" stroke="#ffffff" stroke-width="56"/><line x1="232" y1="430" x2="792" y2="430" stroke="#ffffff" stroke-width="52"/><line x1="372" y1="184" x2="372" y2="310" stroke="#ffffff" stroke-width="56" stroke-linecap="round"/><line x1="652" y1="184" x2="652" y2="310" stroke="#ffffff" stroke-width="56" stroke-linecap="round"/><text x="512" y="685" font-family="Arial, sans-serif" font-size="180" font-weight="bold" fill="#ffffff" text-anchor="middle">IUT</text></svg>' > assets/icon-only.svg
+          echo '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2732 2732"><rect width="2732" height="2732" fill="#0f172a"/><rect x="1066" y="1066" width="600" height="600" rx="140" fill="#059669"/><text x="1366" y="1430" font-family="Arial, sans-serif" font-size="210" font-weight="bold" fill="#ffffff" text-anchor="middle">IUT</text></svg>' > assets/splash.svg
+          cp assets/splash.svg assets/splash-dark.svg
+          npx @capacitor/assets generate --android --iconBackgroundColor '#059669' --splashBackgroundColor '#0f172a' --splashBackgroundColorDark '#0f172a'
 
       - name: Build Debug APK
         run: |
@@ -39,5 +54,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: IUT-Routine-APK
+          name: IUT-Routine-v2-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
