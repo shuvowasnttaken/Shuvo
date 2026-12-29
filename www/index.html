@@ -1,0 +1,2771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>IUT Academic Calendar &amp; Routine (2025–2026)</title>
+
+  <!-- Android PWA & Mobile App Meta Tags -->
+  <meta name="application-name" content="IUT Routine" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0f172a" id="metaThemeColor" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23059669'/%3E%3Cpath d='M20 14v6m24-6v6M16 28h32M18 18h28a4 4 0 014 4v24a4 4 0 01-4 4H18a4 4 0 01-4-4V22a4 4 0 014-4z' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .print-break-avoid { break-inside: avoid; page-break-inside: avoid; }
+      .print-shadow-none { box-shadow: none !important; border-color: #cbd5e1 !important; }
+    }
+
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade { animation: fadeIn 0.2s ease-out forwards; }
+
+    @keyframes slideUpSheet {
+      from { opacity: 0; transform: translateY(28px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-sheet { animation: slideUpSheet 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+
+    html, body {
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: contain;
+    }
+    .pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+    .pt-safe { padding-top: env(safe-area-inset-top); }
+    .touch-press:active { transform: scale(0.96); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen transition-colors duration-200 selection:bg-emerald-500/20">
+
+  <!-- Main Container -->
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-2 sm:pt-6 pb-28 md:pb-8">
+
+    <!-- Compact Sticky Android Top App Bar (Mobile) + Full Header (Desktop) -->
+    <header class="sticky top-2 md:static z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 rounded-2xl px-3.5 py-3 sm:p-5 shadow-sm mb-4 sm:mb-5 print-shadow-none pt-safe">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+          <!-- Emerald Calendar Emblem -->
+          <div class="shrink-0 w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <h1 class="text-sm sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white truncate">
+                <span class="sm:hidden">IUT Routine</span>
+                <span class="hidden sm:inline">IUT Academic Calendar &amp; Routine</span>
+              </h1>
+              <span class="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 shrink-0">
+                IUT • Dhaka
+              </span>
+              <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium hidden lg:inline">
+                Approved by 56th GB • No. ACD/01.10/39
+              </span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">
+              <span class="sm:hidden">2025–2026 Academic Year</span>
+              <span class="hidden sm:inline">Islamic University of Technology • 2025–2026 Academic Year (Oct 2026 – Oct 2027)</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Right-Aligned Action Buttons -->
+        <div class="shrink-0 flex items-center gap-1.5 sm:gap-2 no-print">
+          <button id="btnToday" class="touch-press px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+            Today
+          </button>
+
+          <!-- Class Alert Bell Toggle -->
+          <button id="btnAlerts" onclick="toggleClassAlerts()" class="touch-press p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all relative" aria-label="Toggle Class Reminders" title="10-min Class Reminder">
+            <svg id="bellIcon" class="w-4 h-4 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+            </svg>
+            <span id="bellActiveDot" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-800"></span>
+          </button>
+
+          <button id="btnExportICS" class="hidden md:inline-flex touch-press items-center gap-1.5 px-3 py-1.5 text-xs sm:text-sm font-medium rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span>Export .ics</span>
+          </button>
+
+          <button id="btnPrint" class="hidden md:inline-flex touch-press items-center gap-1.5 px-3 py-1.5 text-xs sm:text-sm font-medium rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all" title="Print View">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Print</span>
+          </button>
+
+          <button id="btnTheme" class="touch-press p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+            <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg class="w-4 h-4 block dark:hidden text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Desktop Integrated Pill Navigation Bar -->
+      <nav id="mainNavTabs" class="hidden md:flex mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 items-center gap-1.5 overflow-x-auto hide-scrollbar no-print"></nav>
+    </header>
+
+    <!-- Main Dynamic View Container -->
+    <main id="appMain" class="space-y-4 sm:space-y-5"></main>
+
+  </div>
+
+  <!-- Android Floating Action Button (Mobile Only) -->
+  <button id="mobileFab" class="md:hidden fixed right-4 bottom-20 z-30 px-4 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-600/30 flex items-center gap-2 font-semibold text-xs touch-press transition-all no-print" aria-label="Quick Add">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+    </svg>
+    <span id="mobileFabLabel">Add</span>
+  </button>
+
+  <!-- Android Material 3 Bottom Navigation Bar (Mobile Only) -->
+  <nav id="mobileBottomNav" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 pb-safe shadow-[0_-4px_20px_rgba(0,0,0,0.06)] no-print"></nav>
+
+  <!-- Android "More" Bottom Sheet Drawer -->
+  <div id="moreSheet" class="fixed inset-0 z-50 hidden items-end bg-slate-950/60 backdrop-blur-sm no-print" role="dialog" aria-modal="true">
+    <div class="w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 rounded-t-3xl p-5 pb-safe shadow-2xl animate-sheet">
+      <div class="w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto mb-4"></div>
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-base font-bold text-slate-900 dark:text-white">More Tools &amp; Views</h3>
+        <button onclick="closeMoreSheet()" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <button onclick="closeMoreSheet(); switchTab('year');" class="touch-press flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 text-left">
+          <span class="w-9 h-9 rounded-xl bg-violet-100 dark:bg-violet-900/50 text-violet-600 dark:text-violet-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
+          </span>
+          <div><p class="text-xs font-bold text-slate-900 dark:text-white">All 13 Months</p><p class="text-[10px] text-slate-500">Year overview</p></div>
+        </button>
+        <button onclick="closeMoreSheet(); switchTab('resources');" class="touch-press flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 text-left">
+          <span class="w-9 h-9 rounded-xl bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+          </span>
+          <div><p class="text-xs font-bold text-slate-900 dark:text-white">Study Hub</p><p class="text-[10px] text-slate-500">Links &amp; Faculty</p></div>
+        </button>
+        <button onclick="closeMoreSheet(); switchTab('share');" class="touch-press flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 text-left">
+          <span class="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" /></svg>
+          </span>
+          <div><p class="text-xs font-bold text-slate-900 dark:text-white">Share &amp; Settings</p><p class="text-[10px] text-slate-500">Backup &amp; APK</p></div>
+        </button>
+        <button onclick="closeMoreSheet(); exportToICS();" class="touch-press flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 text-left">
+          <span class="w-9 h-9 rounded-xl bg-amber-100 dark:bg-amber-900/50 text-amber-600 dark:text-amber-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+          </span>
+          <div><p class="text-xs font-bold text-slate-900 dark:text-white">Export .ics</p><p class="text-[10px] text-slate-500">Google Calendar</p></div>
+        </button>
+      </div>
+      <div class="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+        <button onclick="closeMoreSheet(); triggerAndroidInstall();" class="touch-press flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+          <span>Install as Android App</span>
+        </button>
+        <button onclick="closeMoreSheet(); window.print();" class="touch-press py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200">
+          Print
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-24 md:bottom-5 left-4 right-4 md:left-auto md:right-5 z-[60] hidden transform transition-all duration-300 no-print">
+    <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-2xl md:rounded-xl shadow-lg text-sm font-medium flex items-center justify-center md:justify-start gap-2">
+      <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+      <span id="toastMsg">Action completed</span>
+    </div>
+  </div>
+
+  <!-- Day Details & Personal Note Modal (Android Bottom Sheet on Mobile) -->
+  <div id="dayModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-0 sm:p-4 no-print" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-slate-900 border-t sm:border border-slate-200 dark:border-slate-800 rounded-t-3xl sm:rounded-2xl max-w-md w-full shadow-2xl overflow-hidden animate-sheet sm:animate-fade pb-safe sm:pb-0">
+      <div class="sm:hidden pt-3 flex justify-center">
+        <span class="w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span>
+      </div>
+      <div class="px-5 py-3.5 sm:py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <p id="modalDayWeekday" class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Monday</p>
+          <h3 id="modalDayTitle" class="text-lg font-bold text-slate-900 dark:text-white">26 October 2026</h3>
+        </div>
+        <button onclick="closeDayModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Close">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 max-h-[75vh] overflow-y-auto">
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Academic &amp; Holiday Events</h4>
+          <div id="modalEventsList" class="space-y-2"></div>
+        </div>
+
+        <div id="modalClassesSection" class="hidden pt-3 border-t border-slate-100 dark:border-slate-800">
+          <div class="flex items-center justify-between mb-2">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Scheduled Classes</h4>
+            <span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Lunch: 1:00–2:30 PM</span>
+          </div>
+          <div id="modalClassesList" class="space-y-2"></div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 dark:border-slate-800">
+          <label for="personalNoteInput" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">
+            Personal Note / Reminder (Saved Locally)
+          </label>
+          <textarea id="personalNoteInput" rows="3" placeholder="e.g., Quiz 2, Lab report submission, Project deadline..."
+            class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+          <div class="mt-3 flex items-center justify-between gap-2">
+            <button id="btnDeleteNote" onclick="deleteSelectedDayNote()" class="px-3 py-2 text-xs font-medium rounded-xl text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors hidden">
+              Delete Note
+            </button>
+            <div class="flex items-center gap-2 ml-auto">
+              <button onclick="closeDayModal()" class="px-3.5 py-2 text-xs font-medium rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                Close
+              </button>
+              <button onclick="saveSelectedDayNote()" class="px-4 py-2 text-xs font-semibold rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-colors">
+                Save Note
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Generic Form / Confirm Modal (Android Bottom Sheet on Mobile) -->
+  <div id="genericModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-0 sm:p-4 no-print" role="dialog" aria-modal="true">
+    <div id="genericModalCard" class="bg-white dark:bg-slate-900 border-t sm:border border-slate-200 dark:border-slate-800 rounded-t-3xl sm:rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden max-h-[88vh] flex flex-col animate-sheet sm:animate-fade pb-safe sm:pb-0"></div>
+  </div>
+
+  <!-- Application Logic -->
+  <script>
+    // =========================================================================
+    // 1. OFFICIAL IUT 2025–2026 CALENDAR DATA & COURSE DEFINITIONS
+    // =========================================================================
+    const STORAGE_KEY = 'iut_routine_pro_data_v3';
+    const NOTES_STORAGE_KEY = 'iut_calendar_2025_2026_notes';
+    const PREFS_KEY = 'iut_routine_pro_prefs_v4';
+    const THEME_KEY = 'iut_cal_theme';
+
+    const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    const DAY_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+    const NAV_TABS = [
+      { id: 'dashboard', label: 'Front View' },
+      { id: 'month',     label: 'Monthly Calendar' },
+      { id: 'year',      label: 'All 13 Months' },
+      { id: 'routine',   label: 'Weekly Routine' },
+      { id: 'tasks',     label: 'Tasks & Exams' },
+      { id: 'resources', label: 'Study Hub' },
+      { id: 'share',     label: 'Share & Settings' },
+    ];
+
+    const CATEGORIES = {
+      classes: {
+        label: 'Classes',
+        bg: 'bg-blue-50 dark:bg-blue-950/40',
+        badge: 'bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200',
+        dot: 'bg-blue-500',
+        border: 'border-blue-200 dark:border-blue-800/60',
+      },
+      exam: {
+        label: 'Examinations',
+        bg: 'bg-rose-50 dark:bg-rose-950/40',
+        badge: 'bg-rose-100 text-rose-800 dark:bg-rose-900/60 dark:text-rose-200',
+        dot: 'bg-rose-500',
+        border: 'border-rose-200 dark:border-rose-800/60',
+      },
+      break: {
+        label: 'Breaks & Vacations',
+        bg: 'bg-emerald-50 dark:bg-emerald-950/40',
+        badge: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200',
+        dot: 'bg-emerald-500',
+        border: 'border-emerald-200 dark:border-emerald-800/60',
+      },
+      holiday: {
+        label: 'Official Holidays',
+        bg: 'bg-amber-50 dark:bg-amber-950/40',
+        badge: 'bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-200',
+        dot: 'bg-amber-500',
+        border: 'border-amber-200 dark:border-amber-800/60',
+      },
+      post: {
+        label: 'Post-Academic / Milestones',
+        bg: 'bg-violet-50 dark:bg-violet-950/40',
+        badge: 'bg-violet-100 text-violet-800 dark:bg-violet-900/60 dark:text-violet-200',
+        dot: 'bg-violet-500',
+        border: 'border-violet-200 dark:border-violet-800/60',
+      },
+      ramadan: {
+        label: 'Ramadan Days*',
+        bg: 'bg-teal-50 dark:bg-teal-950/40',
+        badge: 'bg-teal-100 text-teal-800 dark:bg-teal-900/60 dark:text-teal-200',
+        dot: 'bg-teal-500',
+        border: 'border-teal-200 dark:border-teal-800/60',
+      },
+    };
+
+    const RAMADAN_START_DATE = '2027-02-09';
+    const RAMADAN_TOTAL_DAYS = 30;
+
+    const MONTHS = [
+      { year: 2026, month: 9,  label: 'Oct 26', full: 'October 2026',   semester: 'Winter Semester (1-1)' },
+      { year: 2026, month: 10, label: 'Nov 26', full: 'November 2026',  semester: 'Winter Semester (1-1)' },
+      { year: 2026, month: 11, label: 'Dec 26', full: 'December 2026',  semester: 'Winter Semester (1-1)' },
+      { year: 2027, month: 0,  label: 'Jan 27', full: 'January 2027',   semester: 'Winter Semester (1-1)' },
+      { year: 2027, month: 1,  label: 'Feb 27', full: 'February 2027',  semester: 'Winter Semester (1-1) • Ramadan*' },
+      { year: 2027, month: 2,  label: 'Mar 27', full: 'March 2027',     semester: 'Winter Break • Ramadan* • Summer Sem' },
+      { year: 2027, month: 3,  label: 'Apr 27', full: 'April 2027',     semester: 'Summer Semester (1-2)' },
+      { year: 2027, month: 4,  label: 'May 27', full: 'May 2027',       semester: 'Summer Semester (1-2)' },
+      { year: 2027, month: 5,  label: 'Jun 27', full: 'June 2027',      semester: 'Summer Semester (1-2)' },
+      { year: 2027, month: 6,  label: 'Jul 27', full: 'July 2027',      semester: 'Summer Semester (1-2)' },
+      { year: 2027, month: 7,  label: 'Aug 27', full: 'August 2027',    semester: 'Summer Finals & Post-Academic' },
+      { year: 2027, month: 8,  label: 'Sep 27', full: 'September 2027', semester: 'Post-Academic & Year-End Break' },
+      { year: 2027, month: 9,  label: 'Oct 27', full: 'October 2027',   semester: 'Year-End Break & AY 2026–27' },
+    ];
+
+    const COURSE_SHORT_NAMES = {
+      'Phy 4153':  'Physics',
+      'CEE 4103':  'Surveying',
+      'HUM 4152':  'English',
+      'CEE 4102':  'Drawing Lab',
+      'Chem 4153': 'Chemistry',
+      'MCE 4194':  'Workshop',
+      'HUM 4157':  'Humanities',
+      'Chem 4154': 'Chem Lab',
+      'Math 4153': 'Math',
+      'CEE 4101':  'Mechanics',
+      'Phy 4154':  'Phy Lab',
+    };
+
+    const DEFAULT_ROUTINE = [
+      { id: 'c1',  day: 1, code: 'Phy 4153',  name: 'Physics',       startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'DFM / AS',            type: 'theory' },
+      { id: 'c2',  day: 1, code: 'CEE 4103',  name: 'Surveying',     startTime: '10:30', endTime: '12:10', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory' },
+      { id: 'c3',  day: 1, code: 'HUM 4152',  name: 'English',       startTime: '14:30', endTime: '16:10', room: '101 (AB-02)',   faculty: 'TVE 2',               type: 'theory' },
+      { id: 'c4',  day: 2, code: 'CEE 4103',  name: 'Surveying',     startTime: '11:20', endTime: '13:00', room: '101 (AB-02)',   faculty: 'SMR',                 type: 'theory' },
+      { id: 'c5',  day: 2, code: 'CEE 4102',  name: 'Drawing Lab',   startTime: '14:30', endTime: '17:00', room: '101 (AB-02)',   faculty: 'MH / EHM / Faculty A',type: 'lab' },
+      { id: 'c6',  day: 3, code: 'Chem 4153', name: 'Chemistry',     startTime: '08:00', endTime: '10:30', room: '101 (AB-02)',   faculty: 'MoH',                 type: 'theory' },
+      { id: 'c7',  day: 3, code: 'MCE 4194',  name: 'Workshop',      startTime: '10:30', endTime: '13:00', room: 'Workshop',      faculty: 'MPE1',                type: 'lab' },
+      { id: 'c8',  day: 3, code: 'HUM 4157',  name: 'Humanities',    startTime: '14:30', endTime: '16:10', room: '103 (AB-03)',   faculty: 'SAH',                 type: 'theory' },
+      { id: 'c9',  day: 4, code: 'Chem 4154', name: 'Chem Lab',      startTime: '08:00', endTime: '10:30', room: 'Chemistry Lab', faculty: 'PANC / DNR',          type: 'lab' },
+      { id: 'c10', day: 4, code: 'Math 4153', name: 'Math',          startTime: '10:30', endTime: '13:00', room: '101 (AB-02)',   faculty: 'ME',                  type: 'theory' },
+      { id: 'c11', day: 5, code: 'CEE 4101',  name: 'Mechanics',     startTime: '08:50', endTime: '10:30', room: '204 (AB-02)',   faculty: 'ANC',                 type: 'theory' },
+      { id: 'c12', day: 5, code: 'Phy 4154',  name: 'Phy Lab',       startTime: '10:30', endTime: '13:00', room: 'Physics Lab',   faculty: 'RI / AS / DFM',       type: 'lab' },
+    ];
+
+    const CHEM_4154_SCHEDULE = {
+      '2026-12-10': { week: 7,  status: 'active', kind: 'lab',  title: 'Exp 03',   detail: 'Scheduled Lab Session' },
+      '2026-12-31': { week: 8,  status: 'off',    kind: 'off',  title: 'Off Week', detail: 'No Lab Scheduled' },
+      '2027-01-07': { week: 9,  status: 'active', kind: 'lab',  title: 'Exp 04',   detail: 'Combined Session' },
+      '2027-01-14': { week: 10, status: 'active', kind: 'lab',  title: 'Exp 05',   detail: 'Combined Session' },
+      '2027-01-21': { week: 11, status: 'active', kind: 'exam', title: 'Lab Test', detail: 'Chemistry Lab Assessment' },
+      '2027-01-28': { week: 12, status: 'off',    kind: 'off',  title: 'Off Week', detail: 'No Lab Scheduled' },
+      '2027-02-04': { week: 13, status: 'active', kind: 'exam', title: 'Viva',     detail: 'Chemistry Lab Viva' },
+      '2027-02-11': { week: 14, status: 'off',    kind: 'off',  title: 'Off Week', detail: 'No Lab Scheduled' },
+    };
+
+    const PHY_4154_SCHEDULE = {
+      '2026-10-30': { week: 1,  status: 'active', kind: 'lab', title: 'Intro Lab',  detail: 'First Lab Class (All)' },
+      '2026-11-06': { week: 2,  status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 1' },
+      '2026-11-13': { week: 3,  status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2026-11-20': { week: 4,  status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 2' },
+      '2026-11-27': { week: 5,  status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2026-12-04': { week: 6,  status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 3' },
+      '2026-12-11': { week: 7,  status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2027-01-01': { week: 8,  status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 4' },
+      '2027-01-08': { week: 9,  status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2027-01-15': { week: 10, status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 5' },
+      '2027-01-22': { week: 11, status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2027-01-29': { week: 12, status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 6' },
+      '2027-02-05': { week: 13, status: 'off',    kind: 'off', title: 'Off Week',   detail: 'Alternate Batch Week' },
+      '2027-02-12': { week: 14, status: 'active', kind: 'lab', title: 'Lab Active', detail: 'Session 7' },
+    };
+
+    const ACADEMIC_EVENTS = [
+      { id: 'chem4154-wk11-labtest', title: 'Chem 4154: Lab Test', shortTitle: 'Chem Lab Test', start: '2027-01-21', end: '2027-01-21', category: 'exam', semester: 'Winter Semester (1-1)', remarks: 'Week 11 • Thu 8:00–10:30 AM • Chemistry Lab', badgeType: 'labtest' },
+      { id: 'chem4154-wk13-viva',    title: 'Chem 4154: Viva',     shortTitle: 'Chem Lab Viva', start: '2027-02-04', end: '2027-02-04', category: 'exam', semester: 'Winter Semester (1-1)', remarks: 'Week 13 • Thu 8:00–10:30 AM • Chemistry Lab', badgeType: 'viva' },
+      { id: 'w-start',               title: 'Starting of Regular Classes (Winter)', shortTitle: 'Winter Classes Start', start: '2026-10-26', end: '2026-10-26', category: 'post', semester: 'Winter Semester (1-1)', remarks: 'Monday — Start of Academic Year 2025–2026' },
+      { id: 'w-cls-1',               title: 'Winter Classes – First Phase', shortTitle: 'Winter Classes (Ph 1)', start: '2026-10-26', end: '2026-12-11', category: 'classes', semester: 'Winter Semester (1-1)', remarks: '7 weeks' },
+      { id: 'w-mid',                 title: 'Mid-Semester Examination (Winter)', shortTitle: 'Winter Mid-Sem Exam', start: '2026-12-14', end: '2026-12-25', category: 'exam', semester: 'Winter Semester (1-1)', remarks: '2 weeks', badgeType: 'exam' },
+      { id: 'w-cls-2',               title: 'Winter Classes – Second Phase', shortTitle: 'Winter Classes (Ph 2)', start: '2026-12-28', end: '2027-02-12', category: 'classes', semester: 'Winter Semester (1-1)', remarks: '7 weeks' },
+      { id: 'w-final',               title: 'Semester Final Examination (Winter)', shortTitle: 'Winter Final Exam', start: '2027-02-15', end: '2027-02-26', category: 'exam', semester: 'Winter Semester (1-1)', remarks: '2 weeks', badgeType: 'exam' },
+      { id: 'w-break',               title: 'Winter Semester Break', shortTitle: 'Winter Break', start: '2027-03-01', end: '2027-03-19', category: 'break', semester: 'Winter Semester (1-1)', remarks: '3 weeks (includes Eid-ul-Fitr* 8–12 Mar; no additional closure)' },
+      { id: 's-start',               title: 'Starting of Regular Classes (Summer)', shortTitle: 'Summer Classes Start', start: '2027-03-22', end: '2027-03-22', category: 'post', semester: 'Summer Semester (1-2)', remarks: 'Monday' },
+      { id: 's-cls-1',               title: 'Summer Classes – First Phase', shortTitle: 'Summer Classes (Ph 1)', start: '2027-03-22', end: '2027-05-07', category: 'classes', semester: 'Summer Semester (1-2)', remarks: '7 weeks' },
+      { id: 's-eid-adha-vac',        title: 'Eid-ul-Adha* Vacation Period', shortTitle: 'Eid-ul-Adha* Break', start: '2027-05-10', end: '2027-05-21', category: 'break', semester: 'Summer Semester (1-2)', remarks: '1 week vacation in this duration (subject to moon sighting)' },
+      { id: 's-mid',                 title: 'Mid-Semester Examination (Summer)', shortTitle: 'Summer Mid-Sem Exam', start: '2027-05-24', end: '2027-06-04', category: 'exam', semester: 'Summer Semester (1-2)', remarks: '2 weeks', badgeType: 'exam' },
+      { id: 's-cls-2',               title: 'Summer Classes – Second Phase', shortTitle: 'Summer Classes (Ph 2)', start: '2027-06-07', end: '2027-07-30', category: 'classes', semester: 'Summer Semester (1-2)', remarks: '8 weeks' },
+      { id: 's-final',               title: 'Semester Final Examination (Summer)', shortTitle: 'Summer Final Exam', start: '2027-08-02', end: '2027-08-13', category: 'exam', semester: 'Summer Semester (1-2)', remarks: '2 weeks', badgeType: 'exam' },
+      { id: 'post-act',              title: 'Short Semester / Industrial Training / Admission / Convocation', shortTitle: 'Short Sem / Training', start: '2027-08-16', end: '2027-09-24', category: 'post', semester: 'Post-Academic Activities', remarks: '6 weeks' },
+      { id: 'year-end-break',        title: 'Year-End Break', shortTitle: 'Year-End Break', start: '2027-09-27', end: '2027-10-22', category: 'break', semester: 'Post-Academic Activities', remarks: '4 weeks' },
+      { id: 'next-ay-start',         title: 'Start of Academic Year 2026–2027', shortTitle: 'AY 2026–27 Starts', start: '2027-10-25', end: '2027-10-25', category: 'post', semester: 'Academic Year 2026–2027', remarks: 'Monday' },
+      { id: 'hol-victory',           title: 'Victory Day of Bangladesh', shortTitle: 'Victory Day', start: '2026-12-16', end: '2026-12-16', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-shab-e-barat',      title: 'Shab-e-Barat *', shortTitle: 'Shab-e-Barat*', start: '2027-01-24', end: '2027-01-24', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
+      { id: 'hol-shaheed',           title: 'Shaheed Day & International Mother Language Day', shortTitle: 'Shaheed Day', start: '2027-02-21', end: '2027-02-21', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-shab-e-qadr',       title: 'Shab-e-Qadr *', shortTitle: 'Shab-e-Qadr*', start: '2027-03-07', end: '2027-03-07', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
+      { id: 'hol-eid-fitr',          title: 'Eid-ul-Fitr *', shortTitle: 'Eid-ul-Fitr*', start: '2027-03-09', end: '2027-03-11', category: 'holiday', semester: 'Official Holiday', remarks: '* Falls within Winter Break; subject to sighting of the moon' },
+      { id: 'hol-independence',      title: 'Independence and National Day of Bangladesh', shortTitle: 'Independence Day', start: '2027-03-26', end: '2027-03-26', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-boishakh',          title: 'Bangla New Year', shortTitle: 'Bangla New Year', start: '2027-04-14', end: '2027-04-14', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-mayday',            title: 'May Day', shortTitle: 'May Day', start: '2027-05-01', end: '2027-05-01', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-eid-adha',          title: 'Eid-ul-Adha *', shortTitle: 'Eid-ul-Adha*', start: '2027-05-16', end: '2027-05-18', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
+      { id: 'hol-ashura',            title: 'Ashura *', shortTitle: 'Ashura*', start: '2027-06-15', end: '2027-06-15', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
+      { id: 'hol-uprising',          title: 'Mass Uprising Day', shortTitle: 'Mass Uprising Day', start: '2027-08-05', end: '2027-08-05', category: 'holiday', semester: 'Official Holiday', remarks: 'Public Holiday' },
+      { id: 'hol-milad',             title: 'Eid-e-Milad-un-Nabi (SM) *', shortTitle: 'Eid-e-Milad*', start: '2027-08-15', end: '2027-08-15', category: 'holiday', semester: 'Official Holiday', remarks: '* Subject to sighting of the moon' },
+    ];
+
+    const DEFAULT_TASKS = [
+      { id: 't1', title: 'Chem 4154 Exp 04 Lab Report Submission', course: 'Chem 4154', type: 'Lab Report', dueDate: '2027-01-07', priority: 'High', done: false },
+      { id: 't2', title: 'Math 4153 Calculus Problem Set 3', course: 'Math 4153', type: 'Assignment', dueDate: '2027-01-14', priority: 'Medium', done: false },
+      { id: 't3', title: 'Phy 4153 Quiz 2 Preparation', course: 'Phy 4153', type: 'Quiz', dueDate: '2027-01-18', priority: 'High', done: false },
+      { id: 't4', title: 'CEE 4102 AutoCAD Drawing Sheet 4', course: 'CEE 4102', type: 'Lab Report', dueDate: '2027-01-12', priority: 'Medium', done: false },
+    ];
+
+    const DEFAULT_RESOURCES = [
+      { id: 'r1', title: 'IUT Official Website & Notices', course: 'General', kind: 'Website', url: 'https://www.iutoic-dhaka.edu', note: 'Academic notices, results & official updates' },
+      { id: 'r2', title: 'CEE 4103 Surveying Lecture Drive', course: 'CEE 4103', kind: 'Drive', url: 'https://drive.google.com', note: 'Replace with your class Google Drive link' },
+      { id: 'r3', title: 'Chem 4154 Lab Manual & Viva Notes', course: 'Chem 4154', kind: 'PDF', url: 'https://drive.google.com', note: 'Exp 03, 04, 05 procedures & titration formulas' },
+      { id: 'r4', title: 'Math 4153 Engineering Calculus Playlist', course: 'Math 4153', kind: 'YouTube', url: 'https://youtube.com', note: 'Quick revision before finals' },
+    ];
+
+    // =========================================================================
+    // 2. PERSISTENCE & APPLICATION STATE
+    // =========================================================================
+    function deepClone(obj) { return JSON.parse(JSON.stringify(obj)); }
+
+    function loadAppData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            routine: Array.isArray(parsed.routine) ? parsed.routine : deepClone(DEFAULT_ROUTINE),
+            tasks: Array.isArray(parsed.tasks) ? parsed.tasks : deepClone(DEFAULT_TASKS),
+            resources: Array.isArray(parsed.resources) ? parsed.resources : deepClone(DEFAULT_RESOURCES),
+            overrides: parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : {},
+          };
+        }
+      } catch (e) {}
+      return {
+        routine: deepClone(DEFAULT_ROUTINE),
+        tasks: deepClone(DEFAULT_TASKS),
+        resources: deepClone(DEFAULT_RESOURCES),
+        overrides: {},
+      };
+    }
+
+    function saveAppData() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+    }
+
+    function loadNotes() {
+      try {
+        const raw = localStorage.getItem(NOTES_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) { return {}; }
+    }
+
+    function saveNotes() {
+      try { localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notesData)); } catch (e) {}
+    }
+
+    function loadPrefs() {
+      try {
+        const raw = localStorage.getItem(PREFS_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) { return {}; }
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(PREFS_KEY, JSON.stringify({
+          showDailyClasses: ui.showDailyClasses,
+          classDisplayMode: ui.classDisplayMode,
+          alertsEnabled: ui.alertsEnabled,
+        }));
+      } catch (e) {}
+    }
+
+    const appData = loadAppData();
+    const notesData = loadNotes();
+    const savedPrefs = loadPrefs();
+
+    function toDateStr(year, month, day) {
+      return `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    }
+
+    function getTodayStr() {
+      const now = new Date();
+      return toDateStr(now.getFullYear(), now.getMonth(), now.getDate());
+    }
+
+    function getInitialMonthIndex() {
+      const now = new Date();
+      const idx = MONTHS.findIndex(m => m.year === now.getFullYear() && m.month === now.getMonth());
+      return idx !== -1 ? idx : 2;
+    }
+
+    const ui = {
+      activeTab: 'dashboard',
+      currentMonthIdx: getInitialMonthIndex(),
+      activeFilters: new Set(['classes', 'exam', 'break', 'holiday', 'post', 'ramadan']),
+      showDailyClasses: savedPrefs.showDailyClasses !== undefined ? savedPrefs.showDailyClasses : true,
+      classDisplayMode: savedPrefs.classDisplayMode || 'name', // 'name' | 'code' | 'both'
+      alertsEnabled: Boolean(savedPrefs.alertsEnabled),
+      mobileFiltersOpen: false,
+      selectedDateStr: null,
+      dashPreviewDateStr: getTodayStr(),
+      mobileRoutineDay: (() => {
+        const d = new Date().getDay();
+        return (d >= 1 && d <= 5) ? d : 1;
+      })(),
+      taskStatusFilter: 'All',
+      taskCourseFilter: 'All',
+      resSearch: '',
+      resCourseFilter: 'All',
+    };
+
+    const firedAlerts = new Set();
+    let deferredInstallPrompt = null;
+
+    function haptic(ms = 10) {
+      try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {}
+    }
+
+    // =========================================================================
+    // 3. ANDROID PWA & CLASS REMINDER NOTIFICATIONS
+    // =========================================================================
+    function setupAndroidPWA() {
+      try {
+        const manifest = {
+          name: 'IUT Academic Calendar & Routine (2025–2026)',
+          short_name: 'IUT Routine',
+          description: 'Islamic University of Technology Academic Calendar, Weekly Routine & Tasks',
+          start_url: '.',
+          display: 'standalone',
+          orientation: 'portrait',
+          background_color: '#020617',
+          theme_color: '#059669',
+          icons: [
+            {
+              src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23059669'/%3E%3Cpath d='M60 44v18m72-18v18M48 84h96M54 54h84a12 12 0 0112 12v72a12 12 0 01-12 12H54a12 12 0 01-12-12V66a12 12 0 0112-12z' fill='none' stroke='white' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+              sizes: '192x192',
+              type: 'image/svg+xml',
+              purpose: 'any maskable',
+            },
+          ],
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+        const link = document.createElement('link');
+        link.rel = 'manifest';
+        link.href = URL.createObjectURL(blob);
+        document.head.appendChild(link);
+      } catch (e) {}
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+      });
+    }
+
+    function updateBellUI() {
+      const icon = document.getElementById('bellIcon');
+      const dot = document.getElementById('bellActiveDot');
+      if (!icon || !dot) return;
+      if (ui.alertsEnabled) {
+        icon.classList.remove('text-slate-500', 'dark:text-slate-400');
+        icon.classList.add('text-emerald-600', 'dark:text-emerald-400');
+        dot.classList.remove('hidden');
+      } else {
+        icon.classList.add('text-slate-500', 'dark:text-slate-400');
+        icon.classList.remove('text-emerald-600', 'dark:text-emerald-400');
+        dot.classList.add('hidden');
+      }
+    }
+
+    async function toggleClassAlerts() {
+      haptic(8);
+      if (!ui.alertsEnabled) {
+        if ('Notification' in window && Notification.permission === 'default') {
+          try { await Notification.requestPermission(); } catch (e) {}
+        }
+        ui.alertsEnabled = true;
+        savePrefs();
+        updateBellUI();
+        showToast('Class alerts ON (10 min before class)');
+        checkUpcomingClassAlert();
+      } else {
+        ui.alertsEnabled = false;
+        savePrefs();
+        updateBellUI();
+        showToast('Class alerts turned OFF');
+      }
+    }
+
+    function checkUpcomingClassAlert() {
+      if (!ui.alertsEnabled) return;
+      const todayStr = getTodayStr();
+      const classes = getClassesForDate(todayStr).filter(c => {
+        if (c.cancelled) return false;
+        if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[todayStr]?.status === 'off') return false;
+        if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[todayStr]?.status === 'off') return false;
+        return true;
+      });
+      const now = new Date();
+      const nowMin = now.getHours() * 60 + now.getMinutes();
+
+      classes.forEach(cls => {
+        const diff = timeToMin(cls.startTime) - nowMin;
+        const key = `${todayStr}_${cls.id}`;
+        if (diff > 0 && diff <= 10 && !firedAlerts.has(key)) {
+          firedAlerts.add(key);
+          const title = `${formatClassLabel(cls, 'both')} in ${diff} min`;
+          const body = `${formatRange12(cls.startTime, cls.endTime)} • Room ${cls.room}`;
+          showToast(title);
+          haptic(40);
+          if ('Notification' in window && Notification.permission === 'granted') {
+            try { new Notification(title, { body }); } catch (e) {}
+          }
+        }
+      });
+    }
+
+    async function triggerAndroidInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const res = await deferredInstallPrompt.userChoice;
+        if (res.outcome === 'accepted') showToast('Installing IUT Routine app...');
+        deferredInstallPrompt = null;
+      } else {
+        openAndroidInstallModal();
+      }
+    }
+
+    function openAndroidInstallModal() {
+      openGenericModal(`
+        <div class="p-5 sm:p-6 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto mb-3"></div>
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">Convert to Android Phone App</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Install as Full-Screen App or build an .APK</p>
+            </div>
+          </div>
+          <ol class="mt-4 space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
+            <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+              <span class="font-bold text-emerald-600 dark:text-emerald-400">Option A (2-Min Home Screen App):</span> Save this HTML as <code>index.html</code>, upload it free to <strong>Netlify Drop</strong> (app.netlify.com/drop) or <strong>GitHub Pages</strong>, open the link in Chrome on Android, then tap <strong>⋮ → Add to Home screen / Install app</strong>.
+            </li>
+            <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+              <span class="font-bold text-emerald-600 dark:text-emerald-400">Option B (Installable .APK File):</span> Paste your hosted link into <strong>PWABuilder.com</strong> or <strong>WebIntoApp.com</strong> to generate a ready-to-share Android <code>.apk</code> file.
+            </li>
+          </ol>
+          <div class="mt-4 flex justify-end gap-2">
+            <button onclick="closeGenericModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Got it</button>
+          </div>
+        </div>
+      `);
+    }
+
+    // =========================================================================
+    // 4. DATE, TIME & HELPER UTILITIES
+    // =========================================================================
+    function esc(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function parseDateStr(str) {
+      const [y, m, d] = str.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function addDaysStr(dateStr, days) {
+      const d = parseDateStr(dateStr);
+      d.setDate(d.getDate() + days);
+      return toDateStr(d.getFullYear(), d.getMonth(), d.getDate());
+    }
+
+    function diffDays(aStr, bStr) {
+      return Math.round((parseDateStr(bStr) - parseDateStr(aStr)) / 86400000);
+    }
+
+    function getMondayOfWeek(dateStr) {
+      const d = parseDateStr(dateStr);
+      const offset = (d.getDay() + 6) % 7; // Mon=0..Sun=6
+      return addDaysStr(dateStr, -offset);
+    }
+
+    function formatDisplayDate(dateStr) {
+      return parseDateStr(dateStr).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    function formatRange(startStr, endStr) {
+      if (startStr === endStr) return formatDisplayDate(startStr);
+      const s = parseDateStr(startStr);
+      const e = parseDateStr(endStr);
+      if (s.getFullYear() === e.getFullYear() && s.getMonth() === e.getMonth()) {
+        return `${s.getDate()}–${e.getDate()} ${e.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}`;
+      }
+      return `${s.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} – ${e.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+    }
+
+    function timeToMin(hhmm) {
+      const [h, m] = String(hhmm || '08:00').split(':').map(Number);
+      return (h || 0) * 60 + (m || 0);
+    }
+
+    function formatTime12(hhmm) {
+      const [hRaw, mRaw] = String(hhmm || '08:00').split(':').map(Number);
+      const suffix = hRaw >= 12 ? 'PM' : 'AM';
+      const h = hRaw % 12 || 12;
+      return `${h}:${String(mRaw || 0).padStart(2, '0')} ${suffix}`;
+    }
+
+    function formatRange12(start, end) {
+      return `${formatTime12(start)} – ${formatTime12(end)}`;
+    }
+
+    function getCourseShortName(cls) {
+      return cls.name || COURSE_SHORT_NAMES[cls.code] || cls.code;
+    }
+
+    function formatClassLabel(cls, mode = 'both') {
+      const short = getCourseShortName(cls);
+      if (mode === 'code') return cls.code;
+      if (mode === 'name') return short;
+      if (!short || short === cls.code) return cls.code;
+      return `${cls.code} • ${short}`;
+    }
+
+    function getRamadanDay(dateStr) {
+      const diff = diffDays(RAMADAN_START_DATE, dateStr);
+      return (diff >= 0 && diff < RAMADAN_TOTAL_DAYS) ? diff + 1 : null;
+    }
+
+    function getEventsForDate(dateStr, applyFilters = true) {
+      const priorityOrder = { holiday: 1, exam: 2, post: 3, break: 4, classes: 5 };
+      return ACADEMIC_EVENTS
+        .filter(ev => dateStr >= ev.start && dateStr <= ev.end)
+        .filter(ev => !applyFilters || ui.activeFilters.has(ev.category))
+        .sort((a, b) => (priorityOrder[a.category] || 9) - (priorityOrder[b.category] || 9));
+    }
+
+    function isHolidayDate(dateStr) {
+      return ACADEMIC_EVENTS.some(ev => ev.category === 'holiday' && dateStr >= ev.start && dateStr <= ev.end);
+    }
+
+    function isWinterClassDay(dateStr) {
+      const dow = parseDateStr(dateStr).getDay();
+      if (dow === 0 || dow === 6) return false;
+      const inPhase1 = dateStr >= '2026-10-26' && dateStr <= '2026-12-11';
+      const inPhase2 = dateStr >= '2026-12-28' && dateStr <= '2027-02-12';
+      if (!inPhase1 && !inPhase2) return false;
+      return !isHolidayDate(dateStr);
+    }
+
+    function getNextActiveClassDay(fromDateStr) {
+      let cur = fromDateStr;
+      for (let i = 0; i < 60; i++) {
+        cur = addDaysStr(cur, 1);
+        if (isWinterClassDay(cur)) return cur;
+      }
+      return null;
+    }
+
+    function countWorkingDays(startStr, endStr) {
+      if (startStr > endStr) return 0;
+      let count = 0;
+      let cur = startStr;
+      while (cur <= endStr) {
+        const dow = parseDateStr(cur).getDay();
+        if (dow >= 1 && dow <= 5 && !isHolidayDate(cur)) count++;
+        cur = addDaysStr(cur, 1);
+      }
+      return count;
+    }
+
+    function getAcademicPhaseStatus(dateStr) {
+      const phases = ACADEMIC_EVENTS.filter(e => ['classes', 'exam', 'break', 'post'].includes(e.category) && e.start !== e.end);
+      const active = phases.find(p => dateStr >= p.start && dateStr <= p.end);
+      const nextExam = ACADEMIC_EVENTS
+        .filter(e => e.category === 'exam' && e.start >= dateStr)
+        .sort((a, b) => a.start.localeCompare(b.start))[0];
+      const nextHoliday = ACADEMIC_EVENTS
+        .filter(e => e.category === 'holiday' && e.start >= dateStr)
+        .sort((a, b) => a.start.localeCompare(b.start))[0];
+
+      if (!active) {
+        const upcoming = phases.find(p => p.start > dateStr);
+        return {
+          title: upcoming ? `Upcoming: ${upcoming.title}` : 'Academic Year 2025–2026',
+          semester: upcoming ? upcoming.semester : 'IUT Academic Calendar',
+          weekInfo: upcoming ? `Starts in ${diffDays(dateStr, upcoming.start)} days` : 'Approved by 56th GB',
+          progress: 0,
+          workingDaysLeft: 0,
+          nextExam,
+          nextHoliday,
+        };
+      }
+
+      const totalDays = Math.max(1, diffDays(active.start, active.end) + 1);
+      const elapsed = Math.min(totalDays, Math.max(1, diffDays(active.start, dateStr) + 1));
+      const totalWeeks = Math.max(1, Math.ceil(totalDays / 7));
+      const currentWeek = Math.min(totalWeeks, Math.ceil(elapsed / 7));
+      const progress = Math.round((elapsed / totalDays) * 100);
+      const workingDaysLeft = countWorkingDays(dateStr, active.end);
+
+      return {
+        title: active.title,
+        semester: active.semester,
+        weekInfo: `Week ${currentWeek} of ${totalWeeks}`,
+        progress,
+        workingDaysLeft,
+        nextExam,
+        nextHoliday,
+      };
+    }
+
+    function getClassesForDate(dateStr) {
+      if (!isWinterClassDay(dateStr)) return [];
+      const dow = parseDateStr(dateStr).getDay();
+      const dayOverrides = appData.overrides[dateStr] || {};
+      return appData.routine
+        .filter(c => c.day === dow)
+        .map(c => {
+          const ov = dayOverrides[c.id] || {};
+          return {
+            ...c,
+            startTime: ov.startTime || c.startTime,
+            endTime: ov.endTime || c.endTime,
+            room: ov.room || c.room,
+            cancelled: Boolean(ov.cancelled),
+            rescheduled: Boolean(ov.startTime || ov.endTime || ov.room),
+          };
+        })
+        .sort((a, b) => timeToMin(a.startTime) - timeToMin(b.startTime));
+    }
+
+    function getUniqueCourses() {
+      const map = new Map();
+      appData.routine.forEach(c => {
+        if (!map.has(c.code)) {
+          map.set(c.code, { code: c.code, name: getCourseShortName(c), faculty: c.faculty, room: c.room, type: c.type });
+        }
+      });
+      return Array.from(map.values());
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function copyTextFallback(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        return true;
+      } catch (e) { return false; }
+    }
+
+    // =========================================================================
+    // 5. NAVIGATION TABS (DESKTOP + ANDROID BOTTOM NAV & FAB)
+    // =========================================================================
+    function switchTab(tabId) {
+      haptic(8);
+      ui.activeTab = tabId;
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openMoreSheet() {
+      haptic(8);
+      const s = document.getElementById('moreSheet');
+      s.classList.remove('hidden');
+      s.classList.add('flex');
+    }
+
+    function closeMoreSheet() {
+      const s = document.getElementById('moreSheet');
+      s.classList.add('hidden');
+      s.classList.remove('flex');
+    }
+
+    function renderNavTabs() {
+      const nav = document.getElementById('mainNavTabs');
+      if (!nav) return;
+      nav.innerHTML = NAV_TABS.map(tab => {
+        const active = ui.activeTab === tab.id;
+        return `
+          <button onclick="switchTab('${tab.id}')" class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all shrink-0 ${
+            active
+              ? 'bg-emerald-600 text-white shadow-sm'
+              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white'
+          }">${tab.label}</button>
+        `;
+      }).join('');
+    }
+
+    function renderMobileNav() {
+      const bar = document.getElementById('mobileBottomNav');
+      if (!bar) return;
+      const moreActive = ['year', 'resources', 'share'].includes(ui.activeTab);
+      const items = [
+        {
+          label: 'Today', active: ui.activeTab === 'dashboard', onClick: "switchTab('dashboard')",
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />',
+        },
+        {
+          label: 'Calendar', active: ui.activeTab === 'month', onClick: "switchTab('month')",
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />',
+        },
+        {
+          label: 'Routine', active: ui.activeTab === 'routine', onClick: "switchTab('routine')",
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />',
+        },
+        {
+          label: 'Tasks', active: ui.activeTab === 'tasks', onClick: "switchTab('tasks')",
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />',
+        },
+        {
+          label: 'More', active: moreActive, onClick: 'openMoreSheet()',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />',
+        },
+      ];
+
+      bar.innerHTML = `
+        <div class="grid grid-cols-5 gap-1 max-w-md mx-auto">
+          ${items.map(it => `
+            <button onclick="${it.onClick}" class="touch-press flex flex-col items-center justify-center py-1 rounded-xl transition-all ${it.active ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}">
+              <span class="w-12 h-7 rounded-full flex items-center justify-center transition-colors ${it.active ? 'bg-emerald-100 dark:bg-emerald-900/50' : ''}">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="${it.active ? '2.3' : '1.9'}" viewBox="0 0 24 24">${it.icon}</svg>
+              </span>
+              <span class="text-[10px] font-semibold mt-0.5">${it.label}</span>
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderMobileFab() {
+      const fab = document.getElementById('mobileFab');
+      const lbl = document.getElementById('mobileFabLabel');
+      if (!fab || !lbl) return;
+
+      if (ui.activeTab === 'dashboard' || ui.activeTab === 'tasks') {
+        fab.classList.remove('hidden');
+        lbl.textContent = 'Task';
+        fab.onclick = () => { haptic(10); openTaskFormModal(); };
+      } else if (ui.activeTab === 'routine') {
+        fab.classList.remove('hidden');
+        lbl.textContent = 'Class';
+        fab.onclick = () => { haptic(10); openClassFormModal(); };
+      } else if (ui.activeTab === 'resources') {
+        fab.classList.remove('hidden');
+        lbl.textContent = 'Link';
+        fab.onclick = () => { haptic(10); openResFormModal(); };
+      } else if (ui.activeTab === 'month') {
+        fab.classList.remove('hidden');
+        lbl.textContent = 'Note';
+        fab.onclick = () => { haptic(10); openDayModal(getTodayStr()); };
+      } else {
+        fab.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // 6. TAB 1: FRONT VIEW (ONE-THUMB WEEK STRIP + LIVE TIMELINE + LUNCH BREAK)
+    // =========================================================================
+    function renderDashboard() {
+      const todayStr = getTodayStr();
+      const pvStr = ui.dashPreviewDateStr || todayStr;
+      const pvDow = parseDateStr(pvStr).getDay();
+      const status = getAcademicPhaseStatus(todayStr);
+      const classes = getClassesForDate(pvStr);
+      const dayEvents = getEventsForDate(pvStr, false);
+      const ramDay = getRamadanDay(pvStr);
+      const now = new Date();
+      const nowMin = now.getHours() * 60 + now.getMinutes();
+
+      // Build interactive 7-day strip (Mon–Sun of previewed week)
+      const mondayStr = getMondayOfWeek(pvStr);
+      const weekDates = Array.from({ length: 7 }, (_, i) => addDaysStr(mondayStr, i));
+
+      // Live class / next class banner when viewing today
+      let liveBannerHTML = '';
+      if (pvStr === todayStr && classes.length > 0) {
+        const activeList = classes.filter(c => {
+          if (c.cancelled) return false;
+          if (c.code === 'Chem 4154' && CHEM_4154_SCHEDULE[pvStr]?.status === 'off') return false;
+          if (c.code === 'Phy 4154' && PHY_4154_SCHEDULE[pvStr]?.status === 'off') return false;
+          return true;
+        });
+        const ongoing = activeList.find(c => nowMin >= timeToMin(c.startTime) && nowMin < timeToMin(c.endTime));
+        const upcoming = activeList.find(c => timeToMin(c.startTime) > nowMin);
+
+        if (ongoing) {
+          const total = Math.max(1, timeToMin(ongoing.endTime) - timeToMin(ongoing.startTime));
+          const pct = Math.min(100, Math.max(0, Math.round(((nowMin - timeToMin(ongoing.startTime)) / total) * 100)));
+          const leftMin = timeToMin(ongoing.endTime) - nowMin;
+          liveBannerHTML = `
+            <div class="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>LIVE NOW: ${esc(formatClassLabel(ongoing, 'both'))}
+                </span>
+                <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">${leftMin}m left</span>
+              </div>
+              <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">${formatRange12(ongoing.startTime, ongoing.endTime)} • Room ${esc(ongoing.room)} • ${esc(ongoing.faculty)}</p>
+              <div class="mt-2 h-1.5 w-full rounded-full bg-emerald-200/70 dark:bg-emerald-900 overflow-hidden">
+                <div class="h-full bg-emerald-600 rounded-full transition-all" style="width:${pct}%"></div>
+              </div>
+            </div>
+          `;
+        } else if (upcoming) {
+          const waitMin = timeToMin(upcoming.startTime) - nowMin;
+          const hrs = Math.floor(waitMin / 60);
+          const mins = waitMin % 60;
+          liveBannerHTML = `
+            <div class="p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-blue-700 dark:text-blue-300">UP NEXT: ${esc(formatClassLabel(upcoming, 'both'))}</p>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">${formatRange12(upcoming.startTime, upcoming.endTime)} • Room ${esc(upcoming.room)}</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-600 text-white">In ${hrs > 0 ? `${hrs}h ` : ''}${mins}m</span>
+            </div>
+          `;
+        }
+      }
+
+      const morningClasses = classes.filter(c => timeToMin(c.startTime) < 780);
+      const afternoonClasses = classes.filter(c => timeToMin(c.startTime) >= 780);
+      const nextActiveClassDate = classes.length === 0 ? getNextActiveClassDay(pvStr) : null;
+
+      const renderDashClassCard = (cls) => {
+        const isLab = cls.type === 'lab';
+        let labBadge = '';
+        let isOffLab = false;
+        let isExamLab = false;
+
+        if (cls.code === 'Chem 4154' && CHEM_4154_SCHEDULE[pvStr]) {
+          const info = CHEM_4154_SCHEDULE[pvStr];
+          isOffLab = info.status === 'off';
+          isExamLab = info.kind === 'exam';
+          labBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${isExamLab ? 'bg-rose-600 text-white' : isOffLab ? 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300' : 'bg-indigo-600 text-white'}">Wk ${info.week}: ${info.title}</span>`;
+        } else if (cls.code === 'Phy 4154' && PHY_4154_SCHEDULE[pvStr]) {
+          const info = PHY_4154_SCHEDULE[pvStr];
+          isOffLab = info.status === 'off';
+          labBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${isOffLab ? 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300' : 'bg-emerald-600 text-white'}">Wk ${info.week}: ${info.title}</span>`;
+        }
+
+        const dim = cls.cancelled || isOffLab;
+        const isOngoingNow = pvStr === todayStr && !dim && nowMin >= timeToMin(cls.startTime) && nowMin < timeToMin(cls.endTime);
+
+        return `
+          <div class="p-3.5 rounded-xl border transition-all ${
+            isOngoingNow
+              ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400 dark:border-emerald-600 ring-1 ring-emerald-400/40'
+              : isExamLab
+                ? 'bg-rose-50 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800/60'
+                : dim
+                  ? 'bg-slate-50 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-70'
+                  : isLab
+                    ? 'bg-indigo-50/70 dark:bg-indigo-950/30 border-indigo-200 dark:border-indigo-800/50'
+                    : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800'
+          }">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-sm font-bold ${dim ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(formatClassLabel(cls, 'both'))}</span>
+                  <span class="text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded ${isLab ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/60 dark:text-indigo-300' : 'bg-blue-100 text-blue-700 dark:bg-blue-900/60 dark:text-blue-300'}">${isLab ? 'Lab' : 'Theory'}</span>
+                  ${labBadge}
+                  ${cls.cancelled ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300">Cancelled</span>' : ''}
+                  ${cls.rescheduled && !cls.cancelled ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">Rescheduled</span>' : ''}
+                </div>
+                <p class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-1">${formatRange12(cls.startTime, cls.endTime)}</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Room: ${esc(cls.room)} • Faculty: ${esc(cls.faculty)}</p>
+              </div>
+              <div class="flex items-center gap-1.5 no-print">
+                <button onclick="openRescheduleModal('${pvStr}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800">Edit</button>
+                <button onclick="toggleCancelToday('${pvStr}', '${cls.id}')" class="touch-press px-2.5 py-1.5 rounded-lg text-[11px] font-semibold ${cls.cancelled ? 'bg-emerald-600 text-white' : 'bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60'}">${cls.cancelled ? 'Restore' : 'Cancel'}</button>
+              </div>
+            </div>
+          </div>
+        `;
+      };
+
+      const upcomingTasks = appData.tasks
+        .filter(t => !t.done)
+        .sort((a, b) => a.dueDate.localeCompare(b.dueDate))
+        .slice(0, 4);
+
+      const upcomingNotes = Object.entries(notesData)
+        .filter(([d]) => d >= todayStr)
+        .sort((a, b) => a[0].localeCompare(b[0]))
+        .slice(0, 3);
+
+      return `
+        <div class="space-y-4 sm:space-y-5 animate-fade">
+          <!-- Academic Status Banner -->
+          <section class="bg-gradient-to-br from-emerald-600 to-teal-700 dark:from-emerald-900/90 dark:to-slate-900 border border-emerald-500/30 dark:border-emerald-800/60 rounded-2xl p-4 sm:p-5 text-white shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/20">${esc(status.semester)}</span>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-black/20">${esc(status.weekInfo)}</span>
+                </div>
+                <h2 class="text-lg sm:text-xl font-bold mt-1.5">${esc(status.title)}</h2>
+                <p class="text-xs text-emerald-50/90 mt-0.5">
+                  ${now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} • <span id="liveClockText">${now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}</span>
+                </p>
+              </div>
+              <div class="grid grid-cols-3 sm:flex items-center gap-2 text-center">
+                <div class="px-2.5 sm:px-3 py-2 rounded-xl bg-white/15 backdrop-blur-sm">
+                  <p class="text-[10px] uppercase text-emerald-100">Work Days</p>
+                  <p class="text-sm font-bold">${status.workingDaysLeft}</p>
+                </div>
+                <button ${status.nextExam ? `onclick="openDayModal('${status.nextExam.start}')"` : ''} class="touch-press px-2.5 sm:px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm transition">
+                  <p class="text-[10px] uppercase text-emerald-100">Next Exam</p>
+                  <p class="text-sm font-bold">${status.nextExam ? `${Math.max(0, diffDays(todayStr, status.nextExam.start))}d` : '—'}</p>
+                </button>
+                <button ${status.nextHoliday ? `onclick="openDayModal('${status.nextHoliday.start}')"` : ''} class="touch-press px-2.5 sm:px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm transition">
+                  <p class="text-[10px] uppercase text-emerald-100">Holiday</p>
+                  <p class="text-sm font-bold">${status.nextHoliday ? `${Math.max(0, diffDays(todayStr, status.nextHoliday.start))}d` : '—'}</p>
+                </button>
+              </div>
+            </div>
+            ${status.progress > 0 ? `
+              <div class="mt-3.5">
+                <div class="flex justify-between text-[11px] text-emerald-100 mb-1">
+                  <span>Phase Progress${status.nextExam ? ` • Up next: ${esc(status.nextExam.shortTitle || status.nextExam.title)}` : ''}</span>
+                  <span>${status.progress}%</span>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-black/25 overflow-hidden">
+                  <div class="h-full bg-white rounded-full transition-all" style="width:${status.progress}%"></div>
+                </div>
+              </div>
+            ` : ''}
+          </section>
+
+          <!-- Main Two-Column Content -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+            <!-- Left: Live Day Schedule with One-Thumb 7-Day Strip -->
+            <section id="dashScheduleCard" class="lg:col-span-7 xl:col-span-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                    ${pvStr === todayStr ? "Today's Live Schedule" : `${DAY_NAMES[pvDow]}'s Schedule`}
+                  </h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">
+                    ${formatDisplayDate(pvStr)} ${ramDay ? `• ☾ ${ramDay} Ramadan` : ''}
+                  </p>
+                </div>
+                <div class="flex items-center gap-1.5 no-print">
+                  <button onclick="haptic(6); ui.dashPreviewDateStr='${addDaysStr(pvStr, -7)}'; renderApp();" class="touch-press px-2 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold" title="Previous Week">«</button>
+                  <button onclick="haptic(6); ui.dashPreviewDateStr='${todayStr}'; renderApp();" class="touch-press px-2.5 py-1.5 rounded-lg text-xs font-semibold ${pvStr === todayStr ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">Today</button>
+                  <button onclick="haptic(6); ui.dashPreviewDateStr='${addDaysStr(pvStr, 7)}'; renderApp();" class="touch-press px-2 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold" title="Next Week">»</button>
+                  <input type="date" value="${pvStr}" onchange="if(this.value){ui.dashPreviewDateStr=this.value; renderApp();}" class="hidden sm:block px-2 py-1 rounded-lg text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" />
+                </div>
+              </div>
+
+              <!-- One-Thumb Interactive Week Strip (Mon–Sun) -->
+              <div class="grid grid-cols-7 gap-1 sm:gap-1.5 pt-1 pb-2 border-b border-slate-100 dark:border-slate-800 no-print">
+                ${weekDates.map(dStr => {
+                  const dObj = parseDateStr(dStr);
+                  const dow = dObj.getDay();
+                  const isSel = dStr === pvStr;
+                  const isTod = dStr === todayStr;
+                  const isWknd = dow === 0 || dow === 6;
+                  const hasCls = isWinterClassDay(dStr);
+                  const hasHol = isHolidayDate(dStr);
+                  return `
+                    <button onclick="haptic(6); ui.dashPreviewDateStr='${dStr}'; renderApp();" class="touch-press flex flex-col items-center justify-center py-2 rounded-xl transition-all border ${
+                      isSel
+                        ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+                        : isTod
+                          ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800'
+                          : 'bg-slate-50/70 dark:bg-slate-800/40 border-transparent hover:bg-slate-100 dark:hover:bg-slate-800'
+                    }">
+                      <span class="text-[10px] font-semibold uppercase ${isSel ? 'text-emerald-100' : isWknd ? 'text-rose-400' : 'text-slate-400'}">${DAY_SHORT[dow]}</span>
+                      <span class="text-xs sm:text-sm font-bold mt-0.5 ${isSel ? 'text-white' : isWknd ? 'text-rose-500 dark:text-rose-400' : 'text-slate-800 dark:text-slate-200'}">${dObj.getDate()}</span>
+                      <span class="w-1.5 h-1.5 rounded-full mt-1 ${
+                        hasHol ? (isSel ? 'bg-amber-200' : 'bg-amber-500')
+                        : hasCls ? (isSel ? 'bg-white' : 'bg-blue-500')
+                        : 'bg-transparent'
+                      }"></span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              ${liveBannerHTML}
+
+              ${dayEvents.filter(e => e.category !== 'classes').length > 0 ? `
+                <div class="flex flex-wrap gap-1.5">
+                  ${dayEvents.filter(e => e.category !== 'classes').map(ev => `
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold ${CATEGORIES[ev.category].badge}">
+                      <span class="w-1.5 h-1.5 rounded-full ${CATEGORIES[ev.category].dot}"></span>${esc(ev.title)}
+                    </span>
+                  `).join('')}
+                </div>
+              ` : ''}
+
+              ${classes.length > 0 ? `
+                <div class="space-y-2.5">
+                  ${morningClasses.map(renderDashClassCard).join('')}
+                  ${morningClasses.length > 0 && afternoonClasses.length > 0 ? `
+                    <div class="flex items-center gap-2 py-1">
+                      <span class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></span>
+                      <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800/80">Lunch &amp; Prayer • 1:00 – 2:30 PM</span>
+                      <span class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></span>
+                    </div>
+                  ` : ''}
+                  ${afternoonClasses.map(renderDashClassCard).join('')}
+                </div>
+              ` : `
+                <div class="py-8 px-4 text-center rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-dashed border-slate-200 dark:border-slate-700">
+                  <p class="text-sm font-bold text-slate-700 dark:text-slate-200">No regular classes on ${formatDisplayDate(pvStr)}</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Weekend, holiday, exam period, or semester break.</p>
+                  ${nextActiveClassDate ? `
+                    <button onclick="haptic(8); ui.dashPreviewDateStr='${nextActiveClassDate}'; renderApp();" class="touch-press mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">
+                      Preview Next Class Day (${formatDisplayDate(nextActiveClassDate)}) →
+                    </button>
+                  ` : ''}
+                </div>
+              `}
+            </section>
+
+            <!-- Right Column: Quick Calendar Shortcut, Deadlines & Notes -->
+            <aside class="lg:col-span-5 xl:col-span-4 space-y-4">
+              <button onclick="switchTab('month')" class="touch-press w-full text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-400 dark:hover:border-emerald-700 rounded-2xl p-4 shadow-sm flex items-center justify-between gap-3 transition-all">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-bold text-slate-900 dark:text-white">Open Monthly Calendar</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Class names, exams &amp; Ramadan dates</p>
+                  </div>
+                </div>
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-lg">→</span>
+              </button>
+
+              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">Upcoming Deadlines</h3>
+                  <button onclick="openTaskFormModal()" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">+ Add Task</button>
+                </div>
+                <div class="space-y-2">
+                  ${upcomingTasks.length > 0 ? upcomingTasks.map(t => {
+                    const left = diffDays(todayStr, t.dueDate);
+                    const badge = left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`;
+                    const badgeCls = left <= 2 ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
+                    return `
+                      <div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+                        <input type="checkbox" onchange="toggleTaskDone('${t.id}')" class="mt-0.5 rounded accent-emerald-600 w-4 h-4 cursor-pointer" />
+                        <div class="min-w-0 flex-1">
+                          <p class="text-xs font-semibold text-slate-900 dark:text-white truncate">${esc(t.title)}</p>
+                          <p class="text-[11px] text-slate-500 dark:text-slate-400">${esc(t.course)} • ${esc(t.type)} • ${formatDisplayDate(t.dueDate)}</p>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-md text-[10px] font-bold shrink-0 ${badgeCls}">${badge}</span>
+                      </div>
+                    `;
+                  }).join('') : '<p class="text-xs text-slate-400 italic py-2">All tasks completed! Tap + Add Task to create one.</p>'}
+                </div>
+                <button onclick="switchTab('tasks')" class="mt-3 w-full py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                  View All Tasks &amp; Exam Milestones
+                </button>
+              </div>
+
+              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+                <div class="flex items-center justify-between mb-2.5">
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">Personal Notes</h3>
+                  <button onclick="openDayModal('${pvStr}')" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">+ Add Note</button>
+                </div>
+                <div class="space-y-2">
+                  ${upcomingNotes.length > 0 ? upcomingNotes.map(([dStr, text]) => `
+                    <button onclick="openDayModal('${dStr}')" class="w-full text-left p-2.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-900/60">
+                      <p class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">${formatDisplayDate(dStr)}</p>
+                      <p class="text-xs text-slate-700 dark:text-slate-200 mt-0.5 line-clamp-2">${esc(text)}</p>
+                    </button>
+                  `).join('') : '<p class="text-xs text-slate-400 italic">No upcoming date notes yet. Tap any calendar date to save a reminder.</p>'}
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. TAB 2: MONTHLY CALENDAR (READABLE CLASS NAMES + COLLAPSIBLE MOBILE FILTERS)
+    // =========================================================================
+    function buildMonthGridHTML(current) {
+      const firstDay = new Date(current.year, current.month, 1);
+      const daysInMonth = new Date(current.year, current.month + 1, 0).getDate();
+      const startOffset = (firstDay.getDay() + 6) % 7;
+      const totalCells = Math.ceil((startOffset + daysInMonth) / 7) * 7;
+      const todayStr = getTodayStr();
+
+      let cellsHtml = '';
+      for (let i = 0; i < totalCells; i++) {
+        const dayNum = i - startOffset + 1;
+        if (dayNum < 1 || dayNum > daysInMonth) {
+          cellsHtml += `<div class="min-h-[82px] sm:min-h-[124px] bg-slate-50/50 dark:bg-slate-900/40 p-1 sm:p-2"></div>`;
+          continue;
+        }
+        const dateStr = toDateStr(current.year, current.month, dayNum);
+        const colIdx = i % 7;
+        const isWeekend = colIdx >= 5;
+        const isToday = dateStr === todayStr;
+        const events = getEventsForDate(dateStr, true);
+        const ramDay = ui.activeFilters.has('ramadan') ? getRamadanDay(dateStr) : null;
+        const hasNote = Boolean(notesData[dateStr]);
+        const dayClasses = ui.showDailyClasses ? getClassesForDate(dateStr) : [];
+
+        let cellBg = isWeekend ? 'bg-slate-50/70 dark:bg-slate-800/30' : 'bg-white dark:bg-slate-900';
+        if (events.some(e => e.category === 'holiday')) cellBg = CATEGORIES.holiday.bg;
+        else if (events.some(e => e.category === 'exam')) cellBg = CATEGORIES.exam.bg;
+        else if (events.length > 0 && !isWeekend) cellBg = CATEGORIES[events[0].category].bg;
+
+        const visibleEvents = isWeekend
+          ? events.filter(e => e.category === 'holiday' || e.category === 'break')
+          : events;
+
+        let pillsHTML = '';
+        if (dayClasses.length > 0 && ui.activeFilters.has('classes')) {
+          const specialEvs = visibleEvents.filter(e => e.category !== 'classes' && !e.id.startsWith('chem4154'));
+          specialEvs.slice(0, 1).forEach(ev => {
+            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-semibold truncate ${CATEGORIES[ev.category].badge}">${esc(ev.shortTitle || ev.title)}</div>`;
+          });
+
+          dayClasses.forEach(cls => {
+            let desktopLabel = formatClassLabel(cls, ui.classDisplayMode);
+            let mobileLabel = ui.classDisplayMode === 'code'
+              ? cls.code.replace(/\s+/g, '')
+              : getCourseShortName(cls);
+            let pillCls = cls.type === 'lab'
+              ? 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-200'
+              : 'bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200';
+            let tooltip = `${cls.code} (${getCourseShortName(cls)}) • ${formatRange12(cls.startTime, cls.endTime)} • ${cls.room}`;
+
+            if (cls.cancelled) {
+              pillCls = 'bg-slate-100 dark:bg-slate-800 text-slate-400 line-through';
+            } else if (cls.code === 'Chem 4154' && CHEM_4154_SCHEDULE[dateStr]) {
+              const info = CHEM_4154_SCHEDULE[dateStr];
+              if (info.kind === 'exam') {
+                desktopLabel = `${cls.code} • ${info.title}`;
+                mobileLabel = info.title;
+                pillCls = info.title === 'Viva'
+                  ? 'bg-fuchsia-600 text-white font-semibold shadow-sm'
+                  : 'bg-rose-600 text-white font-semibold shadow-sm';
+              } else if (info.status === 'off') {
+                desktopLabel = `${getCourseShortName(cls)} (Off)`;
+                mobileLabel = 'Chem Off';
+                pillCls = 'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 line-through';
+              } else {
+                desktopLabel = `${formatClassLabel(cls, ui.classDisplayMode)} • ${info.title}`;
+                mobileLabel = `Chem ${info.title}`;
+              }
+              tooltip += ` • Wk ${info.week}: ${info.title}`;
+            } else if (cls.code === 'Phy 4154' && PHY_4154_SCHEDULE[dateStr]) {
+              const info = PHY_4154_SCHEDULE[dateStr];
+              if (info.status === 'off') {
+                desktopLabel = `${getCourseShortName(cls)} (Off)`;
+                mobileLabel = 'Phy Off';
+                pillCls = 'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 line-through';
+              }
+              tooltip += ` • Wk ${info.week}: ${info.title}`;
+            }
+
+            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[11px] font-medium truncate leading-tight ${pillCls}" title="${esc(tooltip)}"><span class="sm:hidden">${esc(mobileLabel)}</span><span class="hidden sm:inline">${esc(desktopLabel)}</span></div>`;
+          });
+        } else {
+          visibleEvents.slice(0, 3).forEach(ev => {
+            pillsHTML += `<div class="px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[11px] font-medium truncate leading-tight ${CATEGORIES[ev.category].badge}" title="${esc(ev.title)}">${esc(ev.shortTitle || ev.title)}</div>`;
+          });
+          if (visibleEvents.length > 3) {
+            pillsHTML += `<div class="text-[9px] sm:text-[10px] font-semibold text-slate-500 dark:text-slate-400 pl-0.5">+${visibleEvents.length - 3}</div>`;
+          }
+        }
+
+        cellsHtml += `
+          <div onclick="haptic(6); openDayModal('${dateStr}')" class="min-h-[82px] sm:min-h-[124px] p-1 sm:p-2 cursor-pointer transition-colors active:bg-emerald-50 dark:active:bg-emerald-950/40 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 flex flex-col justify-between ${cellBg}">
+            <div class="flex items-start justify-between gap-0.5 sm:gap-1">
+              <span class="inline-flex items-center justify-center w-5 h-5 sm:w-7 sm:h-7 rounded-full text-[11px] sm:text-sm font-semibold ${
+                isToday ? 'bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-200 dark:ring-emerald-900' : isWeekend ? 'text-rose-500 dark:text-rose-400' : 'text-slate-700 dark:text-slate-200'
+              }">${dayNum}</span>
+              <div class="flex items-center gap-0.5 sm:gap-1">
+                ${ramDay ? `<span class="px-1 sm:px-1.5 py-0.5 rounded text-[8px] sm:text-[10px] font-semibold bg-teal-100 text-teal-800 dark:bg-teal-900/70 dark:text-teal-200 whitespace-nowrap"><span class="sm:hidden">☾${ramDay}</span><span class="hidden sm:inline">☾ ${ramDay} Ram</span></span>` : ''}
+                ${hasNote ? `<span title="Has personal note" class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-500 ring-1 sm:ring-2 ring-white dark:ring-slate-900 shrink-0"></span>` : ''}
+              </div>
+            </div>
+            <div class="mt-0.5 sm:mt-1 space-y-0.5 sm:space-y-1 overflow-hidden">
+              ${pillsHTML}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="grid grid-cols-7 border-b border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 text-center">
+          ${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, i) => `
+            <div class="py-2 sm:py-2.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider ${i >= 5 ? 'text-rose-500 dark:text-rose-400' : 'text-slate-600 dark:text-slate-300'}">${d}</div>
+          `).join('')}
+        </div>
+        <div class="grid grid-cols-7 divide-x divide-y divide-slate-100 dark:divide-slate-800">${cellsHtml}</div>
+      `;
+    }
+
+    function renderMonthlyCalendar() {
+      const current = MONTHS[ui.currentMonthIdx];
+      const monthStart = toDateStr(current.year, current.month, 1);
+      const monthEnd = toDateStr(current.year, current.month, new Date(current.year, current.month + 1, 0).getDate());
+
+      const monthEvents = ACADEMIC_EVENTS
+        .filter(ev => ev.start <= monthEnd && ev.end >= monthStart)
+        .filter(ev => ui.activeFilters.has(ev.category))
+        .sort((a, b) => a.start.localeCompare(b.start));
+
+      const examEvs = monthEvents.filter(e => e.category === 'exam');
+      const otherEvs = monthEvents.filter(e => e.category !== 'exam');
+
+      const ramEnd = addDaysStr(RAMADAN_START_DATE, RAMADAN_TOTAL_DAYS - 1);
+      const showRamSummary = ui.activeFilters.has('ramadan') && RAMADAN_START_DATE <= monthEnd && ramEnd >= monthStart;
+
+      const renderSummaryCard = (ev) => {
+        const cfg = CATEGORIES[ev.category];
+        const targetDate = ev.start < monthStart ? monthStart : ev.start;
+        let tagHtml = '';
+        if (ev.badgeType === 'labtest') tagHtml = '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-rose-600 text-white">Lab Test</span>';
+        else if (ev.badgeType === 'viva') tagHtml = '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-fuchsia-600 text-white">Viva</span>';
+        else if (ev.badgeType === 'exam') tagHtml = '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-rose-600 text-white">Exam</span>';
+
+        return `
+          <button type="button" onclick="openDayModal('${targetDate}')" class="w-full text-left p-3 rounded-xl border ${cfg.border} ${cfg.bg} hover:brightness-95 dark:hover:brightness-110 transition-all">
+            <div class="flex items-start justify-between gap-2">
+              <span class="text-xs font-bold text-slate-900 dark:text-white leading-snug">${esc(ev.title)}</span>
+              ${tagHtml || `<span class="w-2 h-2 rounded-full ${cfg.dot} mt-1 shrink-0"></span>`}
+            </div>
+            <p class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-1">${formatRange(ev.start, ev.end)}</p>
+            ${ev.remarks ? `<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${esc(ev.remarks)}</p>` : ''}
+          </button>
+        `;
+      };
+
+      return `
+        <div class="space-y-3.5 sm:space-y-4 animate-fade">
+          <!-- Month Selector Strip (First on Mobile for Instant Access) -->
+          <div class="flex items-center gap-2 no-print">
+            <button onclick="changeMonth(-1)" ${ui.currentMonthIdx === 0 ? 'disabled' : ''} class="touch-press p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 transition shrink-0 ${ui.currentMonthIdx === 0 ? 'opacity-40' : ''}" aria-label="Previous Month">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <div id="monthPills" class="flex items-center gap-1.5 overflow-x-auto hide-scrollbar py-1 flex-1">
+              ${MONTHS.map((m, idx) => `
+                <button data-month-idx="${idx}" onclick="selectMonth(${idx})" class="touch-press px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition shrink-0 ${
+                  idx === ui.currentMonthIdx
+                    ? 'bg-emerald-600 text-white shadow-sm'
+                    : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }">${m.label}</button>
+              `).join('')}
+            </div>
+            <button onclick="changeMonth(1)" ${ui.currentMonthIdx === MONTHS.length - 1 ? 'disabled' : ''} class="touch-press p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 transition shrink-0 ${ui.currentMonthIdx === MONTHS.length - 1 ? 'opacity-40' : ''}" aria-label="Next Month">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+
+          <!-- Compact Collapsible Filter & Display Bar -->
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3 sm:p-4 shadow-sm no-print">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <button onclick="haptic(6); ui.mobileFiltersOpen=!ui.mobileFiltersOpen; renderApp();" class="sm:hidden touch-press inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                  <span>Filters (${ui.activeFilters.size}/6)</span>
+                  <span>${ui.mobileFiltersOpen ? '▴' : '▾'}</span>
+                </button>
+                <button onclick="toggleShowDailyClasses()" class="touch-press inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                  ui.showDailyClasses
+                    ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-500 border-transparent'
+                }">
+                  <span>Classes: ${ui.showDailyClasses ? 'ON' : 'OFF'}</span>
+                </button>
+              </div>
+              ${ui.showDailyClasses ? `
+                <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-[11px] sm:text-xs">
+                  <button onclick="setClassDisplayMode('name')" class="px-2 sm:px-2.5 py-1 rounded-lg font-semibold ${ui.classDisplayMode === 'name' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'}">Name</button>
+                  <button onclick="setClassDisplayMode('code')" class="px-2 sm:px-2.5 py-1 rounded-lg font-semibold ${ui.classDisplayMode === 'code' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'}">Code</button>
+                  <button onclick="setClassDisplayMode('both')" class="hidden sm:inline-block px-2.5 py-1 rounded-lg font-semibold ${ui.classDisplayMode === 'both' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'}">Code + Name</button>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="${ui.mobileFiltersOpen ? 'flex' : 'hidden sm:flex'} mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800 flex-wrap items-center gap-1.5 sm:gap-2">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mr-1">Filter:</span>
+              ${Object.entries(CATEGORIES).map(([key, cfg]) => {
+                const active = ui.activeFilters.has(key);
+                return `
+                  <button onclick="toggleFilter('${key}')" class="touch-press inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium border transition-all ${
+                    active ? `${cfg.badge} ${cfg.border} shadow-sm` : 'bg-slate-100 dark:bg-slate-800 text-slate-400 border-transparent opacity-60'
+                  }">
+                    <span class="w-2 h-2 rounded-full ${cfg.dot}"></span><span>${cfg.label}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <!-- Calendar Grid + Monthly Summary -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <section id="monthSwipeZone" class="lg:col-span-8 xl:col-span-9 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden print-shadow-none">
+              <div class="px-4 sm:px-6 py-3.5 sm:py-4 border-b border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 class="text-lg sm:text-2xl font-bold text-slate-900 dark:text-white">${current.full}</h2>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${current.semester}</p>
+                </div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg">
+                  <span class="sm:hidden">Swipe ← → • Tap date</span>
+                  <span class="hidden sm:inline">Week: Mon – Fri (Sat &amp; Sun Weekend)</span>
+                </div>
+              </div>
+              ${buildMonthGridHTML(current)}
+            </section>
+
+            <aside class="lg:col-span-4 xl:col-span-3 space-y-4">
+              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm print-shadow-none">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">This Month's Schedule</h3>
+                <div class="space-y-2.5">
+                  ${examEvs.length > 0 ? `<p class="text-[11px] font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">Exams, Lab Test &amp; Viva</p>${examEvs.map(renderSummaryCard).join('')}` : ''}
+                  ${otherEvs.length > 0 ? `${examEvs.length > 0 ? `<p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 pt-2">Academic &amp; Holidays</p>` : ''}${otherEvs.map(renderSummaryCard).join('')}` : ''}
+                  ${showRamSummary ? `
+                    <div class="p-3 rounded-xl border border-teal-200 dark:border-teal-800/60 bg-teal-50 dark:bg-teal-950/40">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-bold text-teal-900 dark:text-teal-200">☾ Ramadan 1448 AH*</span>
+                        <span class="w-2 h-2 rounded-full bg-teal-500 shrink-0"></span>
+                      </div>
+                      <p class="text-[11px] font-semibold text-teal-700 dark:text-teal-300 mt-1">${formatRange(RAMADAN_START_DATE, ramEnd)}</p>
+                      <p class="text-[11px] text-teal-600/90 dark:text-teal-400 mt-0.5">30 days • Subject to sighting of the moon</p>
+                    </div>
+                  ` : ''}
+                  ${examEvs.length === 0 && otherEvs.length === 0 && !showRamSummary ? '<p class="text-xs text-slate-400 italic">No events match active filters.</p>' : ''}
+                </div>
+                <p class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-400">
+                  * Islamic holidays &amp; Ramadan dates are subject to moon sighting. Tap any date for classes &amp; personal notes.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 8. TAB 3: ALL 13 MONTHS OVERVIEW
+    // =========================================================================
+    function renderYearOverview() {
+      const todayStr = getTodayStr();
+      return `
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5 animate-fade">
+          ${MONTHS.map((m, idx) => {
+            const firstDay = new Date(m.year, m.month, 1);
+            const daysInMonth = new Date(m.year, m.month + 1, 0).getDate();
+            const startOffset = (firstDay.getDay() + 6) % 7;
+            let daysHtml = '';
+            for (let i = 0; i < startOffset; i++) daysHtml += '<div></div>';
+            for (let d = 1; d <= daysInMonth; d++) {
+              const dateStr = toDateStr(m.year, m.month, d);
+              const events = getEventsForDate(dateStr, true);
+              const ramDay = ui.activeFilters.has('ramadan') ? getRamadanDay(dateStr) : null;
+              const dow = new Date(m.year, m.month, d).getDay();
+              const isWeekend = dow === 0 || dow === 6;
+              const isToday = dateStr === todayStr;
+
+              let cls = 'h-7 w-full rounded-lg flex items-center justify-center font-medium transition-colors ';
+              if (isToday) cls += 'bg-emerald-600 text-white font-bold ';
+              else if (events.length > 0 && (!isWeekend || events[0].category === 'holiday')) cls += `${CATEGORIES[events[0].category].badge} `;
+              else if (isWeekend) cls += 'text-rose-400 hover:bg-slate-100 dark:hover:bg-slate-800 ';
+              else cls += 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 ';
+              if (ramDay && !isToday) cls += 'ring-1 ring-teal-400 dark:ring-teal-500 ';
+
+              daysHtml += `<button onclick="openDayModal('${dateStr}')" class="${cls}">${d}</button>`;
+            }
+
+            return `
+              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm print-break-avoid print-shadow-none">
+                <div class="flex items-center justify-between mb-3">
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">${m.full}</h3>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400">${m.semester}</p>
+                  </div>
+                  <button onclick="ui.currentMonthIdx=${idx}; switchTab('month');" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline no-print">Open</button>
+                </div>
+                <div class="grid grid-cols-7 text-center text-[10px] font-semibold text-slate-400 mb-1">
+                  <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span class="text-rose-400">S</span><span class="text-rose-400">S</span>
+                </div>
+                <div class="grid grid-cols-7 gap-1 text-center text-[11px]">${daysHtml}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 9. TAB 4: WEEKLY ROUTINE & LAB SCHEDULES
+    // =========================================================================
+    function renderRoutineTab() {
+      return `
+        <div class="space-y-5 animate-fade">
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm print-shadow-none">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+              <div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300">Winter Semester (26 Oct 2026 – 12 Feb 2027)</span>
+                <h2 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Weekly Class Routine</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Lunch &amp; Prayer Break: 1:00 – 2:30 PM • Tap any class card to edit.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 no-print">
+                <button onclick="resetRoutineToDefault()" class="touch-press px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition">Reset Default</button>
+                <button onclick="openClassFormModal()" class="touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition">+ Add Class</button>
+              </div>
+            </div>
+
+            <!-- Mobile Day Switcher -->
+            <div class="md:hidden grid grid-cols-6 gap-1.5 mt-4 no-print">
+              ${[1, 2, 3, 4, 5].map(d => `
+                <button onclick="haptic(6); ui.mobileRoutineDay=${d}; renderApp();" class="touch-press py-2 rounded-xl text-xs font-bold transition ${ui.mobileRoutineDay === d ? 'bg-emerald-600 text-white shadow-sm' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${DAY_SHORT[d]}</button>
+              `).join('')}
+              <button onclick="haptic(6); ui.mobileRoutineDay='all'; renderApp();" class="touch-press py-2 rounded-xl text-xs font-bold transition ${ui.mobileRoutineDay === 'all' ? 'bg-emerald-600 text-white shadow-sm' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">All</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-4 mt-4 sm:mt-5">
+              ${[1, 2, 3, 4, 5].map(dow => {
+                const hideOnMobile = ui.mobileRoutineDay !== 'all' && ui.mobileRoutineDay !== dow;
+                const list = appData.routine.filter(c => c.day === dow).sort((a, b) => timeToMin(a.startTime) - timeToMin(b.startTime));
+                const morning = list.filter(c => timeToMin(c.startTime) < 780);
+                const afternoon = list.filter(c => timeToMin(c.startTime) >= 780);
+                const card = (c) => {
+                  const isLab = c.type === 'lab';
+                  return `
+                    <div onclick="openClassFormModal('${c.id}')" class="touch-press cursor-pointer p-3.5 sm:p-3 rounded-xl border transition hover:brightness-95 dark:hover:brightness-110 ${
+                      isLab
+                        ? 'bg-indigo-50/90 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-800/60'
+                        : 'bg-white dark:bg-slate-900 border-blue-200/80 dark:border-blue-900/60'
+                    }">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-sm font-bold ${isLab ? 'text-indigo-900 dark:text-indigo-200' : 'text-slate-900 dark:text-white'}">${esc(formatClassLabel(c, 'both'))}</span>
+                        <span class="text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded shrink-0 ${isLab ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/70 dark:text-indigo-300' : 'bg-blue-100 text-blue-700 dark:bg-blue-900/70 dark:text-blue-300'}">${isLab ? 'Lab' : 'Theory'}</span>
+                      </div>
+                      <p class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-1">${formatRange12(c.startTime, c.endTime)}</p>
+                      <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+                        <span>${esc(c.room)}</span>
+                        <span>${esc(c.faculty)}</span>
+                      </div>
+                    </div>
+                  `;
+                };
+                return `
+                  <div class="${hideOnMobile ? 'hidden md:flex' : 'flex'} rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-3.5 flex-col gap-3">
+                    <div class="flex items-center justify-between pb-2 border-b border-slate-200/80 dark:border-slate-700/80">
+                      <h3 class="text-sm font-bold text-slate-900 dark:text-white">${DAY_NAMES[dow]}</h3>
+                      <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-200/70 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${list.length} cls</span>
+                    </div>
+                    <div class="space-y-2.5">
+                      ${morning.map(card).join('')}
+                      ${afternoon.length > 0 ? `<div class="text-center py-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 bg-slate-200/50 dark:bg-slate-800 rounded-lg">Lunch &amp; Prayer • 1:00–2:30 PM</div>${afternoon.map(card).join('')}` : ''}
+                      ${list.length === 0 ? '<p class="text-xs text-slate-400 text-center py-4">No classes</p>' : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <!-- Chem 4154 Schedule -->
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm">
+            <div class="pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300">Chem 4154 • Chemistry Lab</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-1">Chem 4154 Weekly Schedule (Weeks 7–14)</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Thursdays, 8:00 – 10:30 AM • Chemistry Lab (PANC / DNR)</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+              ${Object.entries(CHEM_4154_SCHEDULE).map(([dateStr, info]) => {
+                const isOff = info.status === 'off';
+                const isExam = info.kind === 'exam';
+                return `
+                  <button onclick="openDayModal('${dateStr}')" class="touch-press text-left p-3 rounded-xl border transition ${
+                    isExam ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/60'
+                    : isOff ? 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 opacity-75'
+                    : 'bg-indigo-50/80 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-800/60'
+                  }">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">Week ${info.week}</span>
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${isExam ? 'bg-rose-600 text-white' : isOff ? 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300' : 'bg-indigo-600 text-white'}">${isExam ? info.title : isOff ? 'Off' : 'Active'}</span>
+                    </div>
+                    <p class="text-sm font-bold mt-1 ${isOff ? 'line-through text-slate-500' : 'text-slate-900 dark:text-white'}">${info.title}</p>
+                    <p class="text-xs font-semibold text-slate-600 dark:text-slate-300 mt-0.5">${formatDisplayDate(dateStr)}</p>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${info.detail}</p>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <!-- Phy 4154 Schedule -->
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm">
+            <div class="pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300">Phy 4154 • Physics Lab</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-1">Phy 4154 Alternating Schedule (Weeks 1–14)</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Fridays, 10:30 AM – 1:00 PM • Physics Lab (RI / AS / DFM)</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+              ${Object.entries(PHY_4154_SCHEDULE).map(([dateStr, info]) => {
+                const isOff = info.status === 'off';
+                return `
+                  <button onclick="openDayModal('${dateStr}')" class="touch-press text-left p-3 rounded-xl border transition ${
+                    isOff ? 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 opacity-75'
+                    : 'bg-indigo-50/80 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-800/60'
+                  }">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">Week ${info.week}</span>
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${isOff ? 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300' : 'bg-emerald-600 text-white'}">${isOff ? 'Off' : 'Active'}</span>
+                    </div>
+                    <p class="text-sm font-bold mt-1 ${isOff ? 'line-through text-slate-500' : 'text-slate-900 dark:text-white'}">${info.title}</p>
+                    <p class="text-xs font-semibold text-slate-600 dark:text-slate-300 mt-0.5">${formatDisplayDate(dateStr)}</p>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${info.detail}</p>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. TAB 5: TASKS & EXAM MILESTONES
+    // =========================================================================
+    function renderTasksTab() {
+      const todayStr = getTodayStr();
+      const examMilestones = ACADEMIC_EVENTS
+        .filter(e => e.category === 'exam')
+        .sort((a, b) => a.start.localeCompare(b.start));
+
+      const courseList = ['All', ...getUniqueCourses().map(c => c.code), 'General'];
+
+      const filtered = appData.tasks
+        .filter(t => ui.taskStatusFilter === 'All' || (ui.taskStatusFilter === 'Pending' ? !t.done : t.done))
+        .filter(t => ui.taskCourseFilter === 'All' || t.course === ui.taskCourseFilter)
+        .sort((a, b) => Number(a.done) - Number(b.done) || a.dueDate.localeCompare(b.dueDate));
+
+      return `
+        <div class="space-y-5 animate-fade">
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm">
+            <h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">IUT Exam &amp; Lab Assessment Milestones</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${examMilestones.map(ex => {
+                const daysLeft = diffDays(todayStr, ex.start);
+                const statusText = daysLeft < 0 ? (todayStr <= ex.end ? 'Ongoing' : 'Completed') : daysLeft === 0 ? 'Today' : `In ${daysLeft} days`;
+                return `
+                  <button onclick="openDayModal('${ex.start}')" class="touch-press text-left p-3.5 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/70 dark:bg-rose-950/30">
+                    <div class="flex items-start justify-between gap-2">
+                      <span class="text-xs font-bold text-slate-900 dark:text-white">${esc(ex.title)}</span>
+                      <span class="px-2 py-0.5 rounded-md text-[10px] font-bold shrink-0 ${daysLeft < 0 && todayStr > ex.end ? 'bg-slate-200 dark:bg-slate-800 text-slate-500' : 'bg-rose-600 text-white'}">${statusText}</span>
+                    </div>
+                    <p class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-1">${formatRange(ex.start, ex.end)}</p>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${esc(ex.remarks || ex.semester)}</p>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Assignments, Quizzes &amp; To-Do</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">${appData.tasks.filter(t => !t.done).length} pending • ${appData.tasks.filter(t => t.done).length} completed</p>
+              </div>
+              <button onclick="openTaskFormModal()" class="touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">+ Add Task</button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-xs">
+                ${['All', 'Pending', 'Completed'].map(s => `
+                  <button onclick="ui.taskStatusFilter='${s}'; renderApp();" class="px-2.5 py-1 rounded-lg font-semibold ${ui.taskStatusFilter === s ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'}">${s}</button>
+                `).join('')}
+              </div>
+              <select onchange="ui.taskCourseFilter=this.value; renderApp();" class="px-3 py-1.5 rounded-xl text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+                ${courseList.map(c => `<option value="${esc(c)}" ${ui.taskCourseFilter === c ? 'selected' : ''}>${esc(c === 'All' ? 'All Courses' : c)}</option>`).join('')}
+              </select>
+            </div>
+
+            <div class="space-y-2.5">
+              ${filtered.length > 0 ? filtered.map(t => {
+                const left = diffDays(todayStr, t.dueDate);
+                const priCls = t.priority === 'High' ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300' : t.priority === 'Medium' ? 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
+                return `
+                  <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-start gap-3 ${t.done ? 'bg-slate-50/70 dark:bg-slate-800/30 opacity-65' : 'bg-white dark:bg-slate-900'}">
+                    <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggleTaskDone('${t.id}')" class="mt-1 w-4 h-4 rounded accent-emerald-600 cursor-pointer" />
+                    <div class="min-w-0 flex-1">
+                      <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="text-sm font-bold ${t.done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(t.title)}</span>
+                        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${priCls}">${esc(t.priority)}</span>
+                      </div>
+                      <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${esc(t.course)} • ${esc(t.type)} • Due ${formatDisplayDate(t.dueDate)} ${!t.done ? `(${left < 0 ? 'Overdue' : left === 0 ? 'Today' : `${left}d left`})` : ''}</p>
+                    </div>
+                    <div class="flex items-center gap-1 shrink-0">
+                      <button onclick="openTaskFormModal('${t.id}')" class="p-1.5 rounded-lg text-xs text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">Edit</button>
+                      <button onclick="deleteTask('${t.id}')" class="p-1.5 rounded-lg text-xs text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40">Del</button>
+                    </div>
+                  </div>
+                `;
+              }).join('') : '<p class="text-xs text-slate-400 italic text-center py-6">No tasks match the current filter.</p>'}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 11. TAB 6: STUDY HUB & FACULTY DIRECTORY (NO-BLUR LIVE SEARCH)
+    // =========================================================================
+    function buildResourcesGridHTML() {
+      const q = ui.resSearch.trim().toLowerCase();
+      const filtered = appData.resources.filter(r => {
+        const matchCourse = ui.resCourseFilter === 'All' || r.course === ui.resCourseFilter;
+        const matchQ = !q || r.title.toLowerCase().includes(q) || r.course.toLowerCase().includes(q) || (r.note || '').toLowerCase().includes(q);
+        return matchCourse && matchQ;
+      });
+      if (filtered.length === 0) {
+        return '<p class="text-xs text-slate-400 italic col-span-full text-center py-6">No study resources found.</p>';
+      }
+      return filtered.map(r => `
+        <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200">${esc(r.course)}</span>
+              <span class="text-[10px] font-semibold text-slate-400 uppercase">${esc(r.kind)}</span>
+            </div>
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white mt-2">${esc(r.title)}</h3>
+            ${r.note ? `<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${esc(r.note)}</p>` : ''}
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-slate-700/70">
+            <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">Open Link ↗</a>
+            <div class="flex items-center gap-1.5">
+              <button onclick="openResFormModal('${r.id}')" class="text-[11px] text-slate-500 hover:underline">Edit</button>
+              <button onclick="deleteResource('${r.id}')" class="text-[11px] text-rose-500 hover:underline">Del</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateResourcesListOnly() {
+      const grid = document.getElementById('resourcesGrid');
+      if (grid) grid.innerHTML = buildResourcesGridHTML();
+    }
+
+    function renderResourcesTab() {
+      const courses = getUniqueCourses();
+      const courseNames = ['All', 'General', ...courses.map(c => c.code)];
+
+      return `
+        <div class="space-y-5 animate-fade">
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Study Materials &amp; Resource Hub</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Keep Google Drive folders, slides, PDFs &amp; playlists organized by course.</p>
+              </div>
+              <button onclick="openResFormModal()" class="touch-press px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">+ Add Link</button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <input type="text" value="${esc(ui.resSearch)}" oninput="ui.resSearch=this.value; updateResourcesListOnly();" placeholder="Search notes, drive links..." class="flex-1 min-w-[180px] px-3 py-2 rounded-xl text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" />
+              <select onchange="ui.resCourseFilter=this.value; updateResourcesListOnly();" class="px-3 py-2 rounded-xl text-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+                ${courseNames.map(c => `<option value="${esc(c)}" ${ui.resCourseFilter === c ? 'selected' : ''}>${esc(c === 'All' ? 'All Courses' : c)}</option>`).join('')}
+              </select>
+            </div>
+
+            <div id="resourcesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${buildResourcesGridHTML()}
+            </div>
+          </section>
+
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm">
+            <h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">Course &amp; Faculty Directory</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${courses.map(c => `
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-slate-900 dark:text-white">${esc(c.code)}</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-semibold uppercase ${c.type === 'lab' ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300' : 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300'}">${c.type}</span>
+                  </div>
+                  <p class="text-xs font-medium text-slate-700 dark:text-slate-300 mt-0.5">${esc(c.name || 'Course')}</p>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Faculty: ${esc(c.faculty)} • Room: ${esc(c.room)}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 12. TAB 7: SHARE & SETTINGS
+    // =========================================================================
+    function renderShareSettingsTab() {
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 animate-fade">
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Share Routine &amp; Study Links</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Copy a share code or export JSON to sync your routine and links with classmates.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="copyShareCode()" class="touch-press flex-1 py-2.5 px-3 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">Copy Share Code</button>
+              <button onclick="exportDataJSON()" class="touch-press py-2.5 px-3.5 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800">Download .json</button>
+              <button onclick="exportToICS()" class="touch-press py-2.5 px-3.5 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800">Export .ics</button>
+            </div>
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">Import Share Code or JSON</label>
+              <textarea id="importShareBox" rows="3" placeholder="Paste IUT-SHARE:... code or JSON backup here" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs"></textarea>
+              <button onclick="importShareCode()" class="touch-press w-full py-2.5 rounded-xl text-xs font-semibold bg-slate-900 dark:bg-white text-white dark:text-slate-900">Import &amp; Apply</button>
+            </div>
+          </section>
+
+          <section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Android App &amp; Preferences</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">All data is stored locally on your device.</p>
+            </div>
+
+            <div class="space-y-2.5">
+              <label class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 cursor-pointer">
+                <span class="text-xs font-semibold text-slate-700 dark:text-slate-200">Show Daily Class Names in Monthly Calendar</span>
+                <input type="checkbox" ${ui.showDailyClasses ? 'checked' : ''} onchange="toggleShowDailyClasses()" class="w-4 h-4 accent-emerald-600 rounded" />
+              </label>
+              <label class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 cursor-pointer">
+                <span class="text-xs font-semibold text-slate-700 dark:text-slate-200">10-Minute Pre-Class Alert Notifications</span>
+                <input type="checkbox" ${ui.alertsEnabled ? 'checked' : ''} onchange="toggleClassAlerts()" class="w-4 h-4 accent-emerald-600 rounded" />
+              </label>
+            </div>
+
+            <div class="pt-2 space-y-2.5">
+              <button onclick="triggerAndroidInstall()" class="touch-press w-full py-2.5 rounded-xl text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                <span>How to Install on Android / Build .APK</span>
+              </button>
+              <button onclick="resetEntireApp()" class="touch-press w-full py-2.5 rounded-xl text-xs font-semibold text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/50 hover:bg-rose-100 dark:hover:bg-rose-950/50 transition">
+                Reset All Data to Default
+              </button>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 13. MODALS, FORMS & ACTIONS
+    // =========================================================================
+    function openGenericModal(innerHTML) {
+      const m = document.getElementById('genericModal');
+      document.getElementById('genericModalCard').innerHTML = innerHTML;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeGenericModal() {
+      const m = document.getElementById('genericModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function openDayModal(dateStr) {
+      ui.selectedDateStr = dateStr;
+      const d = parseDateStr(dateStr);
+      document.getElementById('modalDayWeekday').textContent = d.toLocaleDateString('en-GB', { weekday: 'long' });
+      document.getElementById('modalDayTitle').textContent = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+      const evWrap = document.getElementById('modalEventsList');
+      const evs = getEventsForDate(dateStr, false);
+      const ramDay = getRamadanDay(dateStr);
+      let evHtml = '';
+
+      if (ramDay) {
+        evHtml += `
+          <div class="p-3 rounded-xl border border-teal-200 dark:border-teal-800/60 bg-teal-50 dark:bg-teal-950/40">
+            <div class="text-xs font-bold text-teal-900 dark:text-teal-200">☾ ${ramDay} Ramadan 1448 AH*</div>
+            <p class="text-[11px] text-teal-700 dark:text-teal-300 mt-0.5">Subject to sighting of the moon</p>
+          </div>
+        `;
+      }
+
+      evs.forEach(ev => {
+        const cfg = CATEGORIES[ev.category];
+        evHtml += `
+          <div class="p-3 rounded-xl border ${cfg.border} ${cfg.bg}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-slate-900 dark:text-white">${esc(ev.title)}</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${cfg.badge}">${cfg.label}</span>
+            </div>
+            <p class="text-[11px] text-slate-600 dark:text-slate-300 mt-1">${formatRange(ev.start, ev.end)} • ${esc(ev.semester)}</p>
+            ${ev.remarks ? `<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${esc(ev.remarks)}</p>` : ''}
+          </div>
+        `;
+      });
+
+      evWrap.innerHTML = evHtml || '<p class="text-xs text-slate-400 italic">No academic events or holidays on this date.</p>';
+
+      const clsSec = document.getElementById('modalClassesSection');
+      const clsWrap = document.getElementById('modalClassesList');
+      const dayClasses = getClassesForDate(dateStr);
+      if (dayClasses.length > 0) {
+        clsSec.classList.remove('hidden');
+        clsWrap.innerHTML = dayClasses.map(cls => {
+          let note = '';
+          let isOff = cls.cancelled;
+          let isExam = false;
+          if (cls.code === 'Chem 4154' && CHEM_4154_SCHEDULE[dateStr]) {
+            const info = CHEM_4154_SCHEDULE[dateStr];
+            isOff = isOff || info.status === 'off';
+            isExam = info.kind === 'exam';
+            note = `Week ${info.week}: ${info.title} (${info.detail})`;
+          } else if (cls.code === 'Phy 4154' && PHY_4154_SCHEDULE[dateStr]) {
+            const info = PHY_4154_SCHEDULE[dateStr];
+            isOff = isOff || info.status === 'off';
+            note = `Week ${info.week}: ${info.title} (${info.detail})`;
+          }
+          return `
+            <div class="p-2.5 rounded-xl border ${isExam ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/60' : isOff ? 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 opacity-70' : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700'}">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold ${isOff ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(formatClassLabel(cls, 'both'))}</span>
+                <span class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">${formatRange12(cls.startTime, cls.endTime)}</span>
+              </div>
+              <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                <span>${esc(cls.room)}</span><span>${esc(cls.faculty)}</span>
+              </div>
+              ${note ? `<p class="text-[11px] font-semibold mt-1 ${isExam ? 'text-rose-600 dark:text-rose-400' : isOff ? 'text-slate-500' : 'text-indigo-600 dark:text-indigo-400'}">${esc(note)}</p>` : ''}
+            </div>
+          `;
+        }).join('');
+      } else {
+        clsSec.classList.add('hidden');
+      }
+
+      const existing = notesData[dateStr] || '';
+      document.getElementById('personalNoteInput').value = existing;
+      document.getElementById('btnDeleteNote').classList.toggle('hidden', !existing);
+
+      const modal = document.getElementById('dayModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDayModal() {
+      const modal = document.getElementById('dayModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      ui.selectedDateStr = null;
+    }
+
+    function saveSelectedDayNote() {
+      if (!ui.selectedDateStr) return;
+      const val = document.getElementById('personalNoteInput').value.trim();
+      if (val) {
+        notesData[ui.selectedDateStr] = val;
+        showToast('Note saved');
+      } else {
+        delete notesData[ui.selectedDateStr];
+        showToast('Note cleared');
+      }
+      saveNotes();
+      closeDayModal();
+      renderApp();
+    }
+
+    function deleteSelectedDayNote() {
+      if (!ui.selectedDateStr) return;
+      delete notesData[ui.selectedDateStr];
+      saveNotes();
+      closeDayModal();
+      renderApp();
+      showToast('Note deleted');
+    }
+
+    function toggleFilter(key) {
+      haptic(6);
+      if (ui.activeFilters.has(key)) ui.activeFilters.delete(key);
+      else ui.activeFilters.add(key);
+      renderApp();
+    }
+
+    function toggleShowDailyClasses() {
+      haptic(6);
+      ui.showDailyClasses = !ui.showDailyClasses;
+      savePrefs();
+      renderApp();
+    }
+
+    function setClassDisplayMode(mode) {
+      haptic(6);
+      ui.classDisplayMode = mode;
+      savePrefs();
+      renderApp();
+    }
+
+    function changeMonth(delta) {
+      haptic(6);
+      const next = ui.currentMonthIdx + delta;
+      if (next >= 0 && next < MONTHS.length) {
+        ui.currentMonthIdx = next;
+        renderApp();
+      }
+    }
+
+    function selectMonth(idx) {
+      haptic(6);
+      ui.currentMonthIdx = idx;
+      renderApp();
+    }
+
+    function toggleCancelToday(dateStr, classId) {
+      haptic(8);
+      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
+      const cur = appData.overrides[dateStr][classId] || {};
+      cur.cancelled = !cur.cancelled;
+      appData.overrides[dateStr][classId] = cur;
+      saveAppData();
+      renderApp();
+      showToast(cur.cancelled ? 'Marked cancelled for this day' : 'Class restored for this day');
+    }
+
+    function openRescheduleModal(dateStr, classId) {
+      const base = appData.routine.find(c => c.id === classId);
+      if (!base) return;
+      const ov = (appData.overrides[dateStr] && appData.overrides[dateStr][classId]) || {};
+      openGenericModal(`
+        <form onsubmit="submitReschedule(event, '${dateStr}', '${classId}')" class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Edit Class for ${formatDisplayDate(dateStr)}</h3>
+            <p class="text-xs text-slate-500">${esc(formatClassLabel(base, 'both'))} (only affects this date)</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Start Time</label>
+              <input id="rsStart" type="time" value="${ov.startTime || base.startTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">End Time</label>
+              <input id="rsEnd" type="time" value="${ov.endTime || base.endTime}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Room</label>
+            <input id="rsRoom" type="text" value="${esc(ov.room || base.room)}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <button type="button" onclick="clearReschedule('${dateStr}', '${classId}')" class="text-xs font-semibold text-rose-500">Reset to Default</button>
+            <div class="flex gap-2">
+              <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+              <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save</button>
+            </div>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitReschedule(e, dateStr, classId) {
+      e.preventDefault();
+      if (!appData.overrides[dateStr]) appData.overrides[dateStr] = {};
+      appData.overrides[dateStr][classId] = {
+        ...(appData.overrides[dateStr][classId] || {}),
+        startTime: document.getElementById('rsStart').value,
+        endTime: document.getElementById('rsEnd').value,
+        room: document.getElementById('rsRoom').value.trim(),
+      };
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast('Updated schedule for this date');
+    }
+
+    function clearReschedule(dateStr, classId) {
+      if (appData.overrides[dateStr]) delete appData.overrides[dateStr][classId];
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast('Restored default class time');
+    }
+
+    function openClassFormModal(classId = null) {
+      const existing = classId ? appData.routine.find(c => c.id === classId) : null;
+      const defaultDay = typeof ui.mobileRoutineDay === 'number' ? ui.mobileRoutineDay : 1;
+      openGenericModal(`
+        <form onsubmit="submitClassForm(event, '${classId || ''}')" class="p-5 space-y-3 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">${existing ? 'Edit Class' : 'Add Class to Routine'}</h3>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Course Code</label>
+              <input id="cfCode" type="text" value="${esc(existing?.code || '')}" placeholder="e.g., CEE 4103" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Short Name</label>
+              <input id="cfName" type="text" value="${esc(existing?.name || '')}" placeholder="e.g., Surveying" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Day</label>
+              <select id="cfDay" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${[1, 2, 3, 4, 5].map(d => `<option value="${d}" ${(existing ? existing.day : defaultDay) === d ? 'selected' : ''}>${DAY_NAMES[d]}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Type</label>
+              <select id="cfType" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                <option value="theory" ${existing?.type === 'theory' ? 'selected' : ''}>Theory</option>
+                <option value="lab" ${existing?.type === 'lab' ? 'selected' : ''}>Lab / Sessional</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Start Time</label>
+              <input id="cfStart" type="time" value="${existing?.startTime || '08:00'}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">End Time</label>
+              <input id="cfEnd" type="time" value="${existing?.endTime || '09:40'}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Room</label>
+              <input id="cfRoom" type="text" value="${esc(existing?.room || '')}" placeholder="101 (AB-02)" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Faculty</label>
+              <input id="cfFaculty" type="text" value="${esc(existing?.faculty || '')}" placeholder="Initials" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            ${existing ? `<button type="button" onclick="deleteClassItem('${existing.id}')" class="text-xs font-semibold text-rose-500">Delete Class</button>` : '<span></span>'}
+            <div class="flex gap-2">
+              <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+              <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save</button>
+            </div>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitClassForm(e, classId) {
+      e.preventDefault();
+      const item = {
+        id: classId || ('c_' + Date.now()),
+        code: document.getElementById('cfCode').value.trim(),
+        name: document.getElementById('cfName').value.trim(),
+        day: Number(document.getElementById('cfDay').value),
+        type: document.getElementById('cfType').value,
+        startTime: document.getElementById('cfStart').value,
+        endTime: document.getElementById('cfEnd').value,
+        room: document.getElementById('cfRoom').value.trim(),
+        faculty: document.getElementById('cfFaculty').value.trim() || 'TBA',
+      };
+      if (classId) {
+        const idx = appData.routine.findIndex(c => c.id === classId);
+        if (idx !== -1) appData.routine[idx] = item;
+      } else {
+        appData.routine.push(item);
+      }
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast(classId ? 'Class updated' : 'Class added');
+    }
+
+    function deleteClassItem(id) {
+      appData.routine = appData.routine.filter(c => c.id !== id);
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast('Class removed');
+    }
+
+    function resetRoutineToDefault() {
+      openGenericModal(`
+        <div class="p-5 space-y-4">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">Reset Weekly Routine?</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">This will restore the default 1-1 Winter Semester class routine and clear daily reschedules.</p>
+          <div class="flex justify-end gap-2">
+            <button onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+            <button onclick="appData.routine=deepClone(DEFAULT_ROUTINE); appData.overrides={}; saveAppData(); closeGenericModal(); renderApp(); showToast('Routine reset to default');" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-600 text-white">Reset</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function openTaskFormModal(taskId = null) {
+      const existing = taskId ? appData.tasks.find(t => t.id === taskId) : null;
+      const courses = [...getUniqueCourses().map(c => c.code), 'General'];
+      openGenericModal(`
+        <form onsubmit="submitTaskForm(event, '${taskId || ''}')" class="p-5 space-y-3 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">${existing ? 'Edit Task' : 'New Task / Deadline'}</h3>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Title</label>
+            <input id="tfTitle" type="text" value="${esc(existing?.title || '')}" placeholder="e.g., Physics Quiz 2 or Lab Report" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Course</label>
+              <select id="tfCourse" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${courses.map(c => `<option value="${esc(c)}" ${existing?.course === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Category</label>
+              <select id="tfType" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${['Assignment', 'Quiz', 'Lab Report', 'Exam', 'Project'].map(tp => `<option value="${tp}" ${existing?.type === tp ? 'selected' : ''}>${tp}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Due Date</label>
+              <input id="tfDue" type="date" value="${existing?.dueDate || addDaysStr(getTodayStr(), 3)}" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Priority</label>
+              <select id="tfPrio" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${['High', 'Medium', 'Low'].map(p => `<option value="${p}" ${(existing?.priority || 'Medium') === p ? 'selected' : ''}>${p}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save Task</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitTaskForm(e, taskId) {
+      e.preventDefault();
+      const prev = taskId ? appData.tasks.find(t => t.id === taskId) : null;
+      const item = {
+        id: taskId || ('t_' + Date.now()),
+        title: document.getElementById('tfTitle').value.trim(),
+        course: document.getElementById('tfCourse').value,
+        type: document.getElementById('tfType').value,
+        dueDate: document.getElementById('tfDue').value,
+        priority: document.getElementById('tfPrio').value,
+        done: prev ? prev.done : false,
+      };
+      if (taskId) {
+        const idx = appData.tasks.findIndex(t => t.id === taskId);
+        if (idx !== -1) appData.tasks[idx] = item;
+      } else {
+        appData.tasks.push(item);
+      }
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast(taskId ? 'Task updated' : 'Task added');
+    }
+
+    function toggleTaskDone(id) {
+      haptic(8);
+      const t = appData.tasks.find(x => x.id === id);
+      if (t) {
+        t.done = !t.done;
+        saveAppData();
+        renderApp();
+      }
+    }
+
+    function deleteTask(id) {
+      appData.tasks = appData.tasks.filter(t => t.id !== id);
+      saveAppData();
+      renderApp();
+      showToast('Task deleted');
+    }
+
+    function openResFormModal(resId = null) {
+      const existing = resId ? appData.resources.find(r => r.id === resId) : null;
+      const courses = ['General', ...getUniqueCourses().map(c => c.code)];
+      openGenericModal(`
+        <form onsubmit="submitResForm(event, '${resId || ''}')" class="p-5 space-y-3 overflow-y-auto">
+          <div class="sm:hidden w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto"></div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">${existing ? 'Edit Study Link' : 'Add Study Resource'}</h3>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Title</label>
+            <input id="rfTitle" type="text" value="${esc(existing?.title || '')}" placeholder="e.g., Chapter 4 Lecture Slides" required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Course</label>
+              <select id="rfCourse" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${courses.map(c => `<option value="${esc(c)}" ${existing?.course === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Type</label>
+              <select id="rfKind" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs">
+                ${['Drive', 'PDF', 'YouTube', 'Website', 'Notes'].map(k => `<option value="${k}" ${existing?.kind === k ? 'selected' : ''}>${k}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">URL</label>
+            <input id="rfUrl" type="url" value="${esc(existing?.url || '')}" placeholder="https://..." required class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Short Note</label>
+            <input id="rfNote" type="text" value="${esc(existing?.note || '')}" placeholder="Optional description" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs" />
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">Save Link</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function submitResForm(e, resId) {
+      e.preventDefault();
+      const item = {
+        id: resId || ('r_' + Date.now()),
+        title: document.getElementById('rfTitle').value.trim(),
+        course: document.getElementById('rfCourse').value,
+        kind: document.getElementById('rfKind').value,
+        url: document.getElementById('rfUrl').value.trim(),
+        note: document.getElementById('rfNote').value.trim(),
+      };
+      if (resId) {
+        const idx = appData.resources.findIndex(r => r.id === resId);
+        if (idx !== -1) appData.resources[idx] = item;
+      } else {
+        appData.resources.push(item);
+      }
+      saveAppData();
+      closeGenericModal();
+      renderApp();
+      showToast(resId ? 'Link updated' : 'Resource added');
+    }
+
+    function deleteResource(id) {
+      appData.resources = appData.resources.filter(r => r.id !== id);
+      saveAppData();
+      renderApp();
+      showToast('Resource removed');
+    }
+
+    function copyShareCode() {
+      try {
+        const payload = { routine: appData.routine, resources: appData.resources };
+        const code = 'IUT-SHARE:' + btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+        if (copyTextFallback(code)) showToast('Share code copied to clipboard');
+        else showToast('Could not copy share code');
+      } catch (e) {
+        showToast('Failed to generate share code');
+      }
+    }
+
+    function exportDataJSON() {
+      const payload = { ...appData, notes: notesData };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'iut-routine-backup-2025-2026.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('JSON backup downloaded');
+    }
+
+    function importShareCode() {
+      const raw = (document.getElementById('importShareBox')?.value || '').trim();
+      if (!raw) {
+        showToast('Paste a share code or JSON first');
+        return;
+      }
+      try {
+        let parsed;
+        if (raw.startsWith('IUT-SHARE:')) {
+          parsed = JSON.parse(decodeURIComponent(escape(atob(raw.slice(10)))));
+        } else {
+          parsed = JSON.parse(raw);
+        }
+        if (Array.isArray(parsed.routine)) appData.routine = parsed.routine;
+        if (Array.isArray(parsed.resources)) appData.resources = parsed.resources;
+        if (Array.isArray(parsed.tasks)) appData.tasks = parsed.tasks;
+        if (parsed.notes && typeof parsed.notes === 'object') {
+          Object.assign(notesData, parsed.notes);
+          saveNotes();
+        }
+        saveAppData();
+        renderApp();
+        showToast('Imported successfully!');
+      } catch (e) {
+        showToast('Invalid share code or JSON');
+      }
+    }
+
+    function resetEntireApp() {
+      openGenericModal(`
+        <div class="p-5 space-y-4">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">Reset Entire App?</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">This will restore default routine, tasks, study links and clear all personal notes.</p>
+          <div class="flex justify-end gap-2">
+            <button onclick="closeGenericModal()" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700">Cancel</button>
+            <button onclick="confirmFullReset()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-600 text-white">Reset Everything</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function confirmFullReset() {
+      appData.routine = deepClone(DEFAULT_ROUTINE);
+      appData.tasks = deepClone(DEFAULT_TASKS);
+      appData.resources = deepClone(DEFAULT_RESOURCES);
+      appData.overrides = {};
+      Object.keys(notesData).forEach(k => delete notesData[k]);
+      saveAppData();
+      saveNotes();
+      closeGenericModal();
+      renderApp();
+      showToast('All data reset to default');
+    }
+
+    function exportToICS() {
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//IUT Academic Calendar 2025-2026//EN',
+        'CALSCALE:GREGORIAN',
+        'X-WR-CALNAME:IUT Academic Calendar 2025-2026',
+      ];
+      const fmt = (dateStr, add = 0) => addDaysStr(dateStr, add).replace(/-/g, '');
+      ACADEMIC_EVENTS.forEach(ev => {
+        lines.push('BEGIN:VEVENT');
+        lines.push(`UID:${ev.id}@iut-dhaka.edu`);
+        lines.push(`DTSTART;VALUE=DATE:${fmt(ev.start)}`);
+        lines.push(`DTEND;VALUE=DATE:${fmt(ev.end, 1)}`);
+        lines.push(`SUMMARY:${ev.title.replace(/,/g, '\\,')}`);
+        lines.push(`DESCRIPTION:${(ev.semester + (ev.remarks ? ' - ' + ev.remarks : '')).replace(/,/g, '\\,')}`);
+        lines.push('END:VEVENT');
+      });
+      lines.push('BEGIN:VEVENT');
+      lines.push('UID:ramadan-1448@iut-dhaka.edu');
+      lines.push(`DTSTART;VALUE=DATE:${fmt(RAMADAN_START_DATE)}`);
+      lines.push(`DTEND;VALUE=DATE:${fmt(RAMADAN_START_DATE, RAMADAN_TOTAL_DAYS)}`);
+      lines.push('SUMMARY:Ramadan 1448 AH*');
+      lines.push('DESCRIPTION:30 days of Ramadan (subject to moon sighting)');
+      lines.push('END:VEVENT');
+      lines.push('END:VCALENDAR');
+
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'IUT-Academic-Calendar-2025-2026.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Calendar exported as .ics');
+    }
+
+    // =========================================================================
+    // 14. TOUCH SWIPE GESTURES, MASTER RENDER & INITIALIZATION
+    // =========================================================================
+    function attachSwipe(el, onLeft, onRight) {
+      if (!el) return;
+      let startX = 0, startY = 0;
+      el.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+      el.addEventListener('touchend', (e) => {
+        if (e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          haptic(8);
+          if (dx < 0) onLeft();
+          else onRight();
+        }
+      }, { passive: true });
+    }
+
+    function bindSwipeListeners() {
+      if (ui.activeTab === 'month') {
+        attachSwipe(
+          document.getElementById('monthSwipeZone'),
+          () => changeMonth(1),
+          () => changeMonth(-1)
+        );
+        const activePill = document.querySelector(`#monthPills [data-month-idx="${ui.currentMonthIdx}"]`);
+        if (activePill) {
+          setTimeout(() => activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }), 0);
+        }
+      } else if (ui.activeTab === 'dashboard') {
+        attachSwipe(
+          document.getElementById('dashScheduleCard'),
+          () => { ui.dashPreviewDateStr = addDaysStr(ui.dashPreviewDateStr, 1); renderApp(); },
+          () => { ui.dashPreviewDateStr = addDaysStr(ui.dashPreviewDateStr, -1); renderApp(); }
+        );
+      }
+    }
+
+    function renderApp() {
+      renderNavTabs();
+      renderMobileNav();
+      renderMobileFab();
+      updateBellUI();
+      const main = document.getElementById('appMain');
+      if (!main) return;
+      switch (ui.activeTab) {
+        case 'dashboard': main.innerHTML = renderDashboard(); break;
+        case 'month':     main.innerHTML = renderMonthlyCalendar(); break;
+        case 'year':      main.innerHTML = renderYearOverview(); break;
+        case 'routine':   main.innerHTML = renderRoutineTab(); break;
+        case 'tasks':     main.innerHTML = renderTasksTab(); break;
+        case 'resources': main.innerHTML = renderResourcesTab(); break;
+        case 'share':     main.innerHTML = renderShareSettingsTab(); break;
+      }
+      bindSwipeListeners();
+    }
+
+    function syncThemeMetaColor() {
+      const meta = document.getElementById('metaThemeColor');
+      if (!meta) return;
+      meta.setAttribute('content', document.documentElement.classList.contains('dark') ? '#0f172a' : '#ffffff');
+    }
+
+    function initTheme() {
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved !== 'light') document.documentElement.classList.add('dark');
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+      syncThemeMetaColor();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupAndroidPWA();
+      renderApp();
+      checkUpcomingClassAlert();
+
+      document.getElementById('btnToday').onclick = () => {
+        haptic(8);
+        ui.currentMonthIdx = getInitialMonthIndex();
+        ui.dashPreviewDateStr = getTodayStr();
+        renderApp();
+        showToast('Jumped to Today');
+      };
+
+      document.getElementById('btnExportICS').onclick = exportToICS;
+      document.getElementById('btnPrint').onclick = () => window.print();
+
+      document.getElementById('btnTheme').onclick = () => {
+        haptic(8);
+        const isDark = document.documentElement.classList.toggle('dark');
+        syncThemeMetaColor();
+        try { localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light'); } catch (e) {}
+      };
+
+      document.getElementById('dayModal').addEventListener('click', (e) => {
+        if (e.target.id === 'dayModal') closeDayModal();
+      });
+      document.getElementById('genericModal').addEventListener('click', (e) => {
+        if (e.target.id === 'genericModal') closeGenericModal();
+      });
+      document.getElementById('moreSheet').addEventListener('click', (e) => {
+        if (e.target.id === 'moreSheet') closeMoreSheet();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { closeDayModal(); closeGenericModal(); closeMoreSheet(); }
+      });
+
+      // Auto-refresh live clock, live class progress, and 10-min alerts every minute
+      setInterval(() => {
+        checkUpcomingClassAlert();
+        const modalOpen = !document.getElementById('dayModal').classList.contains('hidden') ||
+                          !document.getElementById('genericModal').classList.contains('hidden');
+        if (ui.activeTab === 'dashboard' && !modalOpen) {
+          renderApp();
+        } else {
+          const clk = document.getElementById('liveClockText');
+          if (clk) clk.textContent = new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+        }
+      }, 60000);
+    });
+  </script>
+</body>
+</html>
